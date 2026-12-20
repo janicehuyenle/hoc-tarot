@@ -1,0 +1,18 @@
+{
+  "name": "Học Tarot",
+  "short_name": "Học Tarot",
+  "description": "Học ý nghĩa 78 lá Tarot bằng trắc nghiệm, nối lá và lật thẻ.",
+  "lang": "vi",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1b1033",
+  "theme_color": "#1b1033",
+  "icons": [
+    { "src": "app/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "app/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "app/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

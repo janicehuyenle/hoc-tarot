@@ -1,0 +1,2106 @@
+[
+  {
+    "id": "the-fool",
+    "name_vi": "Tên khờ",
+    "name_en": "The Fool",
+    "suit": "major",
+    "number": 0,
+    "keywords_upright": [
+      "Khởi đầu",
+      "Ngây thơ",
+      "Tự phát",
+      "Tinh thần tự do"
+    ],
+    "keywords_reversed": [
+      "Ngây thơ",
+      "Khờ dại",
+      "Liều lĩnh",
+      "Mạo hiểm"
+    ],
+    "meaning_upright": "Sự khởi đầu, sự vô tội, tự phát, yêu thích tự do. Những chuyến hành trình mới về thể chất, tinh thần, tâm thần. Bắt đầu một vòng mới, năng lượng, hiệu lực, hạnh phúc và sự lạc quan. Sự đảo lộn nguyên trạng hoặc hiện trạng bởi những diễn biến bất ngờ. Sự ngây thơ, khờ dại, tự phát. Thực hiện những quyết định quan trọng.",
+    "meaning_reversed": "Sự ngây thơ, ngu ngốc, thiếu thận trọng, táo bạo, liều lĩnh. Sự rủi ro, những lựa chọn, quyết định vội vã. Sự may rủi, sự bất ổn, lãng phí, phung phí năng lượng sáng tạo. Một thời điểm xấu cho cam kết và có thể mang ý nghĩa là một người bắt đầu nhiều thứ mới nhưng chẳng bao giờ chịu làm xong chúng. Hoặc cũng có thể là sự luôn tìm kiếm những thay đổi trong môi trường, công việc.",
+    "meaning_short": "Khởi đầu, ngây thơ, tự phát, tinh thần tự do",
+    "distractors": [
+      "Có kiểm soát, sức mạnh ý chí, chiến thắng, quyết đoán",
+      "Quyền lực, lãnh đạo, kết cấu, nền tảng vững chắc",
+      "May mắn, số phận, chu kỳ cuộc sống, định mệnh, bước ngoặt"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-magician",
+    "name_vi": "Pháp sư",
+    "name_en": "The Magician",
+    "suit": "major",
+    "number": 1,
+    "keywords_upright": [
+      "Quyền lực",
+      "Kỹ năng",
+      "Sự tập trung",
+      "Hành động",
+      "Tháo vát"
+    ],
+    "keywords_reversed": [
+      "Thao túng",
+      "Lập kế hoạch kém",
+      "Tài năng tiềm ẩn"
+    ],
+    "meaning_upright": "Quyền lực, sức mạnh, kĩ năng, sự tập trung, hành động, tháo vát. Nắm vững thế giới vật chất, hoạt động sáng tạo, kỷ luật của bản thân, sẵn sàng nhận lấy rủi ro. Khả năng nhận ra tiềm năng của bản thân, sức mạnh khởi đầu, giao tiếp và hiểu biết.",
+    "meaning_reversed": "Sự thao túng, lập kế hoạch kém, tài năng tiềm ẩn. Sự bối rối, do dự, không có khả năng quyết định. Không có khả năng tận dụng đúng thời gian và tài năng, thiếu cảm hứng hoặc năng lượng. Từ bỏ dễ dàng, hình dung bản thân tệ hại, không biết hợp tác và đôi khi là học tập những khó khăn.",
+    "meaning_short": "Quyền lực, kỹ năng, sự tập trung, hành động, tháo vát",
+    "distractors": [
+      "Tìm kiếm linh hồn, xem xét nội tâm, cô đơn",
+      "Cân bằng, điều độ, kiên nhẫn, mục đích, có ý nghĩa",
+      "Trực giác, nguồn sức mạnh bậc cao, sự bí ẩn, tiềm thức"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-high-priestess",
+    "name_vi": "Nữ Tu",
+    "name_en": "The High Priestess",
+    "suit": "major",
+    "number": 2,
+    "keywords_upright": [
+      "Trực giác",
+      "Nguồn sức mạnh bậc cao",
+      "Sự bí ẩn",
+      "Tiềm thức"
+    ],
+    "keywords_reversed": [
+      "Chuyện bị giấu kín",
+      "Nhu cầu lắng nghe nội tâm"
+    ],
+    "meaning_upright": "Trực giác, sức mạnh trong tiềm thức, những điều bí ẩn. Trí tuệ, những tri thức bí mật, phần nữ trong nhân cách nam. Một điều gì đó chưa được tiết lộ nhưng phải kiên nhẫn quan sát. Tính hai mặt và bí ẩn. Những ảnh hưởng bí mật ảnh hưởng đến gia đình, công việc và trực giác sẽ gợi ra những giải pháp mới. Sự ảnh hưởng của người phụ nữ.",
+    "meaning_reversed": "Âm mưu, cần lắng nghe tiếng nói của tâm hồn. Thiếu sự hoà hợp bản thân do những rắc rối bởi thiếu tầm nhìn xa. Sự lấn áp của phần nữ tính hoặc trực giác của cá tính này. Sự đàn áp và phớt lờ sự thật, cảm xúc. Người phụ nữ thường không có khả năng hoà hợp với người phụ nữ khác hoặc bản thân họ. Mọi vật và hoàn cảnh không như vẻ bề ngoài.",
+    "meaning_short": "Trực giác, nguồn sức mạnh bậc cao, sự bí ẩn, tiềm thức",
+    "distractors": [
+      "Hoàn thành, hợp nhất, thành tựu, du hành",
+      "Tôn giáo, sự gia nhập nhóm, niềm tin tôn giáo, truyền thống",
+      "Kết thúc, khởi đầu, thay đổi, biến đổi, chuyển tiếp"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-empress",
+    "name_vi": "Hoàng Hậu",
+    "name_en": "The Empress",
+    "suit": "major",
+    "number": 3,
+    "keywords_upright": [
+      "Sự sinh nở",
+      "Nữ tính",
+      "Vẻ đẹp",
+      "Tự nhiên",
+      "Sung túc"
+    ],
+    "keywords_reversed": [
+      "Cản trở sáng tạo",
+      "Phụ thuộc vào người khác"
+    ],
+    "meaning_upright": "Tươi tốt, sự nữ tính, sắc đẹp, tự nhiên, giàu tình cảm. Sự tiến tới hạnh phúc và an toàn. Sự sáng tạo trong tài chính, tình yêu, việc làm cha mẹ. Sự quan tâm của gia đình, sự phong phú, giàu về thể chất. Sự màu mỡ, an toàn, đạt được các mục tiêu và tăng trưởng.",
+    "meaning_reversed": "Sự phụ thuộc vào người khác. Những vấn đề về gia đình, khó khăn tài chính, thiếu ảnh hưởng và thành tích, thiếu sáng tạo và có các vấn đề trong các mối quan hệ. Sự vô sinh, hoặc cằn cỗi, lộn xộn, sự mang thai ngoài ý muốn. Nghèo nàn.",
+    "meaning_short": "Sự sinh nở, nữ tính, vẻ đẹp, tự nhiên, sung túc",
+    "distractors": [
+      "Có kiểm soát, sức mạnh ý chí, chiến thắng, quyết đoán",
+      "Tai họa, biến động, thay đổi đột ngột, tiết lộ",
+      "Kết thúc, khởi đầu, thay đổi, biến đổi, chuyển tiếp"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-emperor",
+    "name_vi": "Hoàng Đế",
+    "name_en": "The Emperor",
+    "suit": "major",
+    "number": 4,
+    "keywords_upright": [
+      "Quyền lực",
+      "Lãnh đạo",
+      "Kết cấu",
+      "Nền tảng vững chắc"
+    ],
+    "keywords_reversed": [
+      "Thống trị",
+      "Kiểm soát quá mức",
+      "Cứng nhắc",
+      "Không nhân nhượng"
+    ],
+    "meaning_upright": "Uy quyền, hình mẫu người cha, trụ cột, nền tảng vững chắc. Tính cạnh tranh, tính mạnh mẽ trong phát triển và thực hiện. Quyền hạn, cơ cấu, những căn cước chính phủ tập đoàn. Sức mạnh thế gian, khả năng điều khiển bản thân nhờ kinh nghiệm có được. Khả năng gánh vác trách nhiệm. Cái tôi mạnh mẽ, tham vọng cùng khả năng đạt kết quả lâu dài.",
+    "meaning_reversed": "Sự cống hiến, kiềm chế, sự cứng nhắc, bảo thủ, không linh hoạt. Mất mát hay ác cảm của nhà chức trách, tập đoàn, chính phủ hay cha mẹ. Sự non nớt, do dự, sự yếu kém; bị bạn bè, đồng nghiệp lôi kéo.",
+    "meaning_short": "Quyền lực, lãnh đạo, kết cấu, nền tảng vững chắc",
+    "distractors": [
+      "Ảo tưởng, sợ hãi, lo lắng, bất an, tiềm thức",
+      "Khởi đầu, ngây thơ, tự phát, tinh thần tự do",
+      "Sức mạnh, can đảm, kiên nhẫn, kiểm soát, đồng cảm"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-hierophant",
+    "name_vi": "Đại Tư Giáo",
+    "name_en": "The Hierophant",
+    "suit": "major",
+    "number": 5,
+    "keywords_upright": [
+      "Tôn giáo",
+      "Sự gia nhập nhóm",
+      "Niềm tin tôn giáo",
+      "Truyền thống",
+      "Đức tin"
+    ],
+    "keywords_reversed": [
+      "Sự giới hạn",
+      "Thử thách hiện trạng"
+    ],
+    "meaning_upright": "Tôn giáo, ý thức nhóm, sự thích hợp, truyền thống, niềm tin. Nghi thức và thủ tục, hướng dẫn và thẩm quyền tôn giáo, giáo dục theo ý nghĩa chính thức của nó. Nguời tìm kiếm kiến thức và trí tuệ. Lời khuyên tốt, tư vấn xây dựng tốt giảng dạy. Hôn nhân, quan hệ đối tác và đạo đức.",
+    "meaning_reversed": "Sự hạn chế, thách thức hiện trạng. Lời khuyên đáng ngờ hay gây lạc lối, sự vu cáo và tuyên truyền, cảnh giác với ấn tượng ban đầu. Bóp méo sự thật và thời điểm xấu để ký kết các thỏa thuận. Những quảng cáo sai lệch, không theo thói thường và từ chối các giá trị gia đình.",
+    "meaning_short": "Tôn giáo, sự gia nhập nhóm, niềm tin tôn giáo, truyền thống",
+    "distractors": [
+      "Tình yêu, sự hòa hợp, các mối quan hệ",
+      "Sự trì hoãn, sự hạn chế, buông lỏng, hy sinh",
+      "Cân bằng, điều độ, kiên nhẫn, mục đích, có ý nghĩa"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-lovers",
+    "name_vi": "Tình yêu",
+    "name_en": "The Lovers",
+    "suit": "major",
+    "number": 6,
+    "keywords_upright": [
+      "Tình yêu",
+      "Sự hòa hợp",
+      "Các mối quan hệ",
+      "Liên kết về giá trị",
+      "Sự lựa chọn"
+    ],
+    "keywords_reversed": [
+      "Sự không hòa thuận",
+      "Mất cân bằng",
+      "Sai lệch giá trị"
+    ],
+    "meaning_upright": "Tình yêu, sự đoàn kết, các mối quan hệ, giá trị liên kết, sự lựa chọn. Sự hài hòa và liên hiệp, lựa chọn bằng trực giác chứ không phải trí tuệ. Đưa ra những quyết định khó khăn nhưng không nhất thiết về tình yêu. Một vài dạng của sự kiểm tra và xem xét về những cam kết. CÙng tư tưởng, sự hòa hợp và liên hiệp bên trong, khả năng tiên đoán. Có thể là cuộc tranh đấu giữa hai đường.",
+    "meaning_reversed": "Sự không đồng điệu, mất cân bằng, sai lệch giá trị. Mâu thuẫn, lường gạt, bất hòa, tính hai mặt và sự xung đột bên trong bản thân. Sự vô đạo, những rối loạn về tình cảm. Sự chưa giải quyết, trì hoãn và lời cảnh báo về việc không nên lựa chọn lúc này.",
+    "meaning_short": "Tình yêu, sự hòa hợp, các mối quan hệ",
+    "distractors": [
+      "Công bằng, thẳng thắn, thật thà, nhân quả, có quy luật",
+      "Cân bằng, điều độ, kiên nhẫn, mục đích, có ý nghĩa",
+      "Tôn giáo, sự gia nhập nhóm, niềm tin tôn giáo, truyền thống"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-chariot",
+    "name_vi": "Xe ngựa La Mã",
+    "name_en": "The Chariot",
+    "suit": "major",
+    "number": 7,
+    "keywords_upright": [
+      "Có kiểm soát",
+      "Sức mạnh ý chí",
+      "Chiến thắng",
+      "Quyết đoán",
+      "Kiên định"
+    ],
+    "keywords_reversed": [
+      "Thiếu kiểm soát và định hướng",
+      "Hay gân hấn"
+    ],
+    "meaning_upright": "Sự điều khiển, sức mạnh tinh thần, chiến thắng, quyết đoán, quyết tâm. Sự chiến thắng nghịch cảnh, vượt quanh những trở ngại của cuộc sống, tính quyết định và tham vọng trong việc đạt được mục tiêu của một người, một chiến thắng xứng đáng. Thời kỳ của sự kết thúc đấu tranh trong thành công. Tự",
+    "meaning_reversed": "Thiếu kiểm soát, lạc lối, hiếu chiến. Sự coi thường người khác, ganh tị, hám lợi. Mất quyền kiểm soát và sự hỗn loạn trong cuộc sống cá nhân do sai sót của bản thân. Sự mất cân bằng, sự phá hủy. Lời cảnh báo đối với tham vọng và kỳ vọng quá cao. Việc tiếp tục những tư tưởng lỗi thời và truyền thống.",
+    "meaning_short": "Có kiểm soát, sức mạnh ý chí, chiến thắng, quyết đoán",
+    "distractors": [
+      "Tôn giáo, sự gia nhập nhóm, niềm tin tôn giáo, truyền thống",
+      "Sự trì hoãn, sự hạn chế, buông lỏng, hy sinh",
+      "Xét xử, tái sinh, tiếng gọi thầm kín, xá tội"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "strength",
+    "name_vi": "Sức Mạnh",
+    "name_en": "Strength",
+    "suit": "major",
+    "number": 8,
+    "keywords_upright": [
+      "Sức mạnh",
+      "Can đảm",
+      "Kiên nhẫn",
+      "Kiểm soát",
+      "Đồng cảm"
+    ],
+    "keywords_reversed": [
+      "Yếu đuối",
+      "Thiếu tự tin",
+      "Thiếu khả năng tự kiềm chế"
+    ],
+    "meaning_upright": "Sức mạnh, lòng can đảm, sự kiên nhẫn, sự kiểm soát, lòng trắc ẩn. Sự can đảm, điều khiển bản thân. Những đức tính của sự dũng cảm. Sức mạnh của tình yêu. Điều khiển cảm xúc chống lại những bản năng cơ bản của bản thân. Quyết tâm. Sự rộng lượng, sức mạnh và quyền lực trong tầm kiểm soát.",
+    "meaning_reversed": "Sự yếu đuối, nghi ngờ bản thân, không nghiêm khắc với bản thân. Sức mạnh sử dụng sai lầm. Thất bại, thiếu ý chí. Cảm thấy không thỏa đáng. Bi quan. Đầu hàng những việc không đáng. Chuyên chế, sự nhượng bộ. Không có khả năng hành động.",
+    "meaning_short": "Sức mạnh, can đảm, kiên nhẫn, kiểm soát, đồng cảm",
+    "distractors": [
+      "Quyền lực, kỹ năng, sự tập trung, hành động, tháo vát",
+      "Tình yêu, sự hòa hợp, các mối quan hệ",
+      "Sự sinh nở, nữ tính, vẻ đẹp, tự nhiên, sung túc"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-hermit",
+    "name_vi": "Ẩn Sĩ",
+    "name_en": "The Hermit",
+    "suit": "major",
+    "number": 9,
+    "keywords_upright": [
+      "Tìm kiếm linh hồn",
+      "Xem xét nội tâm",
+      "Cô đơn",
+      "Tiềm thức mách bảo"
+    ],
+    "keywords_reversed": [
+      "Sự cô lập",
+      "Sự cô đơn",
+      "Sự rút lui"
+    ],
+    "meaning_upright": "Đi tìm bản thân, xem xét nội tâm, cô đơn, sự dẫn lối từ bên trong/tiềm thức. Cẩn thận. Thận trọng. Cần sự khôn ngoan. Tư vấn. Điềm tĩnh nội tâm. Nhu cầu chạm vào nguồn lực bên trong của bản thân. Sự đồng hóa, lập kế hoạch. Một lời hướng dẫn khôn ngoan hoặc cố vấn tâm linh. Thời điểm để lùi lại và phản ứng theo hoàn cảnh.",
+    "meaning_reversed": "Sự cô lập, cô đơn, sự rút lui. Từ chối tư vấn hoặc trợ giúp. Chưa trưởng thành. Tự cô lập khỏi mọi người. Một phản ứng tiêu cực đối với sự giúp đỡ. Những hoài nghi không có căn cứv ề ý đồ của người khác. Lơ đễnh trong hành động, quyết định. Tiếp tục những thói quen xấu hay cuộc sống không làm việc. Bướng bỉnh một cách ngu ngốc. Dựa vào tài nguyên của bản thân là không đủ.",
+    "meaning_short": "Tìm kiếm linh hồn, xem xét nội tâm, cô đơn",
+    "distractors": [
+      "Tình yêu, sự hòa hợp, các mối quan hệ",
+      "Quyền lực, lãnh đạo, kết cấu, nền tảng vững chắc",
+      "Sự lệ thuộc, cám dỗ, tình dục, chủ nghĩa duy vật"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "wheel-of-fortune",
+    "name_vi": "Bánh xe vận mệnh",
+    "name_en": "Wheel of Fortune",
+    "suit": "major",
+    "number": 10,
+    "keywords_upright": [
+      "May mắn",
+      "Số phận",
+      "Chu kỳ cuộc sống",
+      "Định mệnh",
+      "Bước ngoặt"
+    ],
+    "keywords_reversed": [
+      "Suýt may mắn",
+      "Các lực lượng xấu bên ngoài",
+      "Mất kiểm soát"
+    ],
+    "meaning_upright": "Điềm may, vòng đời, định mệnh, 1 bước ngoặt. Thành công dễ dàng. Điều tốt đến bất ngờ. Những sự trùng hợp. May mắn. Sự khởi đầu của một chu kì mới. Sự thay đổi tích cực. Lá bài của vận may, sự xuất hiện của số phận.",
+    "meaning_reversed": "Điềm rủi, ảnh hưởng xấu, mất kiểm soát. Vận xui đến bất ngờ. Chống lại sự thay đổi. Sự gián đoạn bất ngờ. Một lời cảnh báo về việc đánh bạc. Những khó khăn, sự trì hoãn.",
+    "meaning_short": "May mắn, số phận, chu kỳ cuộc sống, định mệnh, bước ngoặt",
+    "distractors": [
+      "Tìm kiếm linh hồn, xem xét nội tâm, cô đơn",
+      "Quyền lực, lãnh đạo, kết cấu, nền tảng vững chắc",
+      "Niềm hy vọng, tâm linh, sự đổi mới, nguồn cảm hứng"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "justice",
+    "name_vi": "Công Lý",
+    "name_en": "Justice",
+    "suit": "major",
+    "number": 11,
+    "keywords_upright": [
+      "Công bằng",
+      "Thẳng thắn",
+      "Thật thà",
+      "Nhân quả",
+      "Có quy luật"
+    ],
+    "keywords_reversed": [
+      "Không công bằng",
+      "Thiếu minh bạch",
+      "Không trung thực"
+    ],
+    "meaning_upright": "Công lý, sự công bằng, sự thật, nguyên do và ảnh hưởng, luật lệ. Giải quyết các xung đột một cách thuận lợi và thân thiện. Vinh quang vượt qua sự cố chấp và định kiến. Hành động đúng luật pháp. Tranh tụng. Hợp đồng. Giải quyết. Li dị. Đôi khi kết hôn vì những vấn đề khác thường thì chỉ là cuộc hôn nhân hợp đồng. Những văn bản pháp luật hoặc tài chính là một phần của sự",
+    "meaning_reversed": "Sự không công bằng, thiếu trách nhiệm, không trung thực. Sự bất công. Bất bình đẳng và thiên vị. Những sự tách ra còn chưa thông qua hay hợp pháp hóa. Sự trì hoãn. Sự không cân bằng. Rắc rối xung quanh các vấn đề pháp lý hay thuế. Các cuộc đàm phán phức tạp, sự phán quyết không công bằng hoặc trì hoãn.",
+    "meaning_short": "Công bằng, thẳng thắn, thật thà, nhân quả, có quy luật",
+    "distractors": [
+      "Sức mạnh, can đảm, kiên nhẫn, kiểm soát, đồng cảm",
+      "Tôn giáo, sự gia nhập nhóm, niềm tin tôn giáo, truyền thống",
+      "Niềm hy vọng, tâm linh, sự đổi mới, nguồn cảm hứng"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; TAROT_CHU_GIAI.docx"
+  },
+  {
+    "id": "the-hanged-man",
+    "name_vi": "Người treo cổ",
+    "name_en": "The Hanged Man",
+    "suit": "major",
+    "number": 12,
+    "keywords_upright": [
+      "Sự trì hoãn",
+      "Sự hạn chế",
+      "Buông lỏng",
+      "Hy sinh"
+    ],
+    "keywords_reversed": [
+      "Khốn khổ",
+      "Do dự",
+      "Trì hoãn"
+    ],
+    "meaning_upright": "Sự đình chỉ, hạn chế, sự buông xuôi, sự hi sinh. Tự nguyện hi sinh vì một mục tiêu đáng giá. Tạm thời đình chỉ tiến trình. Tính linh hoạt của trí óc và sẵn sàng thích ứng để thay đổi. Hi sinh trong hiện tại để thành công trong tương lai. Một thời kỳ chờ đợi. Sự tái sinh. Hi sinh cái này để có cái khác. Sự",
+    "meaning_reversed": "Tử vì đạo, nỗi thống khổ, thiếu quyết đoán, trì hoãn. Sự mất mát. Thiếu cam kết. Sự lo lắng về những thứ vật chất và ích kỷ. Áp bức. Sự thờ ơ trong việc theo đuổi các mục tiêu. Thất bại trong hành động, không có khả năng tiến lên phía trước hoặc tiến bộ.",
+    "meaning_short": "Sự trì hoãn, sự hạn chế, buông lỏng, hy sinh",
+    "distractors": [
+      "Kết thúc, khởi đầu, thay đổi, biến đổi, chuyển tiếp",
+      "Trực giác, nguồn sức mạnh bậc cao, sự bí ẩn, tiềm thức",
+      "Niềm hy vọng, tâm linh, sự đổi mới, nguồn cảm hứng"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "death",
+    "name_vi": "Cái Chết",
+    "name_en": "Death",
+    "suit": "major",
+    "number": 13,
+    "keywords_upright": [
+      "Kết thúc",
+      "Khởi đầu",
+      "Thay đổi",
+      "Biến đổi",
+      "Chuyển tiếp"
+    ],
+    "keywords_reversed": [
+      "Kháng cự lại thay đổi",
+      "Không thể tiến lên"
+    ],
+    "meaning_upright": "Sự kết thúc, sự bắt đầu, thay đổi, chuyển đổi, chuyển tiếp. Bắt đầu một cuộc sống mới. Sự biến đổi và thay đổi hoàn cảnh. Những thay đổi lớn. Sự kết thúc của một giai đoạn trong cuộc sống đã phục vụ cho mục đích của nó. Đột ngột và hoàn toàn thay đổi hoàn cảnh, cách sống, các hành vi dựa trên các sự kiện và hành động trong quá khứ. Thay đổi.",
+    "meaning_reversed": "Không chịu thay đổi, không thể tiến lên. Sự thay đổi một cách đau đớn và khó chịu. Sự từ chối đối mặt với nỗi sợ thay đổi hay tự thay đổi. Quán tính. Sự tê liệt. Tình trạng kiệt sức thể chất, tinh thần hay cảm xúc.",
+    "meaning_short": "Kết thúc, khởi đầu, thay đổi, biến đổi, chuyển tiếp",
+    "distractors": [
+      "Khởi đầu, ngây thơ, tự phát, tinh thần tự do",
+      "Sự sinh nở, nữ tính, vẻ đẹp, tự nhiên, sung túc",
+      "Sự lệ thuộc, cám dỗ, tình dục, chủ nghĩa duy vật"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "temperance",
+    "name_vi": "Sự ôn hoà",
+    "name_en": "Temperance",
+    "suit": "major",
+    "number": 14,
+    "keywords_upright": [
+      "Cân bằng",
+      "Điều độ",
+      "Kiên nhẫn",
+      "Mục đích",
+      "Có ý nghĩa"
+    ],
+    "keywords_reversed": [
+      "Thiếu cân bằng",
+      "Thái quá",
+      "Thiếu tầm nhìn lâu dài"
+    ],
+    "meaning_upright": "Sự cân bằng, sự tiết chế, điều độ, kiên nhẫn, mục đích, ý nghĩa. Kết hợp. Hợp tác. Phối hợp. Đổi mới thông qua sự kết hợp. Ngoại giao. Đàm phán thành công. Sự trưởng thành trong viêc giải quyết những vấn đề nhất định. Một tính khí bình tĩnh, cân bằng, triển vọng. Nhưng ý nghĩa chiết tự, chừng mực trong cảm giác về hòa điệu, sự cân bằng. Quản lí tốt. Khả năng thích ứng với thay đổi hoàn cảnh.",
+    "meaning_reversed": "Mất cân bằng, vượt quá giới hạn, thiếu sự nhìn xa trông rộng. Sự mất cân bằng. Một phán quyết tồi, hay thay đổi quyết định. Xung đột lợi ích. Sự căng thẳng thể chất. Những bất đồng. Bồn chồn và bất ổn định, cố gắng kết hợp quá nhiều hoặc sai yếu tố trong một thời gian ngắn.",
+    "meaning_short": "Cân bằng, điều độ, kiên nhẫn, mục đích, có ý nghĩa",
+    "distractors": [
+      "Công bằng, thẳng thắn, thật thà, nhân quả, có quy luật",
+      "Có kiểm soát, sức mạnh ý chí, chiến thắng, quyết đoán",
+      "Kết thúc, khởi đầu, thay đổi, biến đổi, chuyển tiếp"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "the-devil",
+    "name_vi": "Ma Quỷ",
+    "name_en": "The Devil",
+    "suit": "major",
+    "number": 15,
+    "keywords_upright": [
+      "Sự lệ thuộc",
+      "Cám dỗ",
+      "Tình dục",
+      "Chủ nghĩa duy vật"
+    ],
+    "keywords_reversed": [
+      "Tách rời",
+      "Phá vỡ tự do",
+      "Phục hồi sức mạnh"
+    ],
+    "meaning_upright": "Nô lệ, tù tội nghiện ngập, tính dục, chủ nghĩa duy vật. Vấn đề tiền bạc. Cảm thấy gánh nặng vật chất trong cuộc sống. Mong muốn vật chất. Cảm giác thất vọng và áp bức. Sắc. Dục. Kiến thức của bản thân về nhu cầu, ham muốn. Sự an toàn so với sự sáng tạo hay tinh thần.",
+    "meaning_reversed": "Sự tháo bỏ, tách rời, sự tự do, lấy lại sức mạnh, quyền lực. Cái ác thật sự. Lạm dụng quyền lực. Thành công nhờ vào loại trừ những thứ khác. Tham vọng không kiểm soát được. Lòng tham đối với một người, một tình huống hoặc một vật. Thậm chí nghiêm trọng hơn những gì đã nêu.",
+    "meaning_short": "Sự lệ thuộc, cám dỗ, tình dục, chủ nghĩa duy vật",
+    "distractors": [
+      "Trực giác, nguồn sức mạnh bậc cao, sự bí ẩn, tiềm thức",
+      "Kết thúc, khởi đầu, thay đổi, biến đổi, chuyển tiếp",
+      "Xét xử, tái sinh, tiếng gọi thầm kín, xá tội"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "the-tower",
+    "name_vi": "Ngọn Tháp",
+    "name_en": "The Tower",
+    "suit": "major",
+    "number": 16,
+    "keywords_upright": [
+      "Tai họa",
+      "Biến động",
+      "Thay đổi đột ngột",
+      "Tiết lộ"
+    ],
+    "keywords_reversed": [
+      "Tránh tai họa",
+      "Sợ thay đổi"
+    ],
+    "meaning_upright": "Tai họa, thay đổi đột ngột, chấn động, sự tiết lộ, khám phá. Gián đoạn. Xung đột. Sự thay đổi. Sự lật đổ cuộc sống hiện tại. Những thay đổi lớn. Sự phá vỡ những thói quen cũ. Hủy hoại và xáo trộn. Chấn động một cách kịch tính. Thay đổi nơi cư trú hoặc công việc hoặc cả hai cùng một lúc. Hành động lan rộng và ảnh hưởng. Cuối cùng là giác ngộ và tự do.",
+    "meaning_reversed": "Sự trốn tránh tai họa, sự sợ hãi thay đổi. Tiêu cực. Hạn chế những ham muốn, bị cầm tù. Ít nghiêm trọng hơn khi bài xuôi. Sự thay đổi quyết liệt có thể lấy đi quyền tự do ngôn luận cá nhân. Đôi khi là sự phá sản hoặc bị cầm tù. Bất thình lình thay đổi không kiểm soát được.",
+    "meaning_short": "Tai họa, biến động, thay đổi đột ngột, tiết lộ",
+    "distractors": [
+      "Tình yêu, sự hòa hợp, các mối quan hệ",
+      "Quyền lực, lãnh đạo, kết cấu, nền tảng vững chắc",
+      "Khởi đầu, ngây thơ, tự phát, tinh thần tự do"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "the-star",
+    "name_vi": "Ngôi Sao",
+    "name_en": "The Star",
+    "suit": "major",
+    "number": 17,
+    "keywords_upright": [
+      "Niềm hy vọng",
+      "Tâm linh",
+      "Sự đổi mới",
+      "Nguồn cảm hứng",
+      "Sự thanh bình"
+    ],
+    "keywords_reversed": [
+      "Thiếu niềm tin",
+      "Nỗi tuyệt vọng",
+      "Sự chán nản"
+    ],
+    "meaning_upright": "Hi vọng, mang tính tinh thần, sự phục hồi, tái sinh, cảm hứng, thanh bình. Hi vọng tươi mới và sự đổi mới. Chữa lành vết thương cũ. Hy vọng, sự đổi mới của đức tin và hy vọng. Tình yêu tinh thần. Mở rộng tầm nhìn về thể chất và tinh thần, hứa và thực hiện. Cảm hứng. Ảnh hưởng đến những người khác. Sức mạnh, sự tin cậy, bảo vệ.",
+    "meaning_reversed": "Thiếu tin tưởng, tuyệt vọng, mất can đảm. Nghi ngờ bản thân. Cứng đầu. Sự miễn cưỡng, không có khả năng thích nghi với sự thay đổi hoàn cảnh và chấp nhận những cơ hội có được nhờ đó. Thiếu sự tin tưởng, nghi ngờ. Trở ngại tới hạnh phúc. Không có khả năng tự do thể hiện bản thân. Tâm trí cứng rắn.",
+    "meaning_short": "Niềm hy vọng, tâm linh, sự đổi mới, nguồn cảm hứng",
+    "distractors": [
+      "Niềm vui, sự ấm áp, thành công, mặt tích cực, sinh khí",
+      "Công bằng, thẳng thắn, thật thà, nhân quả, có quy luật",
+      "May mắn, số phận, chu kỳ cuộc sống, định mệnh, bước ngoặt"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "the-moon",
+    "name_vi": "Mặt Trăng",
+    "name_en": "The Moon",
+    "suit": "major",
+    "number": 18,
+    "keywords_upright": [
+      "Ảo tưởng",
+      "Sợ hãi",
+      "Lo lắng",
+      "Bất an",
+      "Tiềm thức"
+    ],
+    "keywords_reversed": [
+      "Thoát khỏi nỗi sợ hãi",
+      "Bất hạnh",
+      "Bối rối"
+    ],
+    "meaning_upright": "Ảo ảnh, sợ hãi, lo lắng, không an toàn, tiềm thức. Trí tưởng tượng. Những giấc mơ và ấn tượng tâm linh. Những công việc tâm linh. Ảo giác. Không có khả năng nhìn thấy những việc rõ ràng khiến đôi khi bản thân buồn chán. Không thể kiểm soát cuộc sống hàng ngày. Tâm trí vô thức.",
+    "meaning_reversed": "Thoát khỏi sợ hãi, bất hạnh, bối rối. Ảnh hưởng như trên nhưng có phần phóng đại hơn. Cần sự bí mật. Dối lừa. Ảo giác. Trốn vào những giấc mơ ban ngày để khỏi đối phó với thực tại. Không có khả năng nhìn nhận thực tế từ ảo tưởng. Người gian trá. Những thế lực bí ẩn. Thủ đoạn gian trá. Đôi khi không thể nói sự thật. Thất vọng và cần sự giúp đỡ một cách tuyệt vọng.",
+    "meaning_short": "Ảo tưởng, sợ hãi, lo lắng, bất an, tiềm thức",
+    "distractors": [
+      "Niềm hy vọng, tâm linh, sự đổi mới, nguồn cảm hứng",
+      "Hoàn thành, hợp nhất, thành tựu, du hành",
+      "Tìm kiếm linh hồn, xem xét nội tâm, cô đơn"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "the-sun",
+    "name_vi": "Mặt Trời",
+    "name_en": "The Sun",
+    "suit": "major",
+    "number": 19,
+    "keywords_upright": [
+      "Niềm vui",
+      "Sự ấm áp",
+      "Thành công",
+      "Mặt tích cực",
+      "Sinh khí"
+    ],
+    "keywords_reversed": [
+      "Cảm giác chán nản tạm thời",
+      "Thiếu thành công"
+    ],
+    "meaning_upright": "Niềm vui, sự ấm áp, thành công, tích cực, tràn đầy sức sống. Sự bằng lòng và hạnh phúc trong việc đạt tới thành công. Sức khỏe tốt. Sức sống về mặt tinh thần, tâm thần, thể chất. Học tập và thành công. Phần thưởng. Sự hoan nghênh. Sự thừa nhận. Con cái. Năng lượng phong phú. Thành tựu, niềm vui và hạnh phúc.",
+    "meaning_reversed": "Áp lực tạm thời, thiếu sự thành công. Những vấn đề về quan hệ đối tác, hôn nhân. Giống như là bài xuôi nhưng bị suy giảm. Những cam kết và hợp đồng bị phá vỡ. Sự thất bại, sự kiêu ngạo. Mối quan hệ khó khăn. Tính kiêu căng, mẫn cám. Xét đoán sai. Hạnh phúc bị trì hoãn.",
+    "meaning_short": "Niềm vui, sự ấm áp, thành công, mặt tích cực, sinh khí",
+    "distractors": [
+      "Sự sinh nở, nữ tính, vẻ đẹp, tự nhiên, sung túc",
+      "Niềm hy vọng, tâm linh, sự đổi mới, nguồn cảm hứng",
+      "Tai họa, biến động, thay đổi đột ngột, tiết lộ"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "judgement",
+    "name_vi": "Phán Quyết",
+    "name_en": "Judgement",
+    "suit": "major",
+    "number": 20,
+    "keywords_upright": [
+      "Xét xử",
+      "Tái sinh",
+      "Tiếng gọi thầm kín",
+      "Xá tội"
+    ],
+    "keywords_reversed": [
+      "Thiếu tự tin",
+      "Thiếu cân nhắc"
+    ],
+    "meaning_upright": "Sự phán xét, tái sinh, tiếng gọi tâm hồn, sự tha tội. Sự thay đổi và cải tiến. Kết quả thỏa đáng cho 1 vấn đề cụ thể hoặc giai đoạn của cuộc sống. Niềm vui trong thành tựu. Sự thức tỉnh. Sự tái sinh. Thời điểm tốt để đổi nghề. Đổi mới, sức khỏe, sức sống và tinh thần tỉnh táo. Đôi khi chỉ ra các quyết định quan trọng đang chờ giải quyết sẽ thay đổi mô hình của cuộc sống cho tốt hơn.",
+    "meaning_reversed": "Nghi ngờ bản thân, không chịu nhìn nhận bản thân. Trì trệ. Sợ hãi thay đổi và đôi khi sợ chết. Thiếu tiến bộ vì không thực hiện các quyết định quan trọng, mất mát và chia ly, không nhất thiết phải bền vững. Tội lỗi.",
+    "meaning_short": "Xét xử, tái sinh, tiếng gọi thầm kín, xá tội",
+    "distractors": [
+      "Hoàn thành, hợp nhất, thành tựu, du hành",
+      "Quyền lực, kỹ năng, sự tập trung, hành động, tháo vát",
+      "Tình yêu, sự hòa hợp, các mối quan hệ"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "the-world",
+    "name_vi": "Thế Giới",
+    "name_en": "The World",
+    "suit": "major",
+    "number": 21,
+    "keywords_upright": [
+      "Hoàn thành",
+      "Hợp nhất",
+      "Thành tựu",
+      "Du hành"
+    ],
+    "keywords_reversed": [
+      "Chưa hoàn tất",
+      "Chưa kết thúc"
+    ],
+    "meaning_upright": "Sự hoàn thành, đầy đủ, sự hợp nhất, sự đạt được, thám hiểm, du lịch. Thành tựu. Hoàn tất một chu trình cá nhân, một loạt sự kiện hay một chương của cuộc đời. Thành công. Một đỉnh cao của sự kiện. Một cảm giác về sự đầy đủ.",
+    "meaning_reversed": "Thiếu đầy đủ, thiếu kết thúc. Thất vọng. Sự chậm trễ hoàn tất. Sợ hãi thay đổi. Không có khả năng mang đến một kết thúc thỏa mãn. Chống lại sự thay đổi. Thiếu tin tưởng. Mặc dù là lá ngược nhưng là một dấu hiệu cho thấy sự kiện chưa đi đến một kết luận, nhưng sắp hoàn thành. Do dự.",
+    "meaning_short": "Hoàn thành, hợp nhất, thành tựu, du hành",
+    "distractors": [
+      "Sự trì hoãn, sự hạn chế, buông lỏng, hy sinh",
+      "Tôn giáo, sự gia nhập nhóm, niềm tin tôn giáo, truyền thống",
+      "Khởi đầu, ngây thơ, tự phát, tinh thần tự do"
+    ],
+    "source_file": "HD_WAITE_SMITH.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "ace-of-cups",
+    "name_vi": "Át Cốc",
+    "name_en": "Ace of Cups",
+    "suit": "cups",
+    "number": 1,
+    "keywords_upright": [
+      "Tình yêu",
+      "Khao khát",
+      "Sáng tạo",
+      "Cảm xúc mãnh liệt"
+    ],
+    "keywords_reversed": [
+      "Cảm xúc bị kiềm nén",
+      "Ngăn chặn"
+    ],
+    "meaning_upright": "Lá bài Ace of Cup mô tả một bàn tay xuất phát từ đám mây, trên bàn tay xuất hiện một chiếc cốc. Trong chiếc cốc có những giọt nước tinh khiết đại diện cho sự thuần khiết, ngây thơ trong tình yêu. Chiếc cốc có tổng thể năm dòng nước đại diện cho sức mạnh của trực giác, đại diện cho tiếng nói sâu thẳm trong tâm hồn mỗi người. Nếu muốn có được hạnh phúc và sự thành công thì buộc bạn phải lắng nghe tiếng nói từ bên trong để biết chính xác mình muốn gì. Ace of Cup xuôi ám chỉ rằng đây là giai đoạn lý tưởng để chấm dứt những chuyện đã khiến bạn bận tâm và lưu luyến. Đây là giai đoạn của sự khởi đầu. Bạn sẽ có các mối quan hệ tình cảm mới, sự hài lòng và thỏa mãn sẽ xuất hiện. Mặc khác, lá bài cho rằng những tổn thương từ quá khứ khiến bạn suy sụp và đây là thời gian để bắt đầu lại, hãy cho bản thân mình cơ hội để bắt đầu một hành trình mới. Hãy gác quá khứ sang một bên và tận hưởng những gì ở hiện tại, chỉ có như vậy bạn mới có thể hạnh phúc.",
+    "meaning_reversed": "Ace of Cups ngược kêu gọi bạn hãy kiềm nén cảm xúc để đạt được những lợi ích tốt đẹp hơn. Ví dụ, khi mối quan hệ kết thúc, bạn sẽ muốn bật khóc thật to nhưng Ace of Cups khuyên bạn hãy cố gắng kiềm nén nước mắt và cố gắng để lấy lại cân bằng. Đôi khi, bạn thể hiện cảm xúc quá mức, lộ ra những yếu điểm của bản thân hoặc là tệ hơn, vô tình tổn hại đến những người xung quanh. Hãy cố gắng thể hiện cảm xúc của bản thân ở một mức độ vừa phải để bạn có thể tiếp tục cuộc sống một cách cân bằng, ổn định.",
+    "meaning_short": "Tình yêu, khao khát, sáng tạo, cảm xúc mãnh liệt",
+    "distractors": [
+      "Tình yêu hợp nhất, sự hợp tác, sự thu hút",
+      "Ăn mừng, tình bạn, sự sáng tạo, cộng đồng",
+      "Mong ước được thực hiện, thoải mái, hạnh phúc, hài lòng"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "two-of-cups",
+    "name_vi": "Hai Cốc",
+    "name_en": "Two of Cups",
+    "suit": "cups",
+    "number": 2,
+    "keywords_upright": [
+      "Tình yêu hợp nhất",
+      "Sự hợp tác",
+      "Sự thu hút",
+      "Các mối quan hệ"
+    ],
+    "keywords_reversed": [
+      "Tan vỡ",
+      "Sự mất cân bằng trong mối quan hệ",
+      "Thiếu hòa hợp"
+    ],
+    "meaning_upright": "Lá bài Two of Cups xuôi mô tả hình ảnh của một cặp nam nữ đang trao đổi cốc cho nhau. Biểu tượng xuất hiện giữa hai người đại diện cho sự đàm phán, năng lượng và sự hợp tác. Lá bài thường mang nghĩa tích cực khi đề cập tới các mối quan hệ tình cảm. Lá bài chỉ ra rằng mối quan hệ hợp tác mới này sẽ bao gồm sự cân bằng và tôn trọng lẫn nhau. Lá bài xuôi là dấu hiệu của mối quan hệ được xây dựng trên sự tôn trọng và bình đẳng. Bạn bắt đầu cảm nhận được sự ngưỡng mộ của những người xung quanh dành cho mình, họ tôn trọng và đối xử thoải mái với bạn. Lá bài là dấu hiệu tốt về một tình yêu và tình bạn chân thành, những cảm xúc được chia sẻ với nhau giúp bạn đến gần hơn nửa kia.",
+    "meaning_reversed": "Với lá bài Tarot Two of Cups đảo ngược, bạn sẽ gặp rắc rối trong thiết lập quan hệ yêu đương hoặc đối tác mới do sự thiếu tin tưởng hoặc công việc dở dang trong quá khứ. Bạn không thích cởi mở lòng mình và bày tỏ những cảm xúc chân thật, dẫn đến việc tự cô lập bản thân ra khỏi mọi người xung quanh. Cử chỉ và hành vi của bạn đã trở nên quá thận trọng và gượng gạo.",
+    "meaning_short": "Tình yêu hợp nhất, sự hợp tác, sự thu hút",
+    "distractors": [
+      "Cảm giác an toàn về tình cảm, bình tĩnh, trực giác",
+      "Bỏ đi, thất vọng, bị bỏ rơi, thu hồi",
+      "Thiền định, chiêm nghiệm, thờ ơ, tái đánh giá"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "three-of-cups",
+    "name_vi": "Ba Cốc",
+    "name_en": "Three of Cups",
+    "suit": "cups",
+    "number": 3,
+    "keywords_upright": [
+      "Ăn mừng",
+      "Tình bạn",
+      "Sự sáng tạo",
+      "Cộng đồng"
+    ],
+    "keywords_reversed": [
+      "Chuyện tình ái",
+      "“tình tay ba khổ lắm ai ơi”"
+    ],
+    "meaning_upright": "Lá bài mô tả ba cô gái đang nâng cốc ăn mừng với nhau trong một buổi tiệc chúc mừng. Trên đầu mỗi người đều đội những vòng hoa tượng trưng cho sự thỏa mãn và vui vẻ. Họ đứng trên mảnh đất đầy hoa lá tốt tươi, mỉm cười tượng trưng cho sự trưởng thành, vẻ đẹp tâm hồn đang vào kỳ nở rộ. Lá bài Three of Cups xuôi dự đoán một giai đoạn hạnh phúc. Bạn sẽ tạm gác lại những chuyện không vui và dành thời gian tận hưởng cuộc sống bên bạn bè và gia đình. Lá bài còn thể hiện cuộc hội ngộ hạnh phúc với một người bạn thân, người thân trong gia đình. Lá bài có biểu thị một lễ ăn mừng, một dịp kỉ niệm đang đến gần.Nói về việc bạn dành thời gian ở cạnh người bạn có tình cảm trong cuộc sống. Ba người phụ nữ đại diện cho một nhóm bạn chơi thân với nhau, giai đoạn này bạn sẽ nhận được nhiều sự hỗ trợ và quan tâm từ bạn bè hoặc đồng nghiệp. Nếu bạn đang mắc kẹt trong những rắc rối thì lá bài mang đến tín hiệu thời kỳ đen tối sắp kết thúc, hãy suy ngẫm thật kỹ thì bạn sẽ tìm thấy lối ra.",
+    "meaning_reversed": "Trong số những trải bài tình cảm mà tôi đã từng làm, tôi rất ít khi nào nhìn thấy sự có mặt của Three of Cups ngược trong một mối quan hệ có sự xuất hiện của người thứ ba. Thường thì nó nói rằng bạn (người hỏi) chính là người thứ ba và có thể đã chen ngang vào một mối quan hệ, hoặc đang hẹn hò với một người không chung thuỷ. Khi lá này xuất hiện trong một trải bài, hãy nhìn vào các lá khác để biết thêm chi tiết về mối quan hệ này. Nếu bạn thấy Seven of Swords, đó là một sự phản bội hoặc ngoại tình. Nếu bạn nhìn thấy Five of Swords, có thể bạn đã biết về mối quan hệ khác nhưng vờ như không thấy. Còn nếu bạn thấy Devil, hãy suy nghĩ cẩn thận về bản chất của mối quan hệ vì nó có thể chỉ là thú vui thể xác và không lành mạnh.",
+    "meaning_short": "Ăn mừng, tình bạn, sự sáng tạo, cộng đồng",
+    "distractors": [
+      "Tình yêu hợp nhất, sự hợp tác, sự thu hút",
+      "Sum họp, nỗi nhớ, ký ức tuổi thơ, vô tội",
+      "Mất mát, tiếc nuối, thất vọng, mất người thân"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "four-of-cups",
+    "name_vi": "Bốn Cốc",
+    "name_en": "Four of Cups",
+    "suit": "cups",
+    "number": 4,
+    "keywords_upright": [
+      "Thiền định",
+      "Chiêm nghiệm",
+      "Thờ ơ",
+      "Tái đánh giá"
+    ],
+    "keywords_reversed": [
+      "Chán nản",
+      "Bỏ lỡ cơ hội",
+      "Sống khép kín"
+    ],
+    "meaning_upright": "Hình ảnh được mô tả trong lá bài là một chàng thanh niên ngồi dưới gốc cây, anh đang đang suy nghĩ điều gì đó. Dưới đất là ba chiếc cốc và trên không lơ lửng một chiếc cốc khác. Ánh mắt anh ta chỉ tập trung nhìn ba chiếc cốc dưới đất mà không hề hay biết chỉ cần duỗi tay sẽ có chiếc cốc của riêng mình. Lá bài Four of Cups xuôi nói rằng bạn đang mất động lực sống, con đường phía trước dường như không có hướng đi nào. Cuộc sống hiện tại bị trì trệ và bạn chán nản với tất cả đam mê thuở ban đầu. Bất cứ điều gì xảy ra hiện tại đều không khiến bạn quan tâm, thái độ thờ ơ với tất cả là tình trạng hiện tại của bạn. Lá bài ám chỉ chỉ cần quan sát và nhìn lên sẽ thấy một giải pháp cho mọi vấn đề, bạn đang có lối thoát nhưng lại bướng bỉnh không chịu tìm hiểu. Lá bài khuyên rằng bạn nên lấy lại thái độ sống tích cực, mọi vấn đề đều có cách giải quyết. Cuộc sống luôn có những lúc thăng trầm, việc của chúng ta là tự tạo niềm vui cho mình.",
+    "meaning_reversed": "Four of Cups ngược cho thấy rằng có một cơ hội như ý đang xuất hiện, nhưng bạn phải làm việc chăm chỉ để nắm bắt lấy. Nó đang ở trước mắt của bạn đấy, đừng bỏ qua nhé! Bạn quá tập trung vào các vấn đề của bản thân mà bỏ lỡ cơ hội này hoặc thậm chí là không biết rằng nó tồn tại. Hãy mở cửa tiếp nhận mọi cơ hội, và tập trung vào khả năng của bản thân để nắm bắt những cơ hội đó.",
+    "meaning_short": "Thiền định, chiêm nghiệm, thờ ơ, tái đánh giá",
+    "distractors": [
+      "Mong ước được thực hiện, thoải mái, hạnh phúc, hài lòng",
+      "Cảm giác an toàn về tình cảm, bình tĩnh, trực giác",
+      "Cân bằng cảm xúc và kiểm soát cảm xúc, sự hào phóng"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "five-of-cups",
+    "name_vi": "Năm Cốc",
+    "name_en": "Five of Cups",
+    "suit": "cups",
+    "number": 5,
+    "keywords_upright": [
+      "Mất mát",
+      "Tiếc nuối",
+      "Thất vọng",
+      "Mất người thân"
+    ],
+    "keywords_reversed": [
+      "Vượt qua",
+      "Chấp nhận",
+      "Tha thứ"
+    ],
+    "meaning_upright": "Five of Cups nói về việc chưa hoàn thành hiện thực hoặc không đạt được kết quả mong đợi. Bạn đang cảm thấy thất vọng vì một tình huống đã không diễn ra như bạn hy vọng, và thay vì lập ra một kế hoạch khác, bạn lại đắm mình trong tự dằn vặt và hối tiếc về những gì đã bị mất. Nước đổ từ ly cho thấy nguyên nhân gây ra hối tiếc nghiêng về cảm xúc hơn là tài chính. Bạn đang lao nhanh xuống đáy tuyệt vọng với cuộc sống và ngày càng bi quan về tương lai của mình. Five of Cups cho thấy bạn đang gặp khó khăn khi cố quên đi quá khứ và rút kinh nghiệm từ những sai lầm. Lá này thường phản ánh một người đang bị cuốn vào quá khứ và không thể tiếp bước, nên đã đánh mất những cơ hội mới. Kỷ niệm cay đắng trong quá khứ tiếp tục làm phiền bạn, và những trách nhiệm cho hành động trong quá khứ cứ đè nặng lên vai bạn. Tưởng chừng như mọi thứ đã đi vào bế tắc nhưng ngoài việc chỉ ra trọng điểm của vấn đề, Tarot còn giúp bạn tìm ra một con đường đúng đắn.",
+    "meaning_reversed": "Five of Cups ngược nói về việc đứng dậy từ hối tiếc và chấp nhận quá khứ. Bây giờ, bạn bắt đầu nhận ra những tác động của quá khứ và đánh giá cao những bài học rút ra từ kinh nghiệm. Bạn thậm chí có thể nhận ra giá trị của kinh nghiệm đau đớn trong một phạm vi rộng lớn hơn nhằm chuẩn bị cho những kinh nghiệm sau. Bạn đã sẵn sàng đối mặt với hai chiếc ly còn lại và phát triển tình cảm của mình.",
+    "meaning_short": "Mất mát, tiếc nuối, thất vọng, mất người thân",
+    "distractors": [
+      "Hoà thuận, hôn nhân, hạnh phúc, liên kết",
+      "Bỏ đi, thất vọng, bị bỏ rơi, thu hồi",
+      "Cảm giác an toàn về tình cảm, bình tĩnh, trực giác"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "six-of-cups",
+    "name_vi": "Sáu Cốc",
+    "name_en": "Six of Cups",
+    "suit": "cups",
+    "number": 6,
+    "keywords_upright": [
+      "Sum họp",
+      "Nỗi nhớ",
+      "Ký ức tuổi thơ",
+      "Vô tội"
+    ],
+    "keywords_reversed": [
+      "Mắc kẹt trong quá khứ",
+      "Ngây thơ",
+      "Không thực tế"
+    ],
+    "meaning_upright": "Six of Cups là một lá bài của tuổi thơ, nỗi nhớ, hạnh phúc ngây thơ, và lòng quảng đại. Bạn muốn quay trở lại những kỷ niệm hạnh phúc trong quá khứ của bạn, cho dù là một đứa trẻ, thiếu niên hoặc người lớn. Tuy nhiên, những kỷ niệm vốn dĩ thuộc về quá khứ và chúng phản ánh các khía cạnh trong cuộc sống của bạn ngày xưa. Bạn có thể cảm thấy rằng cách duy nhất để kết nối với hạnh phúc này là thoát khỏi quá khứ, nơi bạn có thể suy nghĩ về những kỷ niệm hạnh phúc và xinh đẹp, thay vì đối phó với những thách thức hiện tại. Điều quan trọng là bạn phải sống ở hiện tại và chấp nhận nó chứ không phải là mơ mộng về quá khứ.",
+    "meaning_reversed": "Six of Cups đảo ngược có thể cho thấy bạn đang bám vào quá khứ. Có thể vẫn còn một vài khúc mắc trong quá khứ mà bạn vẫn chưa giải quyết được. Điều quan trọng là hãy suy ngẫm và giải mã những kỷ niệm của quá khứ nhưng đừng để chúng trở thành một gánh nặng. Ý tưởng và niềm tin mà bạn đã tạo nên trong quá khứ có thể đẩy lùi tiến độ của bạn. Hãy sử dụng quá khứ như một hướng dẫn cho tương lai, và tập trung vào sống hiện tại.",
+    "meaning_short": "Sum họp, nỗi nhớ, ký ức tuổi thơ, vô tội",
+    "distractors": [
+      "Ăn mừng, tình bạn, sự sáng tạo, cộng đồng",
+      "Tình yêu hợp nhất, sự hợp tác, sự thu hút",
+      "Cân bằng cảm xúc và kiểm soát cảm xúc, sự hào phóng"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "seven-of-cups",
+    "name_vi": "Bảy Cốc",
+    "name_en": "Seven of Cups",
+    "suit": "cups",
+    "number": 7,
+    "keywords_upright": [
+      "Huyền ảo",
+      "Ảo tưởng",
+      "Mơ tưởng",
+      "Lựa chọn",
+      "Trí tưởng tượng"
+    ],
+    "keywords_reversed": [
+      "Cám dỗ",
+      "Ảo tưởng",
+      "Chiến thuật nghi binh"
+    ],
+    "meaning_upright": "Seven of Cups chỉ ra rằng những hình ảnh trong tâm trí của bạn cần phải được xử lý, không chỉ là trong những ước mơ mà cả trong thế giới hiện thực. Hãy cẩn thận suy xét về những ảo tưởng ẩn sâu trong các lựa chọn mà bạn đang phải đối mặt. Nhân vật trong Seven of Cups là một người mơ mộng và có thể nhìn thấy vẻ đẹp và sự phấn khích cũng như những khó khăn và sự sợ hãi trong tương lai. Nếu bạn liên tục bị cuốn vào giấc mơ, và trí tưởng tượng, hoặc đang sợ hãi, bạn sẽ không bao giờ có thể tiến lên phía trước và biến những giấc mơ thành hiện thực hay vượt qua những nỗi sợ hãi.",
+    "meaning_reversed": "Seven of Cup ngược là một lá bài của ảo tưởng, cám dỗ, và chiến thuật nghi binh. Quan điểm của bạn về cuộc sống ở thời điểm này có chút ảo tưởng, và những tưởng tượng của bạn không thể thực hiện được trong thế giới thực. Bạn không muốn đối mặt với thực tế hằng ngày của cuộc sống. Bạn không thể xác định những gì mình đang thực sự tìm kiếm để biến nó thành hiện thực. Những ảo tưởng và sự thay đổi cần phải bị xoá tan đi và nhìn thấy những gì bạn đang thực sự có. Bạn có thể nhận ra rằng trở về năng lượng của Six of Cups là một lời khuyên hợp lý. Khi đó, bạn có thể tìm lại cho mình những nơi chốn quen thuộc, chẳng hạn như nhà của gia đình hoặc các khu vực mà mình lớn lên nhằm xoa dịu tinh thần của mình.",
+    "meaning_short": "Huyền ảo, ảo tưởng, mơ tưởng, lựa chọn, trí tưởng tượng",
+    "distractors": [
+      "Cân bằng cảm xúc và kiểm soát cảm xúc, sự hào phóng",
+      "Thiền định, chiêm nghiệm, thờ ơ, tái đánh giá",
+      "Bỏ đi, thất vọng, bị bỏ rơi, thu hồi"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "eight-of-cups",
+    "name_vi": "Tám Cốc",
+    "name_en": "Eight of Cups",
+    "suit": "cups",
+    "number": 8,
+    "keywords_upright": [
+      "Bỏ đi",
+      "Thất vọng",
+      "Bị bỏ rơi",
+      "Thu hồi"
+    ],
+    "keywords_reversed": [
+      "Tuyệt vọng",
+      "Vô bổ",
+      "Từ bỏ"
+    ],
+    "meaning_upright": "Đây là lúc để tự hỏi bản thân bạn có thể làm gì để mang lại sự hài lòng và niềm vui cho cuộc sống của mình, ngoài những thứ có liên quan đến tiền bạc, vật chất. Bạn đang tìm kiếm ý nghĩa thật sự của cuộc sống và tập trung vào việc tìm hiểu bạn là ai. Bạn muốn thoát khỏi sự bon chen của cuộc sống và theo đuổi một mục tiêu cao tâm linh hơn. Bạn sẵn sàng cho đi của cải vật chất để đổi lại một thứ gì đó có ý nghĩa hơn. Như vậy, Eight of Cups thường phản ánh sự bắt đầu của một hành trình khám phá, đặc biệt là khía cạnh tâm linh.",
+    "meaning_reversed": "Eight of Cups ngược nói rằng bạn đang cảm thấy bối rối về sự lựa chọn của mình. Bạn muốn khám phá những chân trời mới và khả năng mới nhưng mặt khác, bạn cảm thấy lo sợ sẽ bỏ lỡ những gì mình đang có.",
+    "meaning_short": "Bỏ đi, thất vọng, bị bỏ rơi, thu hồi",
+    "distractors": [
+      "Mong ước được thực hiện, thoải mái, hạnh phúc, hài lòng",
+      "Thiền định, chiêm nghiệm, thờ ơ, tái đánh giá",
+      "Cân bằng cảm xúc và kiểm soát cảm xúc, sự hào phóng"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "nine-of-cups",
+    "name_vi": "Chín Cốc",
+    "name_en": "Nine of Cups",
+    "suit": "cups",
+    "number": 9,
+    "keywords_upright": [
+      "Mong ước được thực hiện",
+      "Thoải mái",
+      "Hạnh phúc",
+      "Hài lòng"
+    ],
+    "keywords_reversed": [
+      "Tham lam",
+      "Bất mãn",
+      "Vật chất"
+    ],
+    "meaning_upright": "Số 9 đại diện cho sự vẹn toàn và hoàn thành, hoặc giai đoạn cuối cùng của sự phát triển. Giai đoạn cuối cùng này có thể mang lại một số vấn đề. Những kinh nghiệm, phương pháp ứng phó trở nên quan trọng và là một phần nội tại của ý nghĩa gắn liền với số 9. Do đó, Nine of Cup cho thấy một xu hướng mơ mộng và tận hưởng những niềm vui của cuộc sống. Bạn đang dành nhiều thời gian để suy nghĩ về những ý tưởng lớn, đề án lớn cho một lối sống lý tưởng hơn. Hãy làm những thứ bạn cần làm ngay bây giờ để thực hiện những ý tưởng đó. Tuy tham vọng là cần thiết, nhưng bạn cũng phải tự lượng sức mình để có thể đạt được thành công.",
+    "meaning_reversed": "Nine of Cups là một lá Tarot của sự hài lòng và mong muốn. Khi đảo ngược, nó cho thấy rằng bạn có thể thất vọng khi mong muốn của bạn không được như mong đợi. Mong đợi của bạn có thể là không thực tế hoặc bạn không có những hành động tích cực để theo đuổi giấc mơ này, mà cứ hi vọng rằng mình có thể “làm một mà ăn mười”",
+    "meaning_short": "Mong ước được thực hiện, thoải mái, hạnh phúc, hài lòng",
+    "distractors": [
+      "Tình yêu hợp nhất, sự hợp tác, sự thu hút",
+      "Cân bằng cảm xúc và kiểm soát cảm xúc, sự hào phóng",
+      "Thiền định, chiêm nghiệm, thờ ơ, tái đánh giá"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "ten-of-cups",
+    "name_vi": "Mười Cốc",
+    "name_en": "Ten of Cups",
+    "suit": "cups",
+    "number": 10,
+    "keywords_upright": [
+      "Hoà thuận",
+      "Hôn nhân",
+      "Hạnh phúc",
+      "Liên kết"
+    ],
+    "keywords_reversed": [
+      "Sự mất phương hướng của các giá trị cá nhân",
+      "Gia đình tan vỡ hoặc hôn nhân chia lìa"
+    ],
+    "meaning_upright": "Ten of Cups thể hiện sự hạnh phúc, niềm vui, sự hài lòng và thỏa mãn cảm xúc, đặc biệt là các mối quan hệ và gia đình. Nó tượng trưng cho sự hòa hợp trong tình yêu, niềm hạnh phúc khi mà tất cả những ước mơ và mong muốn của bạn đã trở thành sự thật và bạn đang hài lòng với sự may mắn của mình. Lá này khuyên bạn hãy dành một chút thời gian để đánh giá cao tất cả mọi thứ bạn đã đạt được và tỏ lòng biết ơn đối với các phước lành mà bạn đã được ban tăng.",
+    "meaning_reversed": "Ở vị trí xuôi, Ten of Cups là một lá bài của gia đình hạnh phúc, của tình yêu sâu sắc và nó thể hiện sự tôn trọng lẫn nhau. Khi ngược, Ten of Cups cho thấy một điều gì đó đang chen ngang vào mối quan hệ và khiến cho các liên kết cảm xúc bị chặn. Bạn có thể đã hy vọng một khoảng thời gian đặc biệt với một người thân yêu nhưng dường như mọi thứ đã đổ vỡ. Bạn có thể đã cãi nhau, không dành đủ thời gian bên nhau hay không thực sự tôn trọng và chăm sóc cho nhau. Lúc này, hy vọng về một mối quan hệ hài hòa đang bị ngăn cản. Hãy tập trung vào việc làm thế nào bạn có thể đối xử với người khác với lòng từ bi và sự tôn trọng, để cho họ hiểu và đáp trả lại tấm lòng của bạn.",
+    "meaning_short": "Hoà thuận, hôn nhân, hạnh phúc, liên kết",
+    "distractors": [
+      "Một thông điệp, sự khởi đầu sáng tạo, sự đồng bộ",
+      "Tình yêu, khao khát, sáng tạo, cảm xúc mãnh liệt",
+      "Mất mát, tiếc nuối, thất vọng, mất người thân"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "page-of-cups",
+    "name_vi": "Tiểu Đồng Cốc",
+    "name_en": "Page of Cups",
+    "suit": "cups",
+    "number": 11,
+    "keywords_upright": [
+      "Một thông điệp",
+      "Sự khởi đầu sáng tạo",
+      "Sự đồng bộ"
+    ],
+    "keywords_reversed": [
+      "Non nớt trong tình cảm",
+      "Nguồn sáng tạo bị tắc nghẽn"
+    ],
+    "meaning_upright": "Page Cup tượng trưng cho sự khởi đầu của một dự án sáng tạo hoặc liên doanh. Nó là một dấu hiệu cho thấy một ý tưởng sáng tạo đáng “thử” xuất hiện trong ý thức của bạn. Hãy giải mã sự sáng tạo mới này thông qua nghệ thuật, kịch, khiêu vũ, vv",
+    "meaning_reversed": "Page Cup ngược đại diện cho một người chưa trưởng thành hoặc gặp rắc rối về tình cảm. Nó có thể mô tả một người đang cố gắng giải sầu với ma túy, rượu chè, hoặc những người đang chạy trốn thực tại và sống trong thế giới riêng của họ. Đây là một người có cảm xúc không an toàn và không thể thiết lập các mối quan hệ lành mạnh khi ông muốn nhận được nhiều hơn những gì mình bỏ ra. Ông là người sống buông thả và ngược đãi cảm xúc của mình. Người này không thể điều khiển cảm xúc của mình và do đó, vô tình tổn thương bản thân và người khác mà không biết lý do. Ông là đa nghi, giả dối, ích kỷ và dễ dàng chán nản. Đây có thể là người quen của bạn hoặc thậm chí là chính bạn.",
+    "meaning_short": "Một thông điệp, sự khởi đầu sáng tạo, sự đồng bộ",
+    "distractors": [
+      "Sum họp, nỗi nhớ, ký ức tuổi thơ, vô tội",
+      "Thiền định, chiêm nghiệm, thờ ơ, tái đánh giá",
+      "Ăn mừng, tình bạn, sự sáng tạo, cộng đồng"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "knight-of-cups",
+    "name_vi": "Hiệp Sĩ Cốc",
+    "name_en": "Knight of Cups",
+    "suit": "cups",
+    "number": 12,
+    "keywords_upright": [
+      "Tình cảm",
+      "Quyến rũ",
+      "“Bạch mã hoàng tử”",
+      "Trí tưởng tượng"
+    ],
+    "keywords_reversed": [
+      "Không thực tế",
+      "Ganh tị",
+      "Ủ rũ"
+    ],
+    "meaning_upright": "Knight of Cups nữ tính nhất trong các Knights, nhưng không có nghĩa ông ta không phải là một hiệp sĩ. Nó chỉ đơn giản ngụ ý rằng ông đang kết nối với trực giác và cảm xúc của mình, và sử dụng chúng theo cách riêng để tạo ra sự lãng mạn và quyến rũ. Ông rất quyến rũ và hấp dẫn đối với những người khác, bất kể giới tính của họ, trong khi vẫn thể hiện, và giữa sự thơ mộng lãng mạn của cuộc sống theo cách độc đáo của mình. Ông ta sống trong sự ngập tràn của tình yêu. Người hiệp sĩ này cũng nhờ đến cảm xúc để định hướng cho cuộc sống của mình. Ông là người được cai trị bởi trái tim của mình. Khi đối mặt với một quyết định, ông sẽ luôn luôn làm theo những gì trái tim mình cho là đúng, dù hợp lý hay không. Quyết định sẽ được thực hiện mà không cần suy nghĩ nhiều, vì ông ta chủ yếu dựa vào trải nghiệm của sự ấm áp, thân thiện, tình yêu và ước muốn chia sẻ với tất cả mọi người.",
+    "meaning_reversed": "Knight of Cups ngược cho phép cảm xúc hoàn toàn kiểm soát cuộc sống của mình. Ông có thể trở nên ủ rũ, ghen tuông hoặc mặc cho cảm xúc dâng trào đến mức không thể kiểm soát. Ông lao vào kết luận mọi thứ trước khi làm rõ sự việc. Hãy xem xét lại chính mình và những gì bạn đang làm, hoặc nhận ra rằng người được nói đến trong trải bài đang hành động theo cảm xúc của họ chứ không phải bằng lý trí.",
+    "meaning_short": "Tình cảm, quyến rũ, “Bạch mã hoàng tử”, trí tưởng tượng",
+    "distractors": [
+      "Sum họp, nỗi nhớ, ký ức tuổi thơ, vô tội",
+      "Mất mát, tiếc nuối, thất vọng, mất người thân",
+      "Một thông điệp, sự khởi đầu sáng tạo, sự đồng bộ"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "queen-of-cups",
+    "name_vi": "Nữ Hoàng Cốc",
+    "name_en": "Queen of Cups",
+    "suit": "cups",
+    "number": 13,
+    "keywords_upright": [
+      "Cảm giác an toàn về tình cảm",
+      "Bình tĩnh",
+      "Trực giác",
+      "Từ bi"
+    ],
+    "keywords_reversed": [
+      "Bất an về tình cảm",
+      "Cùng phụ thuộc"
+    ],
+    "meaning_upright": "Queen of Cups là biểu tượng của sự nuôi dưỡng, chăm sóc, lòng từ bi và nhạy cảm. Cô là một người vợ tốt và một người mẹ yêu thương vì cô cảm nhận được sự an toàn của cảm xúc và có thể kết nối trên một mức độ tình cảm với người khác. Cô được ngưỡng mộ vì sự công bằng, trung thực, và tốt bụng của mình. Cô thường là một người chữa bệnh, tư vấn tâm lý hay tâm linh; là một người phụ nữ biết được đúng sai, phải quấy. Cô biết chính xác những giải pháp đúng đắn và hợp lý cho các vấn đề liên quan đến quan hệ, tình cảm và cảm xúc. Cô dễ dàng hoà mình vào cảm xúc của bạn và giúp bạn thực hiện nó một cách dịu dàng và từ bi. Như vậy, trực giác của cô rất mạnh mẽ và cô có thể cảm nhận được dòng chảy năng lượng của cảm xúc.",
+    "meaning_reversed": "Queen of Cups ngược nói rằng bạn đang cảm thấy mất liên kết với những cảm xúc của mình hoặc buộc phải hạn chế lắng nghe nội tâm của bạn. Bạn gặp khó khăn khi thể hiện bản thân một cách hiệu quả, và khép kín cảm xúc của mình. Nếu bạn không giải quyết những vấn đề tình cảm, chúng sẽ nổ tung một lúc nào đó. Mức độ căng thẳng của bạn có thể tăng lên và khả năng đối phó với các vấn đề hàng ngày cũng bị ảnh hưởng.",
+    "meaning_short": "Cảm giác an toàn về tình cảm, bình tĩnh, trực giác",
+    "distractors": [
+      "Thiền định, chiêm nghiệm, thờ ơ, tái đánh giá",
+      "Tình yêu hợp nhất, sự hợp tác, sự thu hút",
+      "Bỏ đi, thất vọng, bị bỏ rơi, thu hồi"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "king-of-cups",
+    "name_vi": "Vua Cốc",
+    "name_en": "King of Cups",
+    "suit": "cups",
+    "number": 14,
+    "keywords_upright": [
+      "Cân bằng cảm xúc và kiểm soát cảm xúc",
+      "Sự hào phóng"
+    ],
+    "keywords_reversed": [
+      "Cảm xúc thao túng",
+      "Buồn rầu ủ rũ",
+      "Nhẹ dạ",
+      "Cả tin và không kiên định"
+    ],
+    "meaning_upright": "King of Cups, như các lá court khác trong bộ Cup, đại diện cho cảm xúc, sáng tạo, và vô thức. Nhưng khác ở chỗ, ông thể hiện sự kiềm chế nhiều hơn nữa trong trạng thái cảm xúc của mình. Ông là bậc thầy của những cảm xúc riêng tư, và có thể kiểm soát được cảm xúc của mình. Tuy nhiên, điều này không có nghĩa là người đó kìm nén cảm xúc và tình cảm của mình. Ngược lại, King of Cups tượng trưng cho sự cân bằng giữa cảm xúc và trí tuệ. Lá bài này thường chỉ ra liên kết chặt chẽ trong một mối quan hệ dựa trên sự nhẫn nhịn và hiểu biết.",
+    "meaning_reversed": "King of Cups ngược cho thấy một khả năng kiểm soát và thao túng cảm xúc phi thường. Đây là một người cộc cằn, ủ rũ, hờn dỗi và dễ dàng xa lánh người khác, đặc biệt là nếu mọi thứ không theo ý của mình. Khi thù ghét một ai đó, ông ta có thể để trừng phạt họ bằng cách thao túng cảm xúc của họ. Ông sử dụng tình cảm của mình để uy hiếp và khống chế ai đó làm theo cách của mình cũng như thúc đẩy kế hoạch đã đặt ra. Ông ta khiến bạn cảm thấy mất lòng tin vào bản thân và nghĩ rằng mọi sai sót là do bạn gây ra chứ không liên quan đến ông ấy. Điều này dẫn đến sự mất ổn định trong cảm xúc của bạn. Nếu điều này khiến bạn liên tưởng đến một người đã gặp trong quá khứ nghĩa là bạn phải tiếp tục nỗ lực để thoát khỏi những ảnh hưởng của người đó.",
+    "meaning_short": "Cân bằng cảm xúc và kiểm soát cảm xúc, sự hào phóng",
+    "distractors": [
+      "Ăn mừng, tình bạn, sự sáng tạo, cộng đồng",
+      "Tình yêu hợp nhất, sự hợp tác, sự thu hút",
+      "Hoà thuận, hôn nhân, hạnh phúc, liên kết"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "ace-of-wands",
+    "name_vi": "Át Gậy",
+    "name_en": "Ace of Wands",
+    "suit": "wands",
+    "number": 1,
+    "keywords_upright": [
+      "Cảm hứng",
+      "Sức mạnh",
+      "Sáng tạo",
+      "Khởi đầu",
+      "Tiềm năng"
+    ],
+    "keywords_reversed": [
+      "Trì trệ",
+      "Thiếu động lực",
+      "Đè nặng"
+    ],
+    "meaning_upright": "Hình ảnh trên Ace of Wands là một bàn tay đang nắm chặt lấy một nhánh cây xanh, nhánh cây vẫn sinh sôi và phát triển dù không được trồng trên đất. Xung quanh xuất hiện những đám mây, vùng hào quang thể hiện sự sung túc, mạnh mẽ và dồi dào. Tòa lâu đài xa xa đại diện cho những cơ hội trong tương lai chờ người nắm giữ. Lá bài Ace of Wands là lá bài táo bạo nhất của bộ ẩn phụ. Sự sáng tạo muốn nói đến không phải sáng tạo học từ sách vở mà nó phát ra từ tiếng nói của bạn, cách làm việc và ý chí của bạn tràn đầy sự nhiệt huyết sẽ sáng tạo ra một vùng đất mà tại đây bạn phát triển bản thân một cách toàn diện nhất. Hãy tận dụng mọi nguồn năng lượng mà bạn đang sở hữu. Khi nảy ra một ý tưởng mới đừng ngại ngần mà không thử sức, lá bài kêu gọi bạn làm theo bản năng của mình. Nếu thật sự tin tưởng và bạn thấy nó thú vị, hãy theo đuổi đến cùng. Đôi khi, lá bài còn là dấu hiệu bạn đang chờ đợi một cơ hội đến với mình, lời khuyên là nếu nó đến đừng nghiền ngẫm quá lâu mà bỏ lỡ. Sự mạo hiểm đôi khi sẽ tạo nên những khoảnh khắc đáng nhớ nhất.",
+    "meaning_reversed": "Ace of Wands ngược cho thấy bạn đang gặp khó khăn khi xác định rõ ràng những gì bạn muốn. Bạn thiếu định hướng và dần dần, nguồn năng lượng trở nên cạn kiệt, khiến bạn cảm thấy vô cùng tẻ nhạt và mất hết động lực. Kết quả là, bạn thường tự hỏi liệu đây có phải là những gì bạn thực sự muốn hay không và liệu còn điều gì tốt đẹp hơn mà bạn chưa khám phá hay không. Khi nghĩ về những cơ hội khác, niềm tin của bạn bắt đầu lung lay. Để khắc phục điều này, đầu tiên bạn cần tập trung vào niềm đam mê thực sự của mình. Nếu không có động lực và đam mê thì bạn sẽ không thể thành công được. Vì vậy, hãy dành một ít thời gian để suy ngẫm những gì bạn thực sự mong muốn.",
+    "meaning_short": "Cảm hứng, sức mạnh, sáng tạo, khởi đầu, tiềm năng",
+    "distractors": [
+      "Năng lượng, niềm đam mê, ham muốn, hành động phiêu lưu",
+      "Kế hoạch tương lai, tiến độ, các quyết định, khám phá",
+      "Tốc độ, hành động, du lịch hàng không, chuyển động"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "two-of-wands",
+    "name_vi": "Hai Gậy",
+    "name_en": "Two of Wands",
+    "suit": "wands",
+    "number": 2,
+    "keywords_upright": [
+      "Kế hoạch tương lai",
+      "Tiến độ",
+      "Các quyết định",
+      "Khám phá"
+    ],
+    "keywords_reversed": [
+      "Sợ hãi tiềm ẩn",
+      "Thiếu kế hoạch"
+    ],
+    "meaning_upright": "Hình ảnh trên lá bài Two of Wands là vị quốc vương đang quan sát vương quốc ông ta trị vì. Hình ảnh quyền trượng, bản đồ đại diện cho sức mạnh, gương mặt người quốc vương vừa thỏa mãn vừa căng thẳng. Lá bài đại diện cho sự thỏa mãn thành công. Bạn đã đạt được mục tiêu đặt ra, bạn đã biến một ý tưởng thành sự thực. Bạn đang dần bước ra khỏi cái kén của mình và trải nghiệm thế giới mới. Two of Wands cho rằng dù khởi đầu có khó khăn nhưng hãy tiến về phía trước bằng toàn bộ sự dũng cảm của mình. Ở khía cạnh khác, lá bài Two of Wands còn xoay quanh việc đưa ra quyết định. Bạn hài lòng với cuộc sống hiện tại hoặc bạn muốn đạt được sự thỏa mãn cao hơn nữa. Trường hợp này, bạn buộc phải rời khỏi vùng đất an toàn và khai phá lãnh thổ mới.",
+    "meaning_reversed": "Two of Wands ngược cho thấy bạn cần phải bắt đầu tổ chức các mục tiêu dài hạn và ưu tiên những gì quan trọng với bạn cũng như những thứ bạn thực sự muốn đạt được. Tại thời điểm này, có thể bạn đang muốn quá nhiều thứ nhưng bạn biết chắc rằng mình khổng thế đạt được tất cả. Do đó, một lần nữa, hãy suy nghĩ những gì quan trọng với bạn và điều gì thúc đẩy, dẫn dắt bạn trên con đường phía trước. Hãy tập trung vào đam mê của bạn, và bắt đầu lập ra kế hoạch hướng tới những mục tiêu đó.",
+    "meaning_short": "Kế hoạch tương lai, tiến độ, các quyết định, khám phá",
+    "distractors": [
+      "Cảm hứng, sức mạnh, sáng tạo, khởi đầu, tiềm năng",
+      "Can đảm, kiên trì, kiểm tra đức tin, khả năng phục hồi",
+      "Tài lãnh đạo bẩm sinh, tầm nhìn, doanh nhân, danh dự"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "three-of-wands",
+    "name_vi": "Ba Gậy",
+    "name_en": "Three of Wands",
+    "suit": "wands",
+    "number": 3,
+    "keywords_upright": [
+      "Sự chuẩn bị",
+      "Tầm nhìn xa",
+      "Doanh nghiệp",
+      "Mở rộng"
+    ],
+    "keywords_reversed": [
+      "Thiếu tầm nhìn xa",
+      "Sự chậm trễ",
+      "Trở ngại cho mục tiêu dài hạn"
+    ],
+    "meaning_upright": "Three of Wands là lá bài trung tính mô tả người đàn ông đứng cạnh một vách đá, ông ta có ánh nhìn xa xăm ra biển cả và núi đồi. Người đàn ông trầm ngâm suy nghĩ về những quyết định anh ta sẽ làm trong thời gian tới. Lá bài xuôi ám chỉ các kế hoạch bạn đang xây dựng nhằm củng cố và hoàn thiện tương lai, sẽ có những điều tích cực xảy ra vì kế hoạch của bạn khá kỹ lưỡng và hiệu quả. Bạn đang cố gắng tạo cho mình một chỗ dựa vững chắc. Lá bài còn biểu thị cơ hội của bạn qua tầm nhìn của người đàn ông trong lá bài. Những cơ hội tốt sẽ đến hãy giữ tâm lý thoải mái để đón nhận. Đôi khi bạn phải thay đổi bản thân để nắm bắt cơ hội và thoát ra khỏi vùng an toàn. Mặc khác, lá bài Three of Wands xuôi báo hiệu một chuyến du lịch đang được ấp ủ. Bạn nên có một vài chuyến đi xa để mở mang đầu óc, tầm nhìn, cơ hội có thể xuất hiện ngay trong chuyến đi đó.",
+    "meaning_reversed": "Three of Wands đảo ngược cho thấy rằng bạn đã cố gắng để tham gia vào cuộc hành trình hoàn thiện bản thân, nhưng không thể hoàn thành các mục tiêu đặt ra. Có thể bạn đã gặp một vài sự cố và trì hoãn trên con đường của mình. Bạn cảm thấy thất vọng, và cho rằng mình đã lãng phí thời gian ngay từ khi băt đâu. Có thể bạn không nhận ra nhưng thất bại là mẹ của thành công và cũng một phần quan trọng trong cuộc sống của bạn. Chúng giúp bạn trưởng thành hơn và hoàn thiện bản thân mình hơn.",
+    "meaning_short": "Sự chuẩn bị, tầm nhìn xa, doanh nghiệp, mở rộng",
+    "distractors": [
+      "Thách thức, cạnh tranh, kiên trì",
+      "Tốc độ, hành động, du lịch hàng không, chuyển động",
+      "Không đồng ý, cạnh tranh, xung đột, căng thẳng"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "four-of-wands",
+    "name_vi": "Bốn Gậy",
+    "name_en": "Four of Wands",
+    "suit": "wands",
+    "number": 4,
+    "keywords_upright": [
+      "Lễ kỉ niệm",
+      "Hòa hợp",
+      "Hôn nhân",
+      "Gia đình",
+      "Cộng đồng"
+    ],
+    "keywords_reversed": [
+      "Khắc khẩu",
+      "Quá trình chuyển đổi"
+    ],
+    "meaning_upright": "Four of Wands xuất hình ảnh một đôi trai gái đang vui đùa dưới hoa lá, cỏ cây. Bốn cây cột lớn được buộc hoa rực rỡ, đây như một bữa tiệc, một sự chào mừng niềm vui và sự thỏa mãn. Ý nghĩa lá bài Four of Wands xuôi muốn truyền tải là đang có một lễ hội diễn ra, sự mừng rõ báo hiệu hòa thuận, hạnh phúc trong các mối quan hệ, đặc biệt là hạnh phúc gia đình. Bốn cây cột đại diện cho nền tảng đáng tin cậy, đây sẽ là giai đoạn của sự hạnh phúc và cân bằng. Đây cũng là thời điểm phù hợp để hóa giải những khúc mắc, hiểu lầm giữa các thành viên trong gia đình. Những cuộc dã ngoại, du lịch bên gia đình sẽ rất tuyệt vời và có ích trong việc gắn kết nhau. Four of Wands thông báo đây là một giai đoạn khá phù hợp để mua một ngôi nhà mới hoặc đầu tư cho bất động sản, bạn có thể gặp may mắn.",
+    "meaning_reversed": "Four of Wands ngược cho thấy sự thiếu hòa hợp hay khắc khẩu trong gia đình hoặc nhà bạn. Có thể có sự căng thẳng giữa các thành viên trong gia đình hoặc những người thân yêu, và bạn nhận ra mình đang mắc kẹt trong bầu không khí ngột ngạt ấy. Điều này khiến bạn cảm thấy không chắc chắn về mối quan hệ và những thứ bạn có thể hoặc không thể phụ thuộc vào. Bạn cũng có thể trải qua một giai đoạn chuyển tiếp trong cuộc sống gia đình và cảm thấy một sự căng thẳng tương tự.",
+    "meaning_short": "Lễ kỉ niệm, hòa hợp, hôn nhân, gia đình, cộng đồng",
+    "distractors": [
+      "Tốc độ, hành động, du lịch hàng không, chuyển động",
+      "Cảm hứng, sức mạnh, sáng tạo, khởi đầu, tiềm năng",
+      "Tài lãnh đạo bẩm sinh, tầm nhìn, doanh nhân, danh dự"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "five-of-wands",
+    "name_vi": "Năm Gậy",
+    "name_en": "Five of Wands",
+    "suit": "wands",
+    "number": 5,
+    "keywords_upright": [
+      "Không đồng ý",
+      "Cạnh tranh",
+      "Xung đột",
+      "Căng thẳng"
+    ],
+    "keywords_reversed": [
+      "Tránh xung đột",
+      "Tăng cường tập trung vào các mục tiêu"
+    ],
+    "meaning_upright": "Five of Wands mang đến hình ảnh năm chàng trai cầm gậy, lá bài ám chỉ sự xung đột nội bộ. Sự cạnh tranh này vừa tốt vừa xấu theo từng hoàn cảnh. Đây có thể là cuộc tranh luận hòa bình giữa họ nhưng nếu quá đà sẽ gây ra xung đột. Lá bài Five of Wands xuôi ám chỉ rằng năm chàng trai đang giao tiếp, trò chuyện nhưng không một ai thực sự muốn lắng nghe vấn đề của người khác. Họ đều có nhu cầu chia sẻ, điều này chỉ có thể giải quyết bằng cách từng người phát biểu một. Five of Wands cho rằng bạn sẽ phải cạnh tranh trong một lĩnh vực hoàn toàn mới mà bạn chưa từng va chạm trước đây. Bạn sẽ gặp những thử thách và đối đầu với những người có năng lực, cảm giác đố kỵ và hiếu chiến sẽ đến. Lá bài khuyên rằng bạn hãy chấp nhận thử thách mà không cảm thấy bất kỳ ác ý nào, hãy tiếp nhận thử thách với một tinh thần thật thoải mái. Lá bài cũng ám chỉ đây là giai đoạn bạn sẽ được đối đầu với những thử thách thật sự thú vị, bạn sẽ có cơ hội thể hiện những năng lực bản thân. Hãy thi đấu với một tinh thần thân thiện và chơi đẹp.",
+    "meaning_reversed": "Five of Wands ngược đề nghị bạn nên tránh xung đột ở bất cứ nơi nào có thể. Bạn có thể thấy rằng bất kỳ loại căng thẳng hoặc xung đột cũng khiến bạn cảm thấy khó chịu và muốn bỏ đi. Vì vậy, bạn làm chệch hướng rất nhiều năng lượng và bỏ qua các vấn đề, nếu có. Tuy nhiên những rắc rối là trong khi thực hiện điều này, bạn chỉ dẹp bỏ một số bận tâm sang một bên, mà không thực sự giải quyết chúng. Một số cuộc xung đột có thể tốt, đặc biệt nếu chúng mang tính chất xây dựng và chỉ rõ ra những vấn đề cơ bản để tìm ra một giải pháp tốt hơn. Hãy xem xét xem liệu việc tránh né xung đột có phải là cách tốt nhất để đi, hay nó chỉ làm ảnh hưởng đến những thứ quan trọng với bạn.",
+    "meaning_short": "Không đồng ý, cạnh tranh, xung đột, căng thẳng",
+    "distractors": [
+      "Kế hoạch tương lai, tiến độ, các quyết định, khám phá",
+      "Can đảm, kiên trì, kiểm tra đức tin, khả năng phục hồi",
+      "Sự chuẩn bị, tầm nhìn xa, doanh nghiệp, mở rộng"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "six-of-wands",
+    "name_vi": "Sáu Gậy",
+    "name_en": "Six of Wands",
+    "suit": "wands",
+    "number": 6,
+    "keywords_upright": [
+      "Được nhiều người biết đến",
+      "Chiến thắng",
+      "Tiến bộ",
+      "Tự tin"
+    ],
+    "keywords_reversed": [
+      "Độc đoán",
+      "Mất uy tín",
+      "Thiếu tự tin",
+      "Mất danh tiếng"
+    ],
+    "meaning_upright": "Six of Wands mô tả một người đàn ông đang cưỡi bạch mã với vòng hoa chiến thắng trên đầu. Đám người phía dưới đang hoan nghênh nhiệt tình. Lá bài thể hiện sự thành công đang được công nhận bởi đám người đó. Chiếc gậy của người đàn ông đang sở hữu như một lời khẳng định về chiến thắng cá nhân. Anh ta không rụt rè sợ hãi mà vui vẻ đón nhận sự cổ vũ bên dưới. Lá bài Six of Wands xuôi gửi gắm thông điệp của sự thành công. Bạn không chỉ đạt được mục tiêu của bản thân mà còn được mọi người công nhận và ngưỡng mộ. Bạn có thể nhận được những giải thưởng hoặc danh hiệu cao quý trong thời gian tới. Phần thưởng lớn nhất mà bạn dành được là sự khen ngợi công khai khiến tinh thần phấn chấn hơn rất nhiều, những khoản thưởng về tiền bạc cũng xuất hiện trong Six of Wands.",
+    "meaning_reversed": "Với Six of Wands đảo ngược, bạn sẽ nhận ra mình đang nghi ngờ khả năng của bản thân. Bạn có thể cảm thấy tiêu cực về bản thân, cũng như cho rằng chính bạn liên luỵ đến mọi người xung quanh. Bạn đang thiếu tự tin, và cần sự hỗ trợ và công nhận của người khác để tiếp thêm cho bạn sức mạnh.",
+    "meaning_short": "Được nhiều người biết đến, chiến thắng, tiến bộ, tự tin",
+    "distractors": [
+      "Gánh nặng, trách nhiệm, công việc khó khăn, căng thẳng, thành tích",
+      "Không đồng ý, cạnh tranh, xung đột, căng thẳng",
+      "Can đảm, kiên trì, kiểm tra đức tin, khả năng phục hồi"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "seven-of-wands",
+    "name_vi": "Bảy Gậy",
+    "name_en": "Seven of Wands",
+    "suit": "wands",
+    "number": 7,
+    "keywords_upright": [
+      "Thách thức",
+      "Cạnh tranh",
+      "Kiên trì"
+    ],
+    "keywords_reversed": [
+      "Từ bỏ",
+      "Quá tải",
+      "Bảo vệ quá mức"
+    ],
+    "meaning_upright": "Seven of Wands mô tả một người đàn ông đang đứng trên một ngọn đồi, anh ta đang ở tư thế tấn công để chống trả lại các thế lực chống đối. Vùng đất nhấp nhô đại diện cho sự không ổn định trong cuộc sống. Lá bài Seven of Wands xuôi ám chỉ những cuộc chiến đấu bạn phải trải qua để có thể duy trì vị thế của mình. Những khó khăn này là điều bắt buộc bạn phải trải qua để có thể đạt được thứ mình muốn. Lá bài khuyên rằng dù có bất cứ khó khăn gì xảy ra hãy giữ vững lập trường của mình. Bạn phải chiến đấu để bảo vệ thành quả của mình, đừng bao giờ mất niềm tin. Hãy tin tưởng rằng mọi cố gắng của bạn đều sẽ đạt được đền đáp xứng đáng.",
+    "meaning_reversed": "Seven of Wands phản ánh rằng bạn đang cảm thấy bị choáng ngợp bởi những thách thức và trách nhiệm trong cuộc sống, khiến bạn không có một cái nhìn sâu rộng. Bạn đã đưa ra quá nhiều cam kết và bây giờ đang tìm kiếm một cơ hội để có thể tập trung làm tốt một hai việc trước mắt. Bạn cũng cảm thấy mình đang phải cạnh tranh chống lại hoặc liên tục so sánh bản thân với người khác, khiến bạn cảm thấy yếu đuối và dễ bị tổn thương. Hãy trở về Six of Wands, xây dựng lòng tự trọng và sự tự tin của bạn, và niềm tin rằng bạn có thể đạt được những gì mình đã đề ra.",
+    "meaning_short": "Thách thức, cạnh tranh, kiên trì",
+    "distractors": [
+      "Tài lãnh đạo bẩm sinh, tầm nhìn, doanh nhân, danh dự",
+      "Cảm hứng, sức mạnh, sáng tạo, khởi đầu, tiềm năng",
+      "Can đảm, kiên trì, kiểm tra đức tin, khả năng phục hồi"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "eight-of-wands",
+    "name_vi": "Tám Gậy",
+    "name_en": "Eight of Wands",
+    "suit": "wands",
+    "number": 8,
+    "keywords_upright": [
+      "Tốc độ",
+      "Hành động",
+      "Du lịch hàng không",
+      "Chuyển động",
+      "Thay đổi nhanh chóng"
+    ],
+    "keywords_reversed": [
+      "Sự chậm trễ",
+      "Thất vọng",
+      "Trì hoãn"
+    ],
+    "meaning_upright": "Trên lá bài Eight of Wands xuất hiện hình ảnh những chiếc gậy lơ lửng trên không trung. Nhìn ở góc độ tích cực, những chiếc gậy như những chiếc đũa phép đang vào thời kỳ nở rộ. Hình ảnh non nước, sông núi hùng vĩ, mạnh mẽ. Hình ảnh cây gậy đang lơ lửng như sắp hạ xuống kết thúc một hành trình dài. Lá bài Eight of Wands xuôi ám chỉ những khó khăn sắp kết thúc. Nhiều tin tức quan trọng sắp được tiết lộ, bạn sẽ được đón nhận một sự tăng trưởng đột ngột. Eight of Wands xuôi cũng thể hiện sự chờ đợi, giai đoạn này bạn cần hết sức kiên nhẫn vì những cơ hội đang đến rất gần. Lời khuyên từ lá bài là hãy kiên nhẫn trước tất cả những gì đang và sẽ xuất hiện trong cuộc sống của bạn, mọi sự đường đột và gấp gáp có thể làm hỏng việc.",
+    "meaning_reversed": "Eight of Wands ngược có thể chỉ ra sự chậm trễ đáng kể, đặc biệt đối với du lịch hoặc di chuyển nhanh với kế hoạch. Mặc dù có rất nhiều năng lượng và sự nhiệt tình để thúc đẩy mọi thứ về phía trước, bạn đang đang phải đối mặt với nhiều trở ngại trong kế hoạch của mình. Điều này khiến bạn vô cùng bực bội và thiếu kiên nhẫn theo từng ngày. Hãy tiếp tục tìm kiếm cách khác đểvượt qua các chướng ngại và thực hiện kế hoạch của bạn.",
+    "meaning_short": "Tốc độ, hành động, du lịch hàng không, chuyển động",
+    "distractors": [
+      "Nhiệt tình, khám phá, phát hiện, tinh thần tự do",
+      "Được nhiều người biết đến, chiến thắng, tiến bộ, tự tin",
+      "Tâm trạng phấn khởi, ấm áp, sống động, xác định"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "nine-of-wands",
+    "name_vi": "Chín Gậy",
+    "name_en": "Nine of Wands",
+    "suit": "wands",
+    "number": 9,
+    "keywords_upright": [
+      "Can đảm",
+      "Kiên trì",
+      "Kiểm tra đức tin",
+      "Khả năng phục hồi"
+    ],
+    "keywords_reversed": [
+      "Bất an",
+      "Phòng thủ",
+      "Do dự",
+      "Hoang tưởng"
+    ],
+    "meaning_upright": "Trên lá bài Nine of Wands xuất hiện hình ảnh người đàn ông với khuôn mặt e dè cầm cây gậy. Cơ thể người đàn ông xuất hiện một vài vết thương nhưng ánh mắt vẫn kiên cường. Nine of Wands chính là lá bài của những thách thức, hy vọng. Lá bài Nine of Wands xuôi thể hiện hy vọng vượt lên mọi khó khăn để tìm kiếm hạnh phúc, thành công. Đối mặt với các khó khăn có thể khiến bạn sợ hãy và từ bỏ nhưng nếu vượt qua được chúng bạn sẽ có sức mạnh và tinh thần lạc quan. Đôi khi, lá bài này đại diện cho những người đa nghi và mất niềm tin vào cuộc sống. Lá bài dự đoán một vài nhân tố sẽ làm xoay chuyển cuộc sống của họ, đưa họ vào những thử thách mạo hiểm nhưng nhờ vậy mà vỏ bọc an toàn sẽ được tháo gỡ. Nine of Wands khuyến khích sự trải nghiệm và vượt qua thách thức. Chỉ khi đi qua những khó khăn và thử thách con người mới có thể trở nên mạnh mẽ.",
+    "meaning_reversed": "Nine of Wands ngược cho thấy bạn có thể do dự khi thực hiện một cam kết lâu dài. Bạn cảm thấy cuộc sống chỉ có làm mà không có chơi, và bạn cảm thấy trách nhiệm đè nặng lên vai mình hoặc thiếu sự hỗ trợ từ những người xung quanh. Bạn cũng có thể thiếu các yếu tố cần thiết, chẳng hạn như tài chính, kỹ năng hoặc thời gian, để đối phó với người tạo ra những thách thức trên. Như vậy, bạn đang do dự về việc thực hiện bất kỳ cam kết nào trong nỗi sợ hãi rằng trách nhiệm của bạn sẽ trở nên quá tải.",
+    "meaning_short": "Can đảm, kiên trì, kiểm tra đức tin, khả năng phục hồi",
+    "distractors": [
+      "Được nhiều người biết đến, chiến thắng, tiến bộ, tự tin",
+      "Tốc độ, hành động, du lịch hàng không, chuyển động",
+      "Sự chuẩn bị, tầm nhìn xa, doanh nghiệp, mở rộng"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "ten-of-wands",
+    "name_vi": "Mười Gậy",
+    "name_en": "Ten of Wands",
+    "suit": "wands",
+    "number": 10,
+    "keywords_upright": [
+      "Gánh nặng",
+      "Trách nhiệm",
+      "Công việc khó khăn",
+      "Căng thẳng",
+      "Thành tích"
+    ],
+    "keywords_reversed": [
+      "Tham công tiếc việc",
+      "Trốn tránh trách nhiệm"
+    ],
+    "meaning_upright": "Hình ảnh xuất hiện trong lá bài Ten of Wands xuôi là một người đàn ông đang ôm một bó gậy lớn, anh ta dường như đang quá sức trong việc chống đỡ lại sức nặng của những cây gậy. Phía xa xuất hiện nhà cửa, đất đai đại diện cho những phần thưởng anh ta được hưởng khi vượt qua khó khăn. Lá bài xuôi nói rằng bạn sẽ nhanh chóng vượt qua giai đoạn khổ cực, bạn sẽ sớm đạt được thành công. Bạn sẽ được tận hưởng cuộc sống hạnh phúc và sung tung sau những ngày tháng đói khổ. Tuy nhiên, lá bài ám chỉ mọi vấn đề xảy ra chỉ có một mình bạn gánh vác, bạn là người chịu trách nhiệm cho tất cả. Bạn phải nhận nhiều thử thách từ các nguồn khác nhau, bạn phải sắp xếp và ưu tiên mục tiêu để cân đối công việc và thời gian dành cho nó. Mặt khác, lá bài Ten of Wands chỉ ra rằng bạn đã đạt được thành công nhưng vẫn gánh vác rất nhiều trách nhiệm trên vai. Bạn coi những trách nhiệm đó là thử thách và tiếp tục cố gắng hoàn thành, điều này tốt trong việc rèn rũa tính cách nhưng lại khiến bạn quá sức.",
+    "meaning_reversed": "Khi thuận, Ten of Wands phản ánh rằng bạn đang có quá nhiều gánh nặng. Ngược lại, Ten of Wands chỉ ra rằng những thứ mà bạn đang gánh vác là thật sự không cần thiết. Nếu bạn cảm thấy bị đè nặng bởi hoàn cảnh hiện tại, hãy tìm những cách khác nhau để giảm tải. Liệu bạn có thể ủy thác công việc và trách nhiệm nào đó? Liệu bạn có đang lo lắng về những vấn đề không liên quan gì hoặc không thể thay đổi? Hãy đừng trở thành một người tử vì đạo mà thực tế hơn về khả năng của bạn.",
+    "meaning_short": "Gánh nặng, trách nhiệm, công việc khó khăn, căng thẳng, thành tích",
+    "distractors": [
+      "Năng lượng, niềm đam mê, ham muốn, hành động phiêu lưu",
+      "Sự chuẩn bị, tầm nhìn xa, doanh nghiệp, mở rộng",
+      "Thách thức, cạnh tranh, kiên trì"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "page-of-wands",
+    "name_vi": "Tiểu Đồng Gậy",
+    "name_en": "Page of Wands",
+    "suit": "wands",
+    "number": 11,
+    "keywords_upright": [
+      "Nhiệt tình",
+      "Khám phá",
+      "Phát hiện",
+      "Tinh thần tự do"
+    ],
+    "keywords_reversed": [
+      "Không có ý tưởng",
+      "Bi quan",
+      "Thiếu định hướng"
+    ],
+    "meaning_upright": "Trên lá bài Page of Wands xuất hiện hình ảnh một chàng trai ăn mặc gọn gàng, tay cầm cây gậy chống lên vùng đất khô khốc. Chiếc áo choàng đẹp mắt như nguồn năng lượng dồi dào toát ra từ anh ta. Khi lá bài Page of Wands xuôi xuất hiện, bạn đang sở hữu nguồn năng lượng dồi dào cùng tinh thần chiến đấu đáng ngưỡng mộ. Bạn hứng thú và tò mò với tất cả nhiệm vụ được giao phó, tuy nhiên sự hứng thú đó lại nhanh chóng bốc hơi thay bằng những mâu thuẫn. Lá bài ám chỉ những trận chiến nội tâm của bạn đang ngăn cản việc bạn hành động vì lo sợ những rủi ro. Nếu bạn đủ mạnh mẽ và thông minh bạn sẽ nhận ra được điều này khi gặp lá Page of Wands. Bạn hoàn toàn có thể vượt qua được giới hạn bản thân và tiến về phía trước với tất cả đam mê. Hãy suy nghĩ thật kỹ, đánh thức mọi năng lượng. Bạn hoàn toàn có thể thành công nếu sự can đảm được triển khai kịp thời.",
+    "meaning_reversed": "Page of Wands ngược cho thấy bạn đã thử một vài dự án mới nhưng không thành công. Bạn có một tầm nhìn mới và bắt đầu một sở thích, dự án mới, với niềm tin rằng mọi thứ sẽ trở nên tốt đẹp, nhưng bạn sẽ sớm nhận ra rằng mình đã tiếp cận sai cách và kết quả không như mong đợi. Có thể bạn đã bắt đầu nhận ra rằng mình không thực sự tập trung vào mục tiêu và đó là lý do bạn không đạt được kết quả bạn muốn. May mắn thay, bạn đã không đi quá xa và có thể dễ dàng rút lui khỏi những dự án có kết quả hạn chế. Đôi khi, những thất bại có thể giúp ích trong việc trải nghiệm những vùng đất mới và khám phá những thứ thích hợp với bạn.",
+    "meaning_short": "Nhiệt tình, khám phá, phát hiện, tinh thần tự do",
+    "distractors": [
+      "Được nhiều người biết đến, chiến thắng, tiến bộ, tự tin",
+      "Tốc độ, hành động, du lịch hàng không, chuyển động",
+      "Can đảm, kiên trì, kiểm tra đức tin, khả năng phục hồi"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "knight-of-wands",
+    "name_vi": "Hiệp Sĩ Gậy",
+    "name_en": "Knight of Wands",
+    "suit": "wands",
+    "number": 12,
+    "keywords_upright": [
+      "Năng lượng",
+      "Niềm đam mê",
+      "Ham muốn",
+      "Hành động phiêu lưu",
+      "Bốc đồng"
+    ],
+    "keywords_reversed": [
+      "Hấp tấp",
+      "Năng lượng phân tán",
+      "Chậm trễ",
+      "Thất vọng"
+    ],
+    "meaning_upright": "Knight of Wands xuôi xuất hiện hình ảnh người đàn ông cưỡi ngựa, anh ta trang phục uy nghi như một vị tướng quân. Người đàn ông trong tư thế sẵn sàng chiến đấu với sự tập trung cao độ. Dễ dàng thấy sự quyết tâm cao độ được bộc lộ qua nét mặt người đàn ông. Lá bài xuôi mang thông điệp hành động và phiêu lưu, bạn tràn đầy nhiệt huyết cùng sự tự tin. Giai đoạn này những dự định trước đó của bạn sẽ được hoàn thành, bạn sẽ sở hữu thứ bản thân luôn mong đợi. Mặt khác, lá bài ám chỉ những chuyến đi sẽ tiếp thêm nhiều năng lượng cho bạn, đôi khi là thay đổi nhà, chỗ ở sẽ tạo nên những ý tưởng mới mẻ. Bạn luôn mong muốn cuộc sống có những thay đổi để tạo sự thú vị, nhưng đôi khi những thay đổi này lại mang đến những điều bạn không hề mong muốn. Bạn nên sống chậm lại, mọi quyết định đều cần thời gian suy ngẫm, sự vội vàng thường dồn mọi chuyện vào bế tắc và sai lầm.",
+    "meaning_reversed": "Knight of Wands ngược chỉ ra sự chậm trễ và thất vọng, không nhận được gì, và cảm thấy tức giận bởi những trở ngại và bị từ chối những gì bạn muốn có. Lá này, ở vị trí đảo ngược, nói lên sự mất mát của quyền lực cá nhân hoặc sử dụng quyền lực một cách tiêu cực. Nó có thể chỉ ra rằng bạn đang cố gắng ngụy trang hoặc sự bồi thường của bạn không có khả năng kiểm soát tình trạng này. Cảm xúc đi kèm có thể liên quan đến sự mất mát của lòng tự trọng và bi quan.",
+    "meaning_short": "Năng lượng, niềm đam mê, ham muốn, hành động phiêu lưu",
+    "distractors": [
+      "Thách thức, cạnh tranh, kiên trì",
+      "Cảm hứng, sức mạnh, sáng tạo, khởi đầu, tiềm năng",
+      "Can đảm, kiên trì, kiểm tra đức tin, khả năng phục hồi"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "queen-of-wands",
+    "name_vi": "Nữ Hoàng Gậy",
+    "name_en": "Queen of Wands",
+    "suit": "wands",
+    "number": 13,
+    "keywords_upright": [
+      "Tâm trạng phấn khởi",
+      "Ấm áp",
+      "Sống động",
+      "Xác định"
+    ],
+    "keywords_reversed": [
+      "E dè",
+      "Cộc cằn",
+      "Yêu cầu khắt khe"
+    ],
+    "meaning_upright": "Hình ảnh lá bài mô tả người phụ nữ ngồi trên ngai vàng với sự kiêu hãnh, tay cô ấy cầm một bông hướng dương đại diện cho sự hạnh phúc và thỏa mãn. Lá bài thể hiện cho sự mạnh mẽ, lý trí, thông tuệ của người nữ hoàng. Lá bài Queen of Wands xuôi thông báo bạn đang rất can đảm và thông minh trong việc xử lý các vấn đề rắc rối. Bạn gặp những thành công trong công việc. Nếu bạn vẫn loay hoay tìm việc lá bài dự đoán sẽ có một người phụ nữ ảnh hưởng trực tiếp tới sự nghiệp của bạn sắp xuất hiện. Đôi khi đó là người sếp nữ nhìn thấy khả năng của bạn và tạo cho bạn nhiều cơ hội phát triển. Mặt khác, lá bài ám chỉ bạn sở hữu một tham vọng cháy bỏng muốn thành công, bạn có phẩm chất của nhà lãnh đạo và biết nhìn nhận mọi thứ một cách logic.",
+    "meaning_reversed": "Queen of Wands ngược mô tả một tình huống mà một người hành xử một cách tự đề cao hoặc ích kỷ. Một trong hai bạn đang trong một tâm trạng xấu kinh niên, có thể là tức giận, bực bội hoặc ghen tuông. Bạn có thể bị tấn công hoặc bị bắt nạt, hoặc đang hành xử theo cách này. Nhận thức bị sai lệch và sự thật bị bóp méo, trở thành những lời nói dối. Một người nào đó đang đưa ra những yêu cầu khắt khe, nắm quyền kiểm soát hoặc cư xử nhỏ mọn, hẹp hòi.",
+    "meaning_short": "Tâm trạng phấn khởi, ấm áp, sống động, xác định",
+    "distractors": [
+      "Sự chuẩn bị, tầm nhìn xa, doanh nghiệp, mở rộng",
+      "Nhiệt tình, khám phá, phát hiện, tinh thần tự do",
+      "Năng lượng, niềm đam mê, ham muốn, hành động phiêu lưu"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "king-of-wands",
+    "name_vi": "Vua Gậy",
+    "name_en": "King of Wands",
+    "suit": "wands",
+    "number": 14,
+    "keywords_upright": [
+      "Tài lãnh đạo bẩm sinh",
+      "Tầm nhìn",
+      "Doanh nhân",
+      "Danh dự"
+    ],
+    "keywords_reversed": [
+      "Bốc đồng",
+      "Vội vàng",
+      "Tàn nhẫn",
+      "Kỳ vọng cao"
+    ],
+    "meaning_upright": "Lá bài King of Wands xuôi mô tả một vị vua tay cầm một cây đũa phép đang đâm chồi nảy nở đại diện cho sự sáng tạo và niềm đam mê. Ngai vàng và họa tiết trên áo vị vua đều là các con vật dũng mãnh, sức mạnh như sư tử, lửa. Lá bài ám chỉ sự sáng tạo bẩm sinh cùng khả năng lãnh đạo toát lên từ vị vua, một khi có mục tiêu và xác định được hướng đi mọi quyết định sẽ đem lại thành công. Lá bài xuôi thể hiện bạn là một người thông minh, bản lĩnh, bạn đang đạt được những thành công trong sự nghiệp của mình, đây là thời kỳ nở rộ của cơ hội và thành công. Bạn mong đợi được đối mặt với nhiều thử thách và chinh phục chúng.",
+    "meaning_reversed": "King of Wands ngược biểu thị sự quyết định vội vàng, và bốc đồng. Người này có thể bá quyền, tự đề cao, và hách hịch. Đây không phải là cách làm cho người khác phục tùng, mà chỉ là một xu hướng quyền lực bị mất kiểm soát. King of Wands thậm chí thường không nhận ra họ đã vượt qua ranh giới giữa quyết đoán và bạo quyền.",
+    "meaning_short": "Tài lãnh đạo bẩm sinh, tầm nhìn, doanh nhân, danh dự",
+    "distractors": [
+      "Kế hoạch tương lai, tiến độ, các quyết định, khám phá",
+      "Tốc độ, hành động, du lịch hàng không, chuyển động",
+      "Can đảm, kiên trì, kiểm tra đức tin, khả năng phục hồi"
+    ],
+    "source_file": "78LABAI.docx; YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "ace-of-swords",
+    "name_vi": "Át Kiếm",
+    "name_en": "Ace of Swords",
+    "suit": "swords",
+    "number": 1,
+    "keywords_upright": [
+      "Sức mạnh",
+      "Chiến thắng",
+      "Đột phá",
+      "Tinh thần mạnh mẽ"
+    ],
+    "keywords_reversed": [
+      "Lẫn lộn",
+      "Hỗn loạn",
+      "Thiếu rõ ràng"
+    ],
+    "meaning_upright": "Ace of Swords cho thấy sự bắt đầu của một tình huống có tiềm năng như tính chất hai lưỡi của chính thanh kiếm. Ace ngụ ý việc sử dụng quyền lực rất lớn, thậm chí quá mức ở một số thời điểm, nhưng ta không biết được nguồn năng lượng đó được sử dụng cho mục đích gì và bằng cách nào. Dù mục tiêu là gì đi nữa, với nguồn sức mạnh khổng lồ ẩn chứa trong quyết tâm đạt thành ước nguyện, Ace of Swords gần như tiêu diệt mọi thứ chắn đường nó.",
+    "meaning_reversed": "Ace of Swords ngược cho thấy bạn thiếu sự rõ ràng về những mục tiêu và nguyện vọng của mình. Bạn có một sự hiểu biết sâu rộng nhưng không thể diễn đạt chúng rõ ràng, dễ hiểu. Lá này thường xuất hiện khi có một sự thiếu rõ ràng hoặc không hiểu biết đầy đủ các nhiệm vụ. Bạn phải dành thời gian vào việc xác định rõ ràng một cách thực tế những gì bạn muốn trong cuộc sống. Thiết lập cho mình một số mục tiêu thông minh, cụ thể để biết rõ về những gì mình đang nỗ lực hướng tới. Tập trung vào các vấn đề cơ bản và làm một số quy hoạch kĩ càng.",
+    "meaning_short": "Sức mạnh, chiến thắng, đột phá, tinh thần mạnh mẽ",
+    "distractors": [
+      "Ngoan cố, vội vàng, xu hướng hành động, giao tiếp",
+      "Bị đâm sau lưng, thất bại, khủng hoảng, sự phản bội",
+      "Sự phản bội, lừa dối, chiếm lấy rồi bỏ trốn, lén lút"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "two-of-swords",
+    "name_vi": "Hai Kiếm",
+    "name_en": "Two of Swords",
+    "suit": "swords",
+    "number": 2,
+    "keywords_upright": [
+      "Băn khoăn",
+      "Lưỡng lự",
+      "Lựa chọn",
+      "Thỏa thuận ngừng bắn",
+      "Bế tắc",
+      "Ức chế cảm xúc"
+    ],
+    "keywords_reversed": [
+      "Băn khoăn",
+      "Lưỡng lự",
+      "Nhầm lẫn",
+      "Quá tải thông tin"
+    ],
+    "meaning_upright": "Two of Swords cho thấy sự lựa chọn và những khó khăn trong việc đưa ra quyết định. Người phụ nữ đang bịt mắt, có thể là cố ý, cho thấy việc tránh đưa ra những quyết định rất khó khăn. Sự bình tĩnh và thả lỏng của cô là dấu hiệu cho thấy cô đang cố gắng để tránh đưa ra quyết định quan trọng này để mang lại sự an tâm. Tuy nhiên, quyết định này vẫn phải được thực hiện. Vì vậy, sự xuất hiện của Two of Swords chỉ ra rằng bạn đang đang phải đối mặt với một quyết định khó khăn nhưng bạn đang cố gắng lẩn trốn và tự gạt mình và những người khác rằng nếu bạn bỏ qua các quyết định đủ lâu, giải pháp sẽ tự động xuất hiện theo cách của nó. Tuy nhiên, mọi thứ sẽ không đơn giản như vậy. Lương tâm của bạn sẽ dằn vặt vì đã trốn tránh việc đưa ra quyết định.",
+    "meaning_reversed": "Two of Swords ngược cho thấy bạn đang bị mắc kẹt giữa một tảng đá và việc đưa ra quyết định lúc này là vô cùng khó khăn. Bạn đang thực sự đấu tranh để tìm ra sự lựa chọn đúng đắn nhất. Hãy xác định ưu và khuyết điểm của từng lựa chọn và cân nhắc điều gì sẽ mang lại kết quả thuận lợi nhất.",
+    "meaning_short": "Băn khoăn, lưỡng lự, lựa chọn, thỏa thuận ngừng bắn, bế tắc",
+    "distractors": [
+      "Nhiều chuyện, tò mò, tinh thần luôn hoạt động",
+      "Trầm cảm, ác mộng, lo âu, thất vọng",
+      "Bị đâm sau lưng, thất bại, khủng hoảng, sự phản bội"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "three-of-swords",
+    "name_vi": "Ba Kiếm",
+    "name_en": "Three of Swords",
+    "suit": "swords",
+    "number": 3,
+    "keywords_upright": [
+      "Chia ly",
+      "Buồn bã",
+      "Đau khổ",
+      "Từ chối"
+    ],
+    "keywords_reversed": [
+      "Giải thoát nỗi đau",
+      "Lạc quan",
+      "Sự tha thứ"
+    ],
+    "meaning_upright": "Three of Swords là sự từ chối, buồn bã, cô đơn, đau khổ, phản bội, ly thân và đau buồn. Điều này khiến họ cảm thấy rất đau đớn vì nó xảy ra quá bất ngờ. Tuy nhiên, Three of Swords thường là dấu hiệu cảnh báo những thông điệp kể trên. Hãy chuẩn bị tinh thần và tâm lý để bạn khỏi quá sốc khi sự việc ập đến.",
+    "meaning_reversed": "Ở vị trí ngược, Three of Swords nói rằng bạn vừa mới bình phục sau những đau khổ gây nên bởi một mối quan hệ đã kết thúc hoặc một người thân yêu đã qua, hoặc một tình huống mà bạn bị ảnh hưởng sâu sắc. Rất may, mọi chuyện đã trôi qua. Những vết thương của bạn đang dần phục hồi, và bạn nhận ra rằng sau cơn mưa lại thấy cầu vồng. Bạn đã có thể chấp nhận sự đau đớn và sẵn sàng để tiến về phía trước.",
+    "meaning_short": "Chia ly, buồn bã, đau khổ, từ chối",
+    "distractors": [
+      "Sự phản bội, lừa dối, chiếm lấy rồi bỏ trốn, lén lút",
+      "Xung đột, căng thẳng, mất mát, thất bại",
+      "Trầm ngâm, phục hồi sức khoẻ, tính thụ động, thư giãn"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "four-of-swords",
+    "name_vi": "Bốn Kiếm",
+    "name_en": "Four of Swords",
+    "suit": "swords",
+    "number": 4,
+    "keywords_upright": [
+      "Trầm ngâm",
+      "Phục hồi sức khoẻ",
+      "Tính thụ động",
+      "Thư giãn",
+      "Nghỉ ngơi"
+    ],
+    "keywords_reversed": [
+      "Hoạt động không ngừng nghỉ",
+      "Kiệt sức",
+      "Thiếu tiến bộ"
+    ],
+    "meaning_upright": "Four of Swords cho thấy một thời gian nghỉ ngơi và phục hồi sau những thử thách. Sau đó, bạn lại có thể tiếp tục thử thách. Trong khi đó, Four of Swords lại tạo ra thách thức mới – giữ im lặng và nằm yên đó. Đây là thời điểm xây dựng sức mạnh tinh thần. Thiền và dành nhiều thời gian tận hưởng bầu không khí bình yên. Bạn cần phải bổ sung sức mạnh của bạn và dành nhiều thời gian suy nghĩ về tâm linh. Bạn cần phải nghỉ ngơi và thư giãn.",
+    "meaning_reversed": "Four of Swords ngược cho thấy rằng bạn đang cảm thấy làm việc không ngừng nghỉ và muốn làm tất cả mọi thứ cùng một lúc. Ngay cả khi cơ thể bạn đang than van rằng nó cần nghỉ ngơi và thư giãn, tâm trí cứ thúc đẩy bạn tiến về phía trước, cố gắng để hoàn thành một danh sách dài các nhiệm vụ. Bạn sẽ ngã quỵ hoặc trở nên căng thẳng, vì vậy điều quan trọng là hãy dừng lại và nghỉ ngơi trước khi kiệt sức.",
+    "meaning_short": "Trầm ngâm, phục hồi sức khoẻ, tính thụ động, thư giãn",
+    "distractors": [
+      "Chia ly, buồn bã, đau khổ, từ chối",
+      "Sự phản bội, lừa dối, chiếm lấy rồi bỏ trốn, lén lút",
+      "Ngoan cố, vội vàng, xu hướng hành động, giao tiếp"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "five-of-swords",
+    "name_vi": "Năm Kiếm",
+    "name_en": "Five of Swords",
+    "suit": "swords",
+    "number": 5,
+    "keywords_upright": [
+      "Xung đột",
+      "Căng thẳng",
+      "Mất mát",
+      "Thất bại",
+      "Giành chiến thắng bằng mọi giá",
+      "Sự phản bội"
+    ],
+    "keywords_reversed": [
+      "Cởi mở để thay đổi",
+      "Oán giận trôi qua"
+    ],
+    "meaning_upright": "Five of Swords cho thấy bạn tham gia vào cuộc xung đột hoặc nhận ra sự bất đồng với những người khác, dẫn đến căng thẳng và thù địch. Mặc dù bạn tin là mình đã chiến thắng, nhưng bạn vẫn có thể trở thành kẻ thua cuộc vì bạn đã làm tổn thương người khác và tự cô lập chính mình. Bạn cố gắng hành động như thể cuộc xung đột đã là quá khứ nhưng những người khác bây giờ đã mất niềm tin vào bạn và không muốn ở gần bạn. Bạn cảm thấy tất cả mọi người như đang chống lại bạn và mình đã mất đi một số người bạn đồng hành. Liệu quan điểm của bạn có thật sự quan trọng đến mức đáng để bạn đẩy mối quan hệ của mình vào tình trạng nguy hiểm hay không?",
+    "meaning_reversed": "Là lá bài của sự xung đột, căng thẳng và bất đồng, Five of Swords ngược cho thấy rằng bạn thực sự rất muốn kết thúc trận chiến ngay bây giờ, để có thể tha thứ và quên đi, và sau đó tập trung năng lượng để khôi phục lại các mối quan hệ. Cuộc xung đột đang trở nên khó chịu và bạn nhận ra rằng mình có thể là kẻ thua cuộc trong trận chiến này. Bây giờ bạn chỉ muốn bỏ đi tất cả và tiến về phía trước.",
+    "meaning_short": "Xung đột, căng thẳng, mất mát, thất bại",
+    "distractors": [
+      "Chia ly, buồn bã, đau khổ, từ chối",
+      "Nhà tư tưởng nhanh, có tổ chức, sâu sắc, độc lập",
+      "Băn khoăn, lưỡng lự, lựa chọn, thỏa thuận ngừng bắn, bế tắc"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "six-of-swords",
+    "name_vi": "Sáu Kiếm",
+    "name_en": "Six of Swords",
+    "suit": "swords",
+    "number": 6,
+    "keywords_upright": [
+      "Hối hận nhưng là một sự thay đổi cần thiết",
+      "Sự ra đi"
+    ],
+    "keywords_reversed": [
+      "Không thể tiếp bước",
+      "Gánh nặng"
+    ],
+    "meaning_upright": "Six of Swords cho thấy bạn sẽ cần phải thực hiện một quá trình chuyển đổi đầy thất vọng vì những quyết định của mình. Để di chuyển về phía trước, bạn cần phải để lại một cái gì đó quan trọng đằng sau, và tuy vô cùng hối tiếc, nhưng bạn biết rằng đâylà lựa chọn tốt nhất. Có những lúc bạn sẽ bị buộc phải cho đi một cái gì đó, và quá trình buông tay thường là rất khó khăn. Tuy nhiên, nỗi buồn của mất mát sẽ sớm được thay thế bởi một sự thay đổi. Đừng sợ khi phải cho đi những gì bạn đang có ở hiện tại hoặc quá khứ mà hãy nhìn về tương lai để tìm ra lựa chọn tốt nhất và lâu dài nhất. Tuy quyết định sẽ vô cùng khó khăn nhưng cuộc sống của bạn sẽ bước sang một trang mới.",
+    "meaning_reversed": "Six of Swords chỉ ra rằng bạn đang cố gắng thoát khỏi quá khứ và thực hiện một quá trình chuyển đổi quan trọng. Tuy nhiên, với lá này đảo ngược, rõ ràng là bạn đang gặp một số thách thức khi bỏ đi và quá khứ luôn bám lấy bạn. Bạn có nhiều thứ phải bỏ lại sau lưng nhưng chúng luôn ám ảnh tâm trí bạn, khiến bạn không tài nào đi đến vùng đất mới. Hoặc đôi khi, bạn nghi ngờ về quyết định của mình nhưng Six of Swords động viên bạn hãy yên tâm về sự lựa chọn của bạn.",
+    "meaning_short": "Hối hận nhưng là một sự thay đổi cần thiết",
+    "distractors": [
+      "Xung đột, căng thẳng, mất mát, thất bại",
+      "Sự phản bội, lừa dối, chiếm lấy rồi bỏ trốn, lén lút",
+      "Cô lập, tự áp đặt hạn chế, giam lỏng"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "seven-of-swords",
+    "name_vi": "Bảy Kiếm",
+    "name_en": "Seven of Swords",
+    "suit": "swords",
+    "number": 7,
+    "keywords_upright": [
+      "Sự phản bội",
+      "Lừa dối",
+      "Chiếm lấy rồi bỏ trốn",
+      "Lén lút"
+    ],
+    "keywords_reversed": [
+      "Những thách thức tinh thần",
+      "Đột phá"
+    ],
+    "meaning_upright": "Seven of Swords là một lá của sự lừa dối và phản bội. Nó cho thấy sự khó khăn trong việc cố gắng chiếm lấy thứ gì đó rồi bỏ trốn mà không bị phát hiện. Thông thường khi bạn làm điều gì đó bí mật, bạn hy vọng rằng mình sẽ an toàn và không bị phát hiện. Khi bị bại lộ, bạn sẽ trở nên bối rối. Do đó, lá này kêu gọi bạn hãy thận trọng khi cố gắng sử dụng mánh mung hay lừa dối để chiếm lợi từ người khác. Điều này là không chấp nhận được, dù bạn đang ở tình huống nào đi nữa. Có lẽ bạn phải làm chuyện mờ ám sau lưng người khác để thoả mãn tham vọng của mình hoặc bạn cảm thấy gian lận là cần thiết để đạt được chiến thắng dễ dàng. Nếu tình thế bắt buộc, hãy nhận thức rõ những hậu quả mà bạn phải gánh lấy khi bại lộ. Con đường ngắn không phải lúc nào cũng tốt cả, đôi khi nó còn ghập ghềnh khó đi hơn rất nhiều.",
+    "meaning_reversed": "Seven of Swords là một lá thách thức về tinh thần. Sự đảo chiều của lá này cho thấy rằng bạn đang gặp khó khăn để có những bước đầu tiên trong một hướng đi mới. Đôi khi dường như bạn không thể tạo ra những thay đổi khi phải liên tục chống lại thất bại. Tuy nhiên, khi thời cơ chín mùi, bạn sẽ hoà mình vào những mơ ước của bạn và giải toả con tim khỏi đau khổ.",
+    "meaning_short": "Sự phản bội, lừa dối, chiếm lấy rồi bỏ trốn, lén lút",
+    "distractors": [
+      "Sức mạnh, chiến thắng, đột phá, tinh thần mạnh mẽ",
+      "Tư duy rõ ràng, trí tuệ sức mạnh, quyền lực, sự thật",
+      "Ngoan cố, vội vàng, xu hướng hành động, giao tiếp"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "eight-of-swords",
+    "name_vi": "Tám Kiếm",
+    "name_en": "Eight of Swords",
+    "suit": "swords",
+    "number": 8,
+    "keywords_upright": [
+      "Cô lập",
+      "Tự áp đặt hạn chế",
+      "Giam lỏng"
+    ],
+    "keywords_reversed": [
+      "Mở những quan điểm mới",
+      "Giải thoát"
+    ],
+    "meaning_upright": "Eight of Swords phản ánh rằng bạn cảm thấy bị mắc kẹt bởi những suy nghĩ và quan điểm của riêng mình. Người phụ nữ trong lá này đã bị bịt mắt và bao vây tứ phía. Cô nghĩ rằng mình không còn lối thoát. Tuy nhiên, nếu như cô cởi bỏ tấm vải và thay đổi suy nghĩ của mình, cô sẽ thấy rằng mình có nhiều lựa chọn. Vì vậy, Eight of Swords cho thấy rằng bạn cần phải nhìn vào một tình huống khó khăn từ một góc độ mới. Hãy dùng lý trí và cảm xúc của bạn để xác định đường đi tốt nhất về phía trước",
+    "meaning_reversed": "Eight of Swords ngược chỉ ra rằng bạn đã trải qua một thời gian khó khăn và đang trở nên cởi mở hơn để thay đổi và tự chấp nhận. Bạn đã có thể suy nghĩ về những gì đã làm hoặc không làm trong quá khứ, cũng như là đã thay đổi quan điểm và cách tiếp cận của mình. Bạn thừa nhận rằng thực sự có nhiều sự lựa chọn, và bạn từ chối đóng vai “nạn nhân”",
+    "meaning_short": "Cô lập, tự áp đặt hạn chế, giam lỏng",
+    "distractors": [
+      "Nhiều chuyện, tò mò, tinh thần luôn hoạt động",
+      "Trầm cảm, ác mộng, lo âu, thất vọng",
+      "Bị đâm sau lưng, thất bại, khủng hoảng, sự phản bội"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "nine-of-swords",
+    "name_vi": "Chín Kiếm",
+    "name_en": "Nine of Swords",
+    "suit": "swords",
+    "number": 9,
+    "keywords_upright": [
+      "Trầm cảm",
+      "Ác mộng",
+      "Lo âu",
+      "Thất vọng"
+    ],
+    "keywords_reversed": [
+      "Tuyệt vọng",
+      "Trầm cảm nặng",
+      "Dày vò"
+    ],
+    "meaning_upright": "Nine of Swords là lá bài của sự sợ hãi, những cơn ác mộng, và tiêu cực Tuy nhiên, những rắc rối ám chỉ trong Nine of Swords chủ yếu có tính chất tâm lý và không nhất thiết chỉ ra đau khổ trong thực tế bên ngoài của bạn. Nó là những gì bên trong tâm trí của bạn được tạo ra bởi nỗi sợ hãi và lo lắng, không liên quan đến hoàn cảnh thực tế của bạn. Trải nghiệm của bạn về thế giới đã bị ảnh hưởng rất nhiều bởi những kỳ vọng, mong muốn, và nỗi sợ hãi. Do đó, bạn sáng tạo ra thế giới của riêng mình, và thái độ của bạn quyết định cách bạn trải nghiệm thế giới đó.",
+    "meaning_reversed": "Nine of Swords xuôi là lo lắng đến mất ngủ vì suy nghĩ của bạn đang điên cuồng xoay vòng trong tâm trí. Đảo ngược, Nine of Swords chỉ ra rằng bạn đang trở nên vô cùng căng thẳng và lo lắng dư thừa, thực sự, đây không phải là một vấn đề phức tạp. Bạn luôn làm quá mọi chuyện mà không chịu dừng lại kiểm tra tình hình thực tế. Hãy lấy lại sự cân bằng và nhận thức nỗi sợ hãi của bạn và làm mọi thứ để giảm thiểu những tác động tiêu cực của nó. Hãy tin rằng mọi chuyện sẽ lại đâu vào đó.",
+    "meaning_short": "Trầm cảm, ác mộng, lo âu, thất vọng",
+    "distractors": [
+      "Bị đâm sau lưng, thất bại, khủng hoảng, sự phản bội",
+      "Xung đột, căng thẳng, mất mát, thất bại",
+      "Tư duy rõ ràng, trí tuệ sức mạnh, quyền lực, sự thật"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "ten-of-swords",
+    "name_vi": "Mười Kiếm",
+    "name_en": "Ten of Swords",
+    "suit": "swords",
+    "number": 10,
+    "keywords_upright": [
+      "Bị đâm sau lưng",
+      "Thất bại",
+      "Khủng hoảng",
+      "Sự phản bội",
+      "Kết thúc",
+      "Mất mát"
+    ],
+    "keywords_reversed": [
+      "Phục hồi",
+      "Tái sinh",
+      "Sợ phá sản",
+      "Kết thúc không thể tránh khỏi"
+    ],
+    "meaning_upright": "Ten of Swords thường tượng trưng cho một thất bại bất ngờ hoặc thiên tai, và nguồn sức mạnh này nằm ngoài tầm kiểm soát của bạn. Nó nghiền nát bạn mà không hề cảnh báo hoặc có bất cứ thương xót nào. Đôi khi, bạn sẽ có thể thay đổi tiến trình của thảm họa sắp xảy đến, nhưng hầu như bạn chỉ có thể cắn răng chịu đựng. Lá bài này cũng có thể chỉ một khoảng thời gian bạn bị đâm sau lưng hoặc phản bội bởi một người mà bạn tin tưởng. Bạn cảm thấy vô cùng đau đớn và bị sốc bởi một sự phản bội như vậy.",
+    "meaning_reversed": "Ten of Swords ngược chỉ ra một kết thúc đau đớn phải diễn ra để có được sự tăng trưởng và tái sinh. Bộ Swords đại diện cho những suy nghĩ, kế hoạch, và thái độ, và lá này là rất thích hợp cho việc thay đổi tư tưởng. Lá này chỉ ra rằng sẽ có một sự đánh giá lại hoặc loại bỏ thái độ trước đây của bạn về cuộc sống, quan điểm của bạn về bản thân và những gì bạn cho là quan trọng, cũng như là kế hoạch cho tương lai. Điều quan trọng là bạn phải hiểu rằng có thể sự sụp đổ, thất bại của bạn không hợp lý hoặc công bằng, nhưng hãy suy nghĩ về những thứ bạn thực sự cần phải thay đổi để đạt được một vị trí tốt hơn trong cuộc sống. Đừng kết thúc và mắc kẹt giữa những đau đớn, hãy nhìn về phía trước và nhận ra những hướng đi mới cho mình.",
+    "meaning_short": "Bị đâm sau lưng, thất bại, khủng hoảng, sự phản bội",
+    "distractors": [
+      "Ngoan cố, vội vàng, xu hướng hành động, giao tiếp",
+      "Trầm cảm, ác mộng, lo âu, thất vọng",
+      "Sự phản bội, lừa dối, chiếm lấy rồi bỏ trốn, lén lút"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "page-of-swords",
+    "name_vi": "Tiểu Đồng Kiếm",
+    "name_en": "Page of Swords",
+    "suit": "swords",
+    "number": 11,
+    "keywords_upright": [
+      "Nhiều chuyện",
+      "Tò mò",
+      "Tinh thần luôn hoạt động",
+      "Tràn đầy năng lượng"
+    ],
+    "keywords_reversed": [
+      "Nói suông mà không làm được gì",
+      "Vội vàng",
+      "Những lời hứa chưa được thực hiện"
+    ],
+    "meaning_upright": "Page of Swords phản ánh một sự phong phú của năng lượng, niềm đam mê và nhiệt huyết. Bạn không thể chờ đợi để bắt đầu một dự án mới hoặc một ý tưởng, và để chia sẻ với người khác. Bạn bắt đầu các dự án mới và các chuyến đi với một lượng lớn năng lượng và sự hứng thú. Tuy nhiên, liệu bạn có thể duy trì tình trạng này hay không! Các lá Page tuy mang lại sự hứa hẹn nhưng rất cần nỗ lực để duy trì mọi thứ.",
+    "meaning_reversed": "Ngược lại, Page of Swords có thể nói rằng bạn đang hành động vội vàng, mà không suy nghĩ kĩ càng. Bạn có rất nhiều năng lượng nhưng chưa thể sử dụng hiệu quả chúng. Giải quyết từng thứ một sẽ tốt hơn là làm tất cả trong một lúc.",
+    "meaning_short": "Nhiều chuyện, tò mò, tinh thần luôn hoạt động",
+    "distractors": [
+      "Bị đâm sau lưng, thất bại, khủng hoảng, sự phản bội",
+      "Tư duy rõ ràng, trí tuệ sức mạnh, quyền lực, sự thật",
+      "Nhà tư tưởng nhanh, có tổ chức, sâu sắc, độc lập"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "knight-of-swords",
+    "name_vi": "Hiệp Sĩ Kiếm",
+    "name_en": "Knight of Swords",
+    "suit": "swords",
+    "number": 12,
+    "keywords_upright": [
+      "Ngoan cố",
+      "Vội vàng",
+      "Xu hướng hành động",
+      "Giao tiếp"
+    ],
+    "keywords_reversed": [
+      "Tư tưởng phân tán",
+      "Coi thường hậu quả"
+    ],
+    "meaning_upright": "Khi chúng ta bị ám ảnh bởi một ý tưởng và muốn thể hiện ý tưởng đó, chúng ta thường không nhận thấy những khó khăn hoặc hậu quả của các hành động. Knight of Swords là một nhân vật mạnh mẽ đầy sức sống và năng lượng và phải được cân bằng bởi trách nhiệm và lòng từ bi. Một khi đã xuất phát, không gì có thể ngăn chặn ông ta! Ông không nhìn thấy, cũng không quan tâm bất kỳ thử thách, rủi ro hoặc nguy hiểm, và lao về phía trước với ý định mạnh mẽ của mình và quyết tâm giành lấy thành công và chiến thắng. Về mặt tích cực, lá này cho thấy tham vọng rất lớn, quyết tâm và sức mạnh để thành công mà không gặp trở ngại. Tuy nhiên, về mặt tiêu cực, ông ta có thể làm ngơ trước những thách thức và hậu quả tiềm ẩn và lao thẳng vào những vùng đất nguy hiểm mà không có tầm nhìn xa hoặc chuẩn bị nào. Ông cũng có thể bỏ qua nhu cầu của người khác như khi quyết tâm theo đuổi mục tiêu của mình.",
+    "meaning_reversed": "Knight ngược cực kỳ thiếu kiên nhẫn, bốc đồng và hùng hổ với năng lượng của mình. Người này có rất nhiều năng lượng nhưng không biết cách điều khiển chúng. Suy nghĩ của họ bị phân tán. Họ có thể vô tổ chức, thiếu nghiêm túc và không thể đoán trước. Nếu bạn gặp phải loại người này, hãy hết sức thận trọng, và chắc chắn rằng bạn không bị cuốn vào năng lượng của họ.",
+    "meaning_short": "Ngoan cố, vội vàng, xu hướng hành động, giao tiếp",
+    "distractors": [
+      "Bị đâm sau lưng, thất bại, khủng hoảng, sự phản bội",
+      "Sự phản bội, lừa dối, chiếm lấy rồi bỏ trốn, lén lút",
+      "Trầm cảm, ác mộng, lo âu, thất vọng"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "queen-of-swords",
+    "name_vi": "Nữ Hoàng Kiếm",
+    "name_en": "Queen of Swords",
+    "suit": "swords",
+    "number": 13,
+    "keywords_upright": [
+      "Nhà tư tưởng nhanh",
+      "Có tổ chức",
+      "Sâu sắc",
+      "Độc lập"
+    ],
+    "keywords_reversed": [
+      "Quá tình cảm",
+      "Cáu kỉnh",
+      "Lạnh lùng"
+    ],
+    "meaning_upright": "Queen of Swords đại diện cho một trí tuệ trưởng thành và không có cảm xúc. Trong thần thoại, nữ tính có liên quan đến cảm xúc, nhưng trong lá này, người phụ nữ rất nghiêm khắc, và không có nhiều xúc cảm. Do đó, lá này thể hiện khả năng đánh giá và phân biệt một cách công bằng, mà không có sự ảnh hưởng của cảm xúc hay tình cảm. Bà thích biết làm thế nào, cái gì, tại sao, ở đâu, khi nào và ai, tất cả mọi thứ giúp bà biết môi trường của mình và hiểu rõ người khác. Không phải là bà không quan tâm đến người khác nhưng bà kết nối với họ thông qua một sự hiểu biết của trí tuệ chứ không phải là một sự hiểu biết cảm xúc.",
+    "meaning_reversed": "Queen of Swords ngược chỉ ra rằng hiện nay bạn đang sử dụng trái tim nhiều hơn là cái đầu của bạn. Bạn để cho rất nhiều tình cảm xen vào một tình huống hoặc vấn đề cụ thể, làm sai lệch nhận thức của bạn về tình hình trước mắt. Bạn cần phải sử dụng cái đầu của mình để hiểu những gì đang xảy ra và đọc các tín hiệu chính xác hơn. Nhìn vào tình hình của bạn một cách khách quan và suy nghĩ với cái đầu của bạn vì điều này giúp bạn có một nhìn rõ hơn về tình hình và đánh giá những gì cần làm tiếp theo.",
+    "meaning_short": "Nhà tư tưởng nhanh, có tổ chức, sâu sắc, độc lập",
+    "distractors": [
+      "Ngoan cố, vội vàng, xu hướng hành động, giao tiếp",
+      "Trầm ngâm, phục hồi sức khoẻ, tính thụ động, thư giãn",
+      "Xung đột, căng thẳng, mất mát, thất bại"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "king-of-swords",
+    "name_vi": "Vua Kiếm",
+    "name_en": "King of Swords",
+    "suit": "swords",
+    "number": 14,
+    "keywords_upright": [
+      "Tư duy rõ ràng",
+      "Trí tuệ sức mạnh",
+      "Quyền lực",
+      "Sự thật"
+    ],
+    "keywords_reversed": [
+      "Thao túng",
+      "Chuyên chế",
+      "Lạm dụng"
+    ],
+    "meaning_upright": "King of Swords là một biểu tượng của sức mạnh trí tuệ và quyền hạn, và có can đảm để thực hiện tất cả những gì ông mong muốn. Ông đại diện cho sự phán xét, mệnh lệnh, và cai trị. Vì vậy, King of Swords yêu cầu bạn phân tích mục tiêu trong một tình huống cụ thể, xác định sự thật và tìm ra các sự kiện. Bạn cần phải sử dụng trí tuệ của bạn để chứng minh thành công quan điểm của bạn. Kiến thức và kinh nghiệm của bạn rất quan trọng, và sự quan sát mỗi ngày cùng những suy nghĩ của bạn cũng thế. Bạn cũng có thể giải quyết vấn đề bằng cách sử dụng sự kiện lịch sử, các quy tắc, luật pháp và ngoại giao.",
+    "meaning_reversed": "King of Swords ngược có thể nói lên việc lạm dụng quyền lực của một người cấp cao. King of Swords đại diện cho sự thao túng và thuyết phục để đáp ứng nhu cầu ích kỷ. Ông là một người đàn ông lớn tuổi rất thông minh (hoặc đôi khi nữ), thích thể hiện cho người khác biết về sự thông minh của mình là bằng cách sử dụng từ ngữ chuyên môn hay nói về các chủ đề mà không ai khác biết. Ông rất gay gắt trong lời nói, phê bình người khác, và nghiêm khắc theo cách của mình. Lá này có thể đại diện cho một người trong cuộc sống của bạn hay chính bạn. Bạn cần phải cảnh giác với loại người này bởi vì, mặc dù anh / cô ấy có thể quyến rũ và thông minh, họ chỉ có thể làm hại bạn. Họ chỉ quan tâm lợi ích cá nhân của họ và sẽ làm bất cứ điều gì họ có thể để đạt được lợi ích, kể cả đạp lên người khác mà đi.",
+    "meaning_short": "Tư duy rõ ràng, trí tuệ sức mạnh, quyền lực, sự thật",
+    "distractors": [
+      "Sức mạnh, chiến thắng, đột phá, tinh thần mạnh mẽ",
+      "Xung đột, căng thẳng, mất mát, thất bại",
+      "Cô lập, tự áp đặt hạn chế, giam lỏng"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "ace-of-pentacles",
+    "name_vi": "Át Tiền",
+    "name_en": "Ace of Pentacles",
+    "suit": "pentacles",
+    "number": 1,
+    "keywords_upright": [
+      "Biểu hiện",
+      "Cơ hội tài chính mới",
+      "Thịnh vượng"
+    ],
+    "keywords_reversed": [
+      "Mất cơ hội",
+      "Thiếu quy hoạch và tầm nhìn xa"
+    ],
+    "meaning_upright": "Ace of Pentacles tượng trưng cho sự khởi đầu mới, năng lượng mới, và cảm hứng mới. Suit Pentacles tượng trưng cho nguyên tố Đất trong giả kim thuật. Do đó, nó tượng trưng cho thế giới vật chất và cơ thể. Pentacles cũng đại diện cho tiền bạc và các vấn đề tài chính tại thời điểm hiện tại. Như vậy, Ace of Pentacles thấy sự khởi đầu của năng lượng mới và mối quan tâm về vật chất hoặc các lĩnh vực tài chính trong cuộc sống của bạn. Lá này thể hiện sự đầu tư vào một dự án kinh doanh mới. Ngoài ra, bạn còn có thể thừa hưởng tài sản hoặc tiền bạc từ trên trời rơi xuống. Ace of Pentacles báo hiệu sự thịnh vượng, phong phú và những yếu tố tích cực nói chung.",
+    "meaning_reversed": "Ace of Pentacles ngược cho thấy một cơ hội đã bị bỏ lỡ. Có thể là được tăng lương, tìm được một công việc mới... Ngoài ra, Ace of Pentacles ngược còn chỉ ra rằng bạn cần phải cẩn thận về những gì bạn có đủ khả năng chi trả. Đừng chấp nhận một khoản nợ hàng tháng quá lớn, và cũng đừng dựa vào sự hứa hẹn của một cơ hội tài chính trong tương lai (ví dụ như tăng lương, thăng chức). Hãy tiết kiệm để phòng khi bất trắc.",
+    "meaning_short": "Biểu hiện, cơ hội tài chính mới, thịnh vượng",
+    "distractors": [
+      "Tầm nhìn, sự kiên trì, lợi nhuận, phần thưởng, đầu tư",
+      "Kiểm soát, ổn định, an ninh, sở hữu, bảo thủ",
+      "Sự giàu có, thừa kế di sản, gia đình, nghỉ hưu"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "two-of-pentacles",
+    "name_vi": "Hai Tiền",
+    "name_en": "Two of Pentacles",
+    "suit": "pentacles",
+    "number": 2,
+    "keywords_upright": [
+      "Cân bằng",
+      "Khả năng thích ứng",
+      "Khả năng quản lý thời gian"
+    ],
+    "keywords_reversed": [
+      "Không có sự sắp xếp",
+      "Tình trạng hỗn loạn tài chính"
+    ],
+    "meaning_upright": "Trong Two of Pentacles, sự nhận thức, đại diện bởi nguyên tố nước, bị cuốn đi bởi các mối bận tâm trái ngược nhau. Trong khi Ace of Pentacles đại diện cho sự khởi đầu của một công việc mới, Two of Pentacles đại diện cho nhu cầu cân bằng các lĩnh vực quan trọng trong cuộc sống như gia đình, bạn bè, cũng như thể chất, trí tuệ, tinh thần và hạnh phúc. Lá này cho thấy sự cân bằng giữa các mong muốn đối lập và lợi ích nói trên. Cuộc sống luôn thay đổi không ngừng, nhưng nếu bạn có thể tạo ra sự cân bằng và hòa hợp giữa các yêu cầu trên, bạn sẽ có được hạnh phúc và thịnh vượng.",
+    "meaning_reversed": "Trong cuộc sống hằng ngày của bạn, Two of Pentacles ngược cho thấy bạn đang rất bận rộn và đôi khi phải cố gắng hết sức để quản lý các hoạt động và cam kết của mình. Bạn cũng có thể gặp khó khăn về vấn đề quản lý tài chính và thanh toán hóa đơn. Sự căng thẳng khiến bạn dễ dàng bị choáng ngợp bởi trách nhiệm của mình. Vì vậy, lá này khuyến khích bạn có tổ chức hơn và có kế hoạch hơn trong công việc hằng ngày.",
+    "meaning_short": "Cân bằng, khả năng thích ứng, khả năng quản lý thời gian",
+    "distractors": [
+      "Kiểm soát, ổn định, an ninh, sở hữu, bảo thủ",
+      "Tầm nhìn, sự kiên trì, lợi nhuận, phần thưởng, đầu tư",
+      "Học nghề, giáo dục, chất lượng, sự tham gia"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "three-of-pentacles",
+    "name_vi": "Ba Tiền",
+    "name_en": "Three of Pentacles",
+    "suit": "pentacles",
+    "number": 3,
+    "keywords_upright": [
+      "Làm việc theo nhóm",
+      "Đáp ứng ban đầu",
+      "Hợp tác",
+      "Học tập"
+    ],
+    "keywords_reversed": [
+      "Thiếu tinh thần đồng đội",
+      "Không có kỹ năng"
+    ],
+    "meaning_upright": "Three of Pentacles đại diện cho sự hoàn thành ban đầu của một mục tiêu hay kế hoạch. Trong trường hợp này, số 3 ngụ ý việc thực hiện và biểu hiện của một dự án kinh doanh sáng tạo, hoặc việc xây dựng dự án. Nguồn cảm hứng của cá nhân (tức của người thợ) đang bắt đầu được đổ bê tông trong thế giới vật chất, và các quyết định của số 2 (tức của hai tu sĩ) đã được thực hiện thành công. Một sự hài lòng ban đầu hiện đang được tận hưởng và dự án đang được tiến hành tốt. Bạn có tất cả các kỹ năng cần thiết để thực hiện mục tiêu của mình trong cuộc sống, do đó bạn có khả năng để thành công trong tất cả các dự án của bạn. Bạn đang quan tâm cải thiện chất lượng cuộc sống hay công việc của bạn.",
+    "meaning_reversed": "Đảo ngược, Three of Pentacles có thể chỉ ra sự thiếu tinh thần đồng đội. Mọi người cạnh tranh với nhau và cố gắng tỏ ra nổi bật. Bạn có thể cố gắng làm việc cộng tác với những người khác nhưng luôn có một sự căng thẳng vì ai cũng muốn nắm quyền điều hành.",
+    "meaning_short": "Làm việc theo nhóm, đáp ứng ban đầu, hợp tác, học tập",
+    "distractors": [
+      "Hiệu quả, thói quen, bảo thủ, có phương pháp",
+      "An toàn, kiểm soát, quyền lực, kỷ luật, sự phong phú",
+      "Học nghề, giáo dục, chất lượng, sự tham gia"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "four-of-pentacles",
+    "name_vi": "Bốn Tiền",
+    "name_en": "Four of Pentacles",
+    "suit": "pentacles",
+    "number": 4,
+    "keywords_upright": [
+      "Kiểm soát",
+      "Ổn định",
+      "An ninh",
+      "Sở hữu",
+      "Bảo thủ"
+    ],
+    "keywords_reversed": [
+      "Tham lam",
+      "Vật chất",
+      "Tự bảo vệ"
+    ],
+    "meaning_upright": "Four of Pentacles tạo ra cảm giác tích cực và tiêu cực. Một mặt, lá này nói rằng bạn đã hoàn thành nhiều mục tiêu và đạt được của cải vật chất rất lớn trong quá trình này. Tuy nhiên, mặt khác, có một nguy cơ là bạn chỉ chú ý đến giá trị của cải vật chất, và trở nên tham lam, ích kỉ.",
+    "meaning_reversed": "Ngược lại, sự bảo thủ của Four of Pentacles trở thành tham lam và keo kiệt. Bạn đang bị ám ảnh bởi một nỗi sợ hãi về sự nghèo đói và buộc mình phải chạy theo vật chất. Bạn đang rất cẩn mật về vật chất và tình cảm của mình, đồng thời sợ hãi về việc phải tin tưởng vào người khác. Bạn không muốn chi tiêu tiền bạc và cứ giữ bo bo trong lòng. Ngoài ra, ngược lại, bạn có thể đang chi tiêu quá nhiều và cần phải quản lý các nguồn tài chính của mình tốt hơn.",
+    "meaning_short": "Kiểm soát, ổn định, an ninh, sở hữu, bảo thủ",
+    "distractors": [
+      "Thực tế, giản dị, an toàn, người mẹ",
+      "Phóng khoáng, từ thiện, bố thí, sự thịnh vượng",
+      "Hiệu quả, thói quen, bảo thủ, có phương pháp"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "five-of-pentacles",
+    "name_vi": "Năm Tiền",
+    "name_en": "Five of Pentacles",
+    "suit": "pentacles",
+    "number": 5,
+    "keywords_upright": [
+      "Cô lập",
+      "Bất an",
+      "Lo lắng",
+      "Mất mát tài chính",
+      "Nghèo đói"
+    ],
+    "keywords_reversed": [
+      "Phục hồi sau thiệt hại tài chính",
+      "Nghèo đói tinh thần"
+    ],
+    "meaning_upright": "Five of Pentacles thường chỉ về một khoảng thời gian khó khăn về tài chính, nghèo đói và nghịch cảnh. Nó cho thấy bạn đã phải chịu tổn thất tài chính đáng kể, hoặc thậm chí là thất bại. Lá này cho thấy những khía cạnh khác nhau của sự bất hạnh và thiếu thốn, bao gồm thua lỗ, nghèo khó, bệnh tật, thất nghiệp, và cô đơn. Nếu bạn đang gặp khó khăn thì đừng lo, những người xung quanh luôn sẵn sàng giúp đỡ bạn. Luôn luôn có một giải pháp và luôn luôn có một lối thoát. Hãy mở đôi mắt của bạn và nhìn rõ con đường phía trước, hoặc nhắm mặt lại và để cho ánh sáng bên trong dẫn đường.",
+    "meaning_reversed": "Five of Pentacles ngược chỉ ra việc chấm dứt thời kỳ khó khăn, đặc biệt là nếu bạn vừa mới tổn thất lớn về tài chính hoặc mất việc làm. Bạn có thể tìm ra các nguồn thu nhập mới, một công việc mới, hoặc một người nào đó sẽ giúp đỡ tài chính để bạn có thể bước tiếp trên đôi chân của mình. Bạn có thể bắt đầu cảm thấy cuộc sống vẫn rất tươi đẹp và bắt đầu lấy lại sự tự tin. Cuối cùng, bạn có thể tìm ra một lối thoát cho khó khăn tài chính của mình và hy vọng của bạn đang được bồi đắp.",
+    "meaning_short": "Cô lập, bất an, lo lắng, mất mát tài chính, nghèo đói",
+    "distractors": [
+      "Thực tế, giản dị, an toàn, người mẹ",
+      "Đền ơn đáp nghĩa, sang trọng, tự cung tự cấp",
+      "Sư thể hiện, cơ hội tài chính, công việc mới"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "six-of-pentacles",
+    "name_vi": "Sáu Tiền",
+    "name_en": "Six of Pentacles",
+    "suit": "pentacles",
+    "number": 6,
+    "keywords_upright": [
+      "Phóng khoáng",
+      "Từ thiện",
+      "Bố thí",
+      "Sự thịnh vượng",
+      "Chia sẻ sự giàu có"
+    ],
+    "keywords_reversed": [
+      "Nợ nần",
+      "Ích kỷ",
+      "Từ thiện một chiều"
+    ],
+    "meaning_upright": "Six of Pentacles là một lá đại diện cho hài hòa vật chất. Bạn chi tiêu rất cân bằng, và đồng thời luôn chia sẻ với những ai đang gặp khó khăn hoặc cần sự giúp đỡ. Lá này cũng có nghĩa là tổ chức từ thiện. Bạn có thể là người đàn ông giàu có trong lá bài này, bố thí tài sản của mình, hoặc là những người ăn xin, đang tỏ lòng biết ơn người đã giúp đỡ mình.",
+    "meaning_reversed": "Six of Pentacles ngược cho thấy con đường một chiều trong các điều khoản của tổ chức từ thiện. Bạn có thể cho một người bạn hoặc ai đó vay tiền nhưng không mong được trả lại hoặc được báo đáp. Hoặc bạn có thể đang mong đợi nhận lại số tiền nhưng thực tế lại không xảy ra như bạn muốn. Hãy cẩn thận về những người bạn cho vay tiền, đặc biệt là khi bạn bè đang gặp rắc rối tài chính. Hào phóng là tốt, nhưng phải đảm bảo tài chính của bạn vẫn trong tình trạng an toàn khi giúp đỡ người khác. Bạn có thể chi tiêu hoặc cho đi nhiều hơn khả năng của mình.",
+    "meaning_short": "Phóng khoáng, từ thiện, bố thí, sự thịnh vượng",
+    "distractors": [
+      "Kiểm soát, ổn định, an ninh, sở hữu, bảo thủ",
+      "Hiệu quả, thói quen, bảo thủ, có phương pháp",
+      "Sư thể hiện, cơ hội tài chính, công việc mới"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "seven-of-pentacles",
+    "name_vi": "Bảy Tiền",
+    "name_en": "Seven of Pentacles",
+    "suit": "pentacles",
+    "number": 7,
+    "keywords_upright": [
+      "Tầm nhìn",
+      "Sự kiên trì",
+      "Lợi nhuận",
+      "Phần thưởng",
+      "Đầu tư"
+    ],
+    "keywords_reversed": [
+      "Thiếu tầm nhìn dài hạn",
+      "Thành công hạn chế"
+    ],
+    "meaning_upright": "Seven of Pentacles cho thấy rằng bạn có một mong muốn mạnh mẽ để đầu tư vào những gì sẽ cung cấp lợi ích lâu dài. Bạn hiểu được giá trị của việc đầu tư lâu dài vào thời gian và năng lượng, và không nhất thiết phải “thành công trong một đêm”. Bạn cũng muốn đảm bảo rằng mình đang tập trung chú ý vào các lĩnh vực mang lại lợi ích tốt nhất, thay vì lãng phí thời gian vào những chuyện không đâu. Bạn có một tầm nhìn rất xa và đang tập trung vào sự bền vững của kết quả.",
+    "meaning_reversed": "Seven of Pentacles ngược cho thấy những nỗ lực của bạn có thể bị phân tán vào thời điểm này và bạn đang bắt đầu tự hỏi liệu mình có đầu tư đúng hay không. Bạn đã mất một số tiền vào những thứ sẽ không thực sự mang lại kết quả. Vì vậy, hãy kiểm tra các khoản đầu tư hiện tại và kế hoạch của bạn (tài chính lẫn thời gian). Lập danh sách những việc cần làm để đảm bảo rằng bạn không lãng phí thời gian và tiền bạc vào thứ không mang lại kết quả.",
+    "meaning_short": "Tầm nhìn, sự kiên trì, lợi nhuận, phần thưởng, đầu tư",
+    "distractors": [
+      "Đền ơn đáp nghĩa, sang trọng, tự cung tự cấp",
+      "Phóng khoáng, từ thiện, bố thí, sự thịnh vượng",
+      "Hiệu quả, thói quen, bảo thủ, có phương pháp"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "eight-of-pentacles",
+    "name_vi": "Tám Tiền",
+    "name_en": "Eight of Pentacles",
+    "suit": "pentacles",
+    "number": 8,
+    "keywords_upright": [
+      "Học nghề",
+      "Giáo dục",
+      "Chất lượng",
+      "Sự tham gia"
+    ],
+    "keywords_reversed": [
+      "Cầu toàn",
+      "Thiếu tham vọng",
+      "Thiếu tập trung"
+    ],
+    "meaning_upright": "Eight of Pentacles nói về học nghề. Học nghề, cho dù thực tế hoặc ẩn dụ, là học tập những kỹ năng mới và bắt đầu một việc mà mình đã không thể thực hiện trước đó. Trong ý nghĩa này, Eight of Pentacles cho thấy bạn đang trải qua một sự thay đổi hay trải nghiệm một khởi đầu mới về công việc của bạn, cũng như là tình hình tài chính. Tuy nhiên, không giống như các lá khác về thay đổi, đổi mới, Eight of Pentacles tượng trưng cho quyết tâm tập trung để làm chủ các kỹ năng mới và nỗ lực của một người có ý thức lựa chọn con đường sự nghiệp mới cho mình. Lá này cho thấy một sự siêng năng và thái độ làm việc chăm chỉ. Lá bài này cho thấy thành công thông qua sự kiên trì và sáng kiến cá nhân chứ không phải may mắn hay nhờ vào sự giúp đỡ của những người khác.",
+    "meaning_reversed": "Đảo ngược, Eight of Pentacles có thể phản ánh rằng sự chú ý đến từng chi tiết của bạn đang ngăn cản sự đổi mới. Eight of Pentacles là sự hoàn hảo trong một thế giới khép kín. Điều gì sẽ xảy ra nếu bạn phải làm một cái gì đó hoàn toàn khác với các nhiệm vụ hoặc bạn cần phải thay đổi mục tiêu tập trung? Điều này có thể khiến bạn hoàn toàn suy sụp! Nếu bạn cần phải chấp nhận rủi ro, hoặc thay đổi, Eight of Pentacles ngược cho thấy sự cầu toàn của bạn đã trở thành một rào cản đối với sự thành công của bạn.",
+    "meaning_short": "Học nghề, giáo dục, chất lượng, sự tham gia",
+    "distractors": [
+      "Sự giàu có, thừa kế di sản, gia đình, nghỉ hưu",
+      "Làm việc theo nhóm, đáp ứng ban đầu, hợp tác, học tập",
+      "Thực tế, giản dị, an toàn, người mẹ"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "nine-of-pentacles",
+    "name_vi": "Chín Tiền",
+    "name_en": "Nine of Pentacles",
+    "suit": "pentacles",
+    "number": 9,
+    "keywords_upright": [
+      "Đền ơn đáp nghĩa",
+      "Sang trọng",
+      "Tự cung tự cấp",
+      "Thành công tột bậc"
+    ],
+    "keywords_reversed": [
+      "Đầu tư quá mức",
+      "Thất bại tài chính"
+    ],
+    "meaning_upright": "Nine of Pentacles cho thấy bạn đã đạt đến một điểm trong cuộc sống của bạn mà bạn cảm thấy tự tin, tự túc, và tự do. Bạn đã thành công theo cách riêng của mình và bây giờ là lúc để tận hưởng tiền bạc, sự thư giãn, và của cải vật chất. Bạn đánh giá cao những gì mình đang có vì chúng là từ mồ hôi, nước mắt của bạn mà ra. Bạn có thể hoàn thành bất cứ công việc nào thông qua sự tự tin, kỷ luật và kiên nhẫn.",
+    "meaning_reversed": "Nine of Pentacles ngược cho thấy bạn đang làm ăn thất bại hoặc trải qua một sự mất mát do các quyết định không khôn ngoan hoặc hành động ngu ngốc. Lần sau, hãy cố gắng xây dựng một nền tảng vững chắc.",
+    "meaning_short": "Đền ơn đáp nghĩa, sang trọng, tự cung tự cấp",
+    "distractors": [
+      "Cân bằng, khả năng thích ứng, khả năng quản lý thời gian",
+      "Cô lập, bất an, lo lắng, mất mát tài chính, nghèo đói",
+      "Sư thể hiện, cơ hội tài chính, công việc mới"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "ten-of-pentacles",
+    "name_vi": "Mười Tiền",
+    "name_en": "Ten of Pentacles",
+    "suit": "pentacles",
+    "number": 10,
+    "keywords_upright": [
+      "Sự giàu có",
+      "Thừa kế di sản",
+      "Gia đình",
+      "Nghỉ hưu"
+    ],
+    "keywords_reversed": [
+      "Thất bại tài chính",
+      "Sự cô đơn",
+      "Mất mát"
+    ],
+    "meaning_upright": "Ten of Pentacles là một lá bài tuyệt vời cho thấy bất chấp những thách thức và trở ngại trên đường đi, bạn sẽ có thể về đến đích và hoàn thành mục tiêu của mình. Đây là kết quả tổng hợp của toàn bộ nỗ lực vươn lên trong sự nghiệp, tiết kiệm chi tiêu trong cuộc sống, xây dựng môi trường gia đình yên lành và duy trì một mối quan hệ lâu dài. Đây là một trong những lá bài cho thấy rằng tất cả mọi thứ cuối cùng sẽ về tay bạn. Bạn sẽ cảm thấy mình nên chia sẻ thành công này với những trong gia đình để đảm bảo họ cũng được bạn quan tâm và lo lắng.",
+    "meaning_reversed": "Ten of Pentacles ngược cho thấy có điều gì đó đang ngăn cản bạn xây dựng một cuộc sống gia đình ổn định, bình yên. Có thể là hôn nhân đã không được hâm nóng trong thời gian dài hoặc hoặc tình hình kinh tế đã bắt bầu đi xuống, khiến bạn cảm thấy bất an. Trong một số trường hợp, có thể là cuộc sống hôn nhân của bạn vừa bị tan vỡ, hoặc đó chỉ là tình hình tạm thời, vẫn còn cơ hội hàn gắn.",
+    "meaning_short": "Sự giàu có, thừa kế di sản, gia đình, nghỉ hưu",
+    "distractors": [
+      "Hiệu quả, thói quen, bảo thủ, có phương pháp",
+      "Cô lập, bất an, lo lắng, mất mát tài chính, nghèo đói",
+      "Sư thể hiện, cơ hội tài chính, công việc mới"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "page-of-pentacles",
+    "name_vi": "Tiểu Đồng Tiền",
+    "name_en": "Page of Pentacles",
+    "suit": "pentacles",
+    "number": 11,
+    "keywords_upright": [
+      "Sư thể hiện",
+      "Cơ hội tài chính",
+      "Công việc mới"
+    ],
+    "keywords_reversed": [
+      "Thiếu tiến bộ và thiếu kế hoạch",
+      "Tập trung vào những mục tiêu ngắn hạn"
+    ],
+    "meaning_upright": "Page of Pentacles nói lên những giấc mơ và mong muốn trong thế giới vật chất. Bạn có thể bắt tay vào một dự án mới hoặc tiếp xúc với một trải nghiệm học tập mới. Page là dấu hiệu của sự nhiệt tình và tập trung theo đuổi một mục tiêu. Do đó, lá này khuyến khích bạn tạo ra một kế hoạch rõ ràng và nỗ lực hành động để đạt được ước mơ và mục tiêu của mình. Hãy suy xét kĩ càng mọi kế hoạch. Bạn cần phải tập trung vào tính khả thi của các kệ hoạch đã đề ra chứ đừng mù quáng chạy theo những mộng tưởng ra vời hiện thực. Đây là lúc để bắt đầu hành động dựa trên những những ý tưởng mà bạn đã ôm ấp bấy lâu nay.",
+    "meaning_reversed": "Page of Pentacles ngược cho thấy cách làm việc của bạn đang bị tắc nghẽn do bạn đã không lên kế hoạch đầy đủ, hoặc trở nên lười biếng, tự mãn và đánh mất mục tiêu của mình. Bạn cũng có mơ mộng nhiều mục tiêu mới, mà không đưa ra bất kỳ hành động nào để thực hiện hoá ước mơ của mình. Vì vậy, hãy xem xét mục tiêu của mình cũng như các động lực đã thúc đẩy bạn buổi ban đầu.",
+    "meaning_short": "Sư thể hiện, cơ hội tài chính, công việc mới",
+    "distractors": [
+      "Kiểm soát, ổn định, an ninh, sở hữu, bảo thủ",
+      "Biểu hiện, cơ hội tài chính mới, thịnh vượng",
+      "Sự giàu có, thừa kế di sản, gia đình, nghỉ hưu"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "knight-of-pentacles",
+    "name_vi": "Hiệp Sĩ Tiền",
+    "name_en": "Knight of Pentacles",
+    "suit": "pentacles",
+    "number": 12,
+    "keywords_upright": [
+      "Hiệu quả",
+      "Thói quen",
+      "Bảo thủ",
+      "Có phương pháp"
+    ],
+    "keywords_reversed": [
+      "Lười biếng",
+      "Chán nản",
+      "Cảm thấy “mắc kẹt”"
+    ],
+    "meaning_upright": "Knight of Pentacles làm việc một cách rất có phương pháp và nghiêm ngặt. Mặc dù tầm nhìn của ông không tạo ra đột phá, và phương pháp cũng không phải truyền thống, Knight of Pentacles cho thấy tất cả mọi thứ ông từng cam kết sẽ thành công. Ông có đủ kiên nhẫn để hoàn thành tất cả nhiệm vụ và cực kỳ đáng tin do tinh thần trách nhiệm mạnh mẽ của mình. Knight of Pentacles có thể đại diện cho một phần của chính bạn, hoặc một sự kiện hay một người nào đó trong cuộc sống của bạn.",
+    "meaning_reversed": "Knight of Pentacles ngược nói lên cảm giác bị mắc kẹt trong một thói quen hoặc một mô típ hành vi. Cuộc sống ngày càng trở nên nhàm chán, và bạn bắt đầu khao khát một sự thay đổi tự phát. Để giải phóng mình khỏi sự nhàm chán này, hãy làm những công việc khác nhau mỗi ngày.",
+    "meaning_short": "Hiệu quả, thói quen, bảo thủ, có phương pháp",
+    "distractors": [
+      "Học nghề, giáo dục, chất lượng, sự tham gia",
+      "Sự giàu có, thừa kế di sản, gia đình, nghỉ hưu",
+      "Cô lập, bất an, lo lắng, mất mát tài chính, nghèo đói"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "queen-of-pentacles",
+    "name_vi": "Nữ Hoàng Tiền",
+    "name_en": "Queen of Pentacles",
+    "suit": "pentacles",
+    "number": 13,
+    "keywords_upright": [
+      "Thực tế",
+      "Giản dị",
+      "An toàn",
+      "Người mẹ"
+    ],
+    "keywords_reversed": [
+      "Mất cân bằng trong công việc và gia đình"
+    ],
+    "meaning_upright": "Queen of Pentacles mang năng lượng của người Mẹ Trái đất thuở sơ khai. Bà chứng minh tình yêu của mình đối với người khác bằng cách nấu ăn, dọn dẹp, giữ ấm áp ngôi nhà và đem lại thu nhập cho gia đình. Bà cũng có thể làm việc bán thời gian như chăm sóc trẻ em, quét dọn nhà cửa, và đọc báo kinh tế. Bà có tài khoản ngân hàng của riêng mình mà không ai biết.",
+    "meaning_reversed": "Queen of Pentacles ngược cho thấy bạn đang đặt sự nghiệp lên trên gia đình. Tất nhiên, mọi thứ sẽ không sao nếu việc này chỉ kéo dài trong một thời gian ngắn. Để lấy lại cân bằng trong cuộc sống, hãy tiếp xúc nhiều hơn với thiên nhiên (rừng núi, biển cả, sông hồ….)",
+    "meaning_short": "Thực tế, giản dị, an toàn, người mẹ",
+    "distractors": [
+      "Biểu hiện, cơ hội tài chính mới, thịnh vượng",
+      "Học nghề, giáo dục, chất lượng, sự tham gia",
+      "Sư thể hiện, cơ hội tài chính, công việc mới"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  },
+  {
+    "id": "king-of-pentacles",
+    "name_vi": "Vua Tiền",
+    "name_en": "King of Pentacles",
+    "suit": "pentacles",
+    "number": 14,
+    "keywords_upright": [
+      "An toàn",
+      "Kiểm soát",
+      "Quyền lực",
+      "Kỷ luật",
+      "Sự phong phú"
+    ],
+    "keywords_reversed": [
+      "Có thẩm quyền",
+      "Độc đoán",
+      "Độc tài"
+    ],
+    "meaning_upright": "King of Pentacles đại diện cho sự phong phú, an toàn, tham vọng, sức mạnh, ổn định, kỷ luật, tin cậy và kiểm soát. Ông là một người cha thích chăm sóc người khác thông qua việc tư vấn, chỉ dẫn, cũng như hỗ trợ tài chính. Ông tạo ra rất nhiều giá trị cho bản thân từ những gì đã tích lũy và chia sẻ với người khác.",
+    "meaning_reversed": "King of Pentacles ngược có thể nói về một số nhược điểm. Ông quan tâm quá mức về vật chất, bao gồm thức ăn ngon, rượu vang hoặc quan hệ tình dục. Sự vui vẻ này có thể trở thành cực đoan. Ông cũng rất cứng đầu và truyền thống về điều gì đó, mà đâm ra bực tức nếu sai ý mình.",
+    "meaning_short": "An toàn, kiểm soát, quyền lực, kỷ luật, sự phong phú",
+    "distractors": [
+      "Biểu hiện, cơ hội tài chính mới, thịnh vượng",
+      "Đền ơn đáp nghĩa, sang trọng, tự cung tự cấp",
+      "Thực tế, giản dị, an toàn, người mẹ"
+    ],
+    "source_file": "YNGHIACACLABAI.pdf"
+  }
+]
