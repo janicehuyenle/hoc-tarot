@@ -5,6 +5,7 @@ import {
 import { loadProgress, saveProgress } from './storage.js';
 import { review, pickCards, suitStats } from './srs.js';
 import { currentStreak, recordLesson } from './streak.js';
+import { dayKey } from './dates.js';
 
 const app = document.getElementById('app');
 
@@ -181,6 +182,7 @@ function renderHome() {
     ]),
     fanView(homeCards()),
     el('h1', { class: 'title', text: 'Tarocat' }),
+    dailyButton(),
     modeSwitch(),
     el('p', { class: 'mode-hint', text: MODE_HINT[currentMode()] }),
     el('h2', { class: 'levels-title', text: 'Chọn bộ bài để bắt đầu' }),
@@ -204,6 +206,89 @@ function modeSwitch() {
         renderHome();
       },
     }, [cardImg(state.cards.find((c) => c.id === MODE_ART[m]), 'mode-img'), el('span', { text: MODE_LABEL[m] })])));
+}
+
+// ---------- Lá bài hôm nay ----------
+// Bốc một lần mỗi ngày, lưu ở progress.daily = { day, id, reversed }. Không tính XP, streak hay lịch ôn.
+
+function todaysDraw() {
+  const d = state.progress.daily;
+  const card = d?.day === dayKey() && state.cards.find((c) => c.id === d.id);
+  return card ? { card, reversed: d.reversed } : null;
+}
+
+const dirLabel = (reversed) => (reversed ? 'Chiều ngược' : 'Chiều xuôi');
+
+function dailyImg({ card, reversed }, size) {
+  return cardImg(card, reversed ? `${size} reversed` : size);
+}
+
+function dailyButton() {
+  const draw = todaysDraw();
+  return el('button', { class: 'daily-btn', type: 'button', onclick: () => renderDaily() }, [
+    draw ? dailyImg(draw, 'daily-thumb') : el('span', { class: 'card-back daily-thumb' }, icon('star')),
+    el('span', {}, [
+      el('span', { class: 'daily-btn-title', text: 'Lá bài hôm nay' }),
+      el('span', { class: 'daily-btn-sub', text: draw
+        ? `${cardName(draw.card)} · ${dirLabel(draw.reversed)}`
+        : 'Bốc một lá, xem năng lượng của ngày' }),
+    ]),
+  ]);
+}
+
+function renderDaily() {
+  const draw = todaysDraw();
+  scrollTo(0, 0);
+  app.replaceChildren(
+    el('header', { class: 'top' }, [
+      el('button', { class: 'close', type: 'button', 'aria-label': 'Về màn chính', text: '✕', onclick: renderHome }),
+      el('h1', { class: 'daily-title', text: 'Lá bài hôm nay' }),
+    ]),
+    ...(draw ? dailyResult(draw) : dailyDeck()),
+  );
+}
+
+// Cả bộ 78 lá đã xáo, úp thành vòng tròn; chạm vào đâu thì rút lá ở đó.
+// Vòng hở 24 độ ở đáy để lá cuối không che các lá đầu.
+// Cả vòng là một nút: bấm bằng bàn phím (không có điểm chạm) thì rút một lá ngẫu nhiên.
+function dailyDeck() {
+  const cards = shuffle(state.cards);
+  const backs = cards.map((_, i) => el('span', { class: 'deck-card', style: `--turn:${192 + (i / (cards.length - 1)) * 336}deg` }));
+  const deck = el('button', { class: 'deck', type: 'button', 'aria-label': `Bộ bài ${cards.length} lá úp, chạm để rút một lá` }, [
+    ...backs, el('span', { class: 'deck-hint', text: 'Chạm vào một lá bất kỳ' }),
+  ]);
+  deck.addEventListener('click', (event) => {
+    let i = backs.indexOf(event.target);
+    if (i < 0) {
+      if (event.detail) return; // chạm vào khoảng trống giữa vòng
+      i = Math.floor(Math.random() * cards.length);
+    }
+    deck.disabled = true;
+    backs[i].classList.add('drawn');
+    state.progress.daily = { day: dayKey(), id: cards[i].id, reversed: Math.random() < 0.5 };
+    saveProgress(state.progress);
+    // Chờ lá trượt ra khỏi bộ bài; nếu đã thoát màn này thì thôi.
+    setTimeout(() => { if (deck.isConnected) renderDaily(); }, 500);
+  });
+  return [
+    el('p', { class: 'prompt', text: 'Hít một hơi, nghĩ về ngày hôm nay rồi rút một lá.' }),
+    deck,
+    el('p', { class: 'home-note', text: 'Mỗi ngày rút một lá.' }),
+  ];
+}
+
+function dailyResult(draw) {
+  const { card, reversed } = draw;
+  return [
+    el('div', { class: 'card-face daily-face' }, [
+      dailyImg(draw, 'big'),
+      el('span', { class: 'suit', text: `${SUIT_LABEL[card.suit]} · ${dirLabel(reversed)}` }),
+      el('h2', { class: 'card-name', text: cardName(card) }),
+    ]),
+    el('div', { class: 'daily-meaning' },
+      flashSide('Năng lượng của ngày hôm nay', card, reversed ? 'reversed' : 'upright')),
+    el('p', { class: 'home-note', text: 'Ngày mai quay lại để rút lá mới nhé.' }),
+  ];
 }
 
 // ---------- Bài học ----------
