@@ -48,13 +48,7 @@ export function makeComboQuestion(item, all) {
   return { type: 'combo', item, options, answer: item.answer };
 }
 
-// Các cách trải 3 lá (chỉ là vị trí, không thêm ý nghĩa ngoài sách).
-export const SPREADS = [
-  { intro: 'Bạn rút 3 lá để nhìn lại con đường của mình.', positions: ['Quá khứ', 'Hiện tại', 'Tương lai'] },
-  { intro: 'Bạn đang băn khoăn về một việc và rút 3 lá.', positions: ['Tình huống', 'Trở ngại', 'Lời khuyên'] },
-  { intro: 'Bạn hỏi về một mối quan hệ và rút 3 lá.', positions: ['Bạn', 'Người kia', 'Mối quan hệ'] },
-];
-
+// Cách trải (spread) lấy từ i18n.js: chỉ là vị trí, không thêm ý nghĩa ngoài sách.
 // Câu "Ghép chuyện": 3 lá ở 3 vị trí, chọn lời giải ghép đúng nghĩa (xuôi) của từng lá.
 // Đáp án sai: đổi chỗ nghĩa của hai lá, hoặc thay nghĩa một lá bằng một đáp án nhiễu của nó.
 export function makeStoryQuestion(cards, spread) {

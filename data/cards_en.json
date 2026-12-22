@@ -1,0 +1,548 @@
+{
+  "the-fool": {
+    "keywords_upright": ["Beginnings", "Innocence", "Spontaneity", "Free spirit"],
+    "keywords_reversed": ["Naivety", "Foolishness", "Recklessness", "Risk-taking"],
+    "meaning_short": "Beginnings, innocence, spontaneity, free spirit",
+    "meaning_upright": "A beginning, an innocence, a spontaneous heart in love with freedom. New journeys of body, mind and spirit await. A new cycle opens, bright with energy, vigour, happiness and hope. The unforeseen arrives and overturns the order of things. Here are innocence, folly and impulse, and decisions of great weight to be made.",
+    "meaning_reversed": "Naivety and folly, heedlessness, daring and reckless abandon. Risk, and choices made in haste. Fortune is unsteady, and creative fire is squandered. An ill hour for commitment: here may stand one who begins many things and brings none to completion. Or one forever seeking a change of surroundings or of work."
+  },
+  "the-magician": {
+    "keywords_upright": ["Power", "Skill", "Concentration", "Action", "Resourcefulness"],
+    "keywords_reversed": ["Manipulation", "Poor planning", "Latent talents"],
+    "meaning_short": "Power, skill, concentration, action, resourcefulness",
+    "meaning_upright": "Power and strength, skill, concentration, action and resourcefulness. Mastery of the material world, creative work, discipline of the self, and readiness to embrace risk. The gift of seeing one's own potential, the strength to begin, the arts of communication and understanding.",
+    "meaning_reversed": "Manipulation, plans poorly laid, talents that lie dormant. Confusion and hesitation, a will that cannot decide. Time and talent go unused, for inspiration or energy is wanting. One who surrenders easily, sees the self in a poor light and knows not how to work with others; at times, difficulties in learning."
+  },
+  "the-high-priestess": {
+    "keywords_upright": ["Intuition", "Higher powers", "Mystery", "The subconscious mind"],
+    "keywords_reversed": ["Hidden agendas", "Need to listen to the inner voice"],
+    "meaning_short": "Intuition, higher powers, mystery, the subconscious mind",
+    "meaning_upright": "Intuition, the power that dwells in the subconscious, and all that is veiled in mystery. Wisdom and secret knowledge, the feminine within the masculine. Something is not yet revealed; watch, and be patient. Duality and enigma. Hidden influences touch home and work, and intuition shall suggest new answers. The influence of a woman.",
+    "meaning_reversed": "Hidden designs, and a need to heed the voice of the soul. Inner harmony is lost to troubles born of short sight. The feminine or intuitive side of this nature grows overbearing. Truth and feeling are suppressed and ignored. A woman often at odds with other women, or with herself. Nothing is quite as it seems."
+  },
+  "the-empress": {
+    "keywords_upright": ["Fertility", "Femininity", "Beauty", "Nature", "Abundance"],
+    "keywords_reversed": ["Creative block", "Dependence on others"],
+    "meaning_short": "Fertility, femininity, beauty, nature, abundance",
+    "meaning_upright": "Lushness and femininity, beauty, nature, and a heart rich in love. A passage towards happiness and safety. Creation in fortune, in love and in parenthood. The care of family, plenty, and richness of the body. Fertile ground, security, aims fulfilled and growth.",
+    "meaning_reversed": "Dependence upon others. Troubles in the family, hardship in money, influence and achievement found wanting, creativity run dry and relationships strained. Infertility or barrenness, disorder, a pregnancy unplanned. Poverty."
+  },
+  "the-emperor": {
+    "keywords_upright": ["Authority", "Leadership", "Structure", "Solid foundation"],
+    "keywords_reversed": ["Domination", "Excessive control", "Rigidity", "Inflexibility"],
+    "meaning_short": "Authority, leadership, structure, a solid foundation",
+    "meaning_upright": "Authority, the figure of the father, the pillar and the solid foundation. A competitive spirit, strong in building and in carrying through. Power and structure, the identity of governments and corporations. Worldly might, and mastery of self won through experience. Shoulders fit to bear responsibility. A strong ego, ambition, and the power to achieve what endures.",
+    "meaning_reversed": "Devotion and restraint, rigidity, conservatism, a will that does not bend. Loss through, or ill favour from, those in authority: corporation, government or parent. Immaturity, hesitation and weakness; one led astray by friends and colleagues."
+  },
+  "the-hierophant": {
+    "keywords_upright": ["Religion", "Group identification", "Religious beliefs", "Tradition", "Faith"],
+    "keywords_reversed": ["Restriction", "Challenging the status quo"],
+    "meaning_short": "Religion, group identification, religious beliefs, tradition",
+    "meaning_upright": "Religion, the bond of the group, conformity, tradition and belief. Rite and ceremony, religious guidance and authority, learning in its formal sense. A seeker of knowledge and wisdom. Good counsel, constructive advice and sound teaching. Marriage, partnership and morality.",
+    "meaning_reversed": "Restriction, and a challenge to the established order. Counsel that is doubtful or leads astray, slander and propaganda; beware of first impressions. Truth is distorted, and the hour is ill for sealing agreements. False promises in fair wrapping, a departure from custom, and family values refused."
+  },
+  "the-lovers": {
+    "keywords_upright": ["Love", "Harmony", "Relationships", "Values alignment", "Choices"],
+    "keywords_reversed": ["Disharmony", "Imbalance", "Misalignment of values"],
+    "meaning_short": "Love, harmony, relationships",
+    "meaning_upright": "Love and unity, relationships, values shared, and a choice. Harmony and union, where intuition chooses and not the intellect. Hard decisions, though not always of love. A trial of some kind, and vows to be weighed. Minds alike, harmony and union within, and the gift of foresight. It may be a struggle between two paths.",
+    "meaning_reversed": "Disharmony, imbalance, values out of alignment. Contradiction, deceit and discord, duality, and conflict within the self. Immorality, and turmoil of the emotions. Matters lie unresolved and delayed, with a warning: do not choose at this hour."
+  },
+  "the-chariot": {
+    "keywords_upright": ["Control", "Willpower", "Victory", "Assertion", "Determination"],
+    "keywords_reversed": ["Lack of control and direction", "Aggression"],
+    "meaning_short": "Control, willpower, victory, assertion",
+    "meaning_upright": "Control, strength of mind, victory, assertion and determination. Triumph over adversity, a way found around the obstacles of life, resolve and ambition in pursuit of the goal, and a victory well deserved. The season in which struggle ends in success.",
+    "meaning_reversed": "Control slips away; the path is lost, and aggression rises. Contempt for others, envy and greed. Command is lost, and chaos enters personal life through one's own errors. Imbalance and destruction. A warning to ambition and expectation set too high. Outworn ideas and traditions are carried on."
+  },
+  "strength": {
+    "keywords_upright": ["Strength", "Courage", "Patience", "Control", "Compassion"],
+    "keywords_reversed": ["Weakness", "Self-doubt", "Lack of self-discipline"],
+    "meaning_short": "Strength, courage, patience, control, compassion",
+    "meaning_upright": "Strength, courage, patience, control and compassion. Courage, and command of the self. The virtues of the brave. The power of love. Emotion mastered against one's own base instincts. Determination. Generosity, with strength and power held well in hand.",
+    "meaning_reversed": "Weakness, doubt of the self, discipline abandoned. Strength turned to wrong use. Failure, and a will found wanting. A sense of inadequacy. Pessimism. Surrender to what is unworthy. Tyranny, and yielding. The power to act is gone."
+  },
+  "the-hermit": {
+    "keywords_upright": ["Soul-searching", "Introspection", "Solitude", "Inner guidance"],
+    "keywords_reversed": ["Isolation", "Loneliness", "Withdrawal"],
+    "meaning_short": "Soul-searching, introspection, solitude",
+    "meaning_upright": "A quest for the self, a turning inward, a solitude in which the subconscious leads the way. Tread with care. Be cautious. Wisdom is needed. Counsel. Stillness within. A need to touch the wellspring of one's own inner resources. Assimilation, and the laying of plans. A wise guide or spiritual adviser. The hour has come to step back and answer as circumstance asks.",
+    "meaning_reversed": "Isolation, loneliness, withdrawal. Counsel and aid refused. Immaturity. A self shut away from all others. Help is met with ill grace. Groundless suspicion of what others intend. A wandering mind in deed and decision. Old bad habits, or a life without work, carried on. Foolish obstinacy. One's own resources will not suffice."
+  },
+  "wheel-of-fortune": {
+    "keywords_upright": ["Good luck", "Fate", "Life cycles", "Destiny", "Turning point"],
+    "keywords_reversed": ["Luck narrowly missed", "Negative external forces", "Out of control"],
+    "meaning_short": "Good luck, fate, life cycles, destiny, a turning point",
+    "meaning_upright": "A fair omen, the circle of life, destiny, a turning point. Success comes with ease. Good arrives unlooked for. Coincidences. Luck. A new cycle begins. Change for the better. This is the card of fortune, the appearance of fate.",
+    "meaning_reversed": "An ill omen, dark influences, control lost. Misfortune comes unlooked for. Change is resisted. Sudden interruption. A warning against gambling. Hardship and delay."
+  },
+  "justice": {
+    "keywords_upright": ["Fairness", "Frankness", "Honesty", "Cause and effect", "Law"],
+    "keywords_reversed": ["Unfairness", "Lack of transparency", "Dishonesty"],
+    "meaning_short": "Fairness, frankness, honesty, cause and effect, law",
+    "meaning_upright": "Justice, fairness, truth, cause and effect, law. Conflicts are settled favourably and in friendship. Honour prevails over bigotry and prejudice. Deeds done within the law. Litigation. Contracts. Settlement. Divorce. At times a marriage made for unusual reasons, a marriage in contract alone. Documents of law or finance.",
+    "meaning_reversed": "Unfairness, responsibility shirked, dishonesty. Injustice. Inequality and favour. Separations not yet approved or sealed by law. Delay. The scales hang uneven. Troubles surround matters of law or tax. Negotiations grow tangled, and judgement is unjust or deferred."
+  },
+  "the-hanged-man": {
+    "keywords_upright": ["Suspension", "Restriction", "Letting go", "Sacrifice"],
+    "keywords_reversed": ["Suffering", "Indecision", "Delay"],
+    "meaning_short": "Suspension, restriction, letting go, sacrifice",
+    "meaning_upright": "Suspension, restriction, surrender and sacrifice. A willing sacrifice for a worthy end. Progress is stayed for a time. A supple mind, ready to adapt to change. Sacrifice in the present for success in days to come. A season of waiting. Rebirth. One thing is given up that another may be gained.",
+    "meaning_reversed": "Martyrdom, anguish, indecision, delay. Loss. Commitment is wanting. Anxiety over material things, and selfishness. Oppression. Indifference in pursuit of one's aims. Failure to act; no power to move forward or make progress."
+  },
+  "death": {
+    "keywords_upright": ["Endings", "Beginnings", "Change", "Transformation", "Transition"],
+    "keywords_reversed": ["Resistance to change", "Unable to move on"],
+    "meaning_short": "Endings, beginnings, change, transformation, transition",
+    "meaning_upright": "An ending and a beginning, change, transformation, transition. A new life begins. Circumstances are transformed and altered. Great changes. A stage of life, its purpose served, draws to its close. Sudden and complete change in circumstance, in way of living and in conduct, born of past events and deeds. Change.",
+    "meaning_reversed": "Change refused, and no power to move on. Change that is painful and bitter. A refusal to face the fear of change, or of changing oneself. Inertia. Paralysis. Exhaustion of body, mind or heart."
+  },
+  "temperance": {
+    "keywords_upright": ["Balance", "Moderation", "Patience", "Purpose", "Meaning"],
+    "keywords_reversed": ["Imbalance", "Excess", "Lack of long-term vision"],
+    "meaning_short": "Balance, moderation, patience, purpose, meaning",
+    "meaning_upright": "Balance, restraint, moderation, patience, purpose and meaning. Blending. Cooperation. Coordination. Renewal through combination. Diplomacy. Negotiations that succeed. Maturity in the settling of certain matters. A calm and balanced temper and outlook. Measure in all things, a sense of harmony and equilibrium. Good management. The gift of adapting as circumstances change.",
+    "meaning_reversed": "Imbalance, limits overstepped, foresight wanting. Equilibrium is lost. Poor judgement, and decisions ever changing. Conflict of interest. Strain upon the body. Disagreements. Restless and unsettled, one strives to blend too many elements, or the wrong ones, in too short a time."
+  },
+  "the-devil": {
+    "keywords_upright": ["Bondage", "Temptation", "Sexuality", "Materialism"],
+    "keywords_reversed": ["Detachment", "Breaking free", "Power reclaimed"],
+    "meaning_short": "Bondage, temptation, sexuality, materialism",
+    "meaning_upright": "Slavery, imprisonment, addiction, sexuality, materialism. Troubles of money. The weight of the material world is felt. Material longing. A sense of disappointment and oppression. Lust. Desire. Knowledge of one's own needs and cravings. Security set against creativity and spirit.",
+    "meaning_reversed": "Release, detachment, freedom; strength and power reclaimed. True evil. Power abused. Success won by the exclusion of all else. Ambition beyond control. Greed for a person, a situation or a thing. Graver still than all that is named here."
+  },
+  "the-tower": {
+    "keywords_upright": ["Disaster", "Upheaval", "Sudden change", "Revelation"],
+    "keywords_reversed": ["Disaster avoided", "Fear of change"],
+    "meaning_short": "Disaster, upheaval, sudden change, revelation",
+    "meaning_upright": "Disaster, sudden change, upheaval, revelation, discovery. Interruption. Conflict. Change. The present life is overthrown. Great changes. Old habits are broken. Ruin and disorder. A dramatic shock. A change of dwelling or of work, or of both at once. Deeds whose effects spread wide. And at the last, enlightenment and freedom.",
+    "meaning_reversed": "Disaster avoided, and change feared. Negativity. Desires confined, imprisonment. Less grave than when the card stands upright. Drastic change may take away the freedom to speak. At times bankruptcy or imprisonment. Sudden change beyond all control."
+  },
+  "the-star": {
+    "keywords_upright": ["Hope", "Spirituality", "Renewal", "Inspiration", "Serenity"],
+    "keywords_reversed": ["Lack of faith", "Despair", "Discouragement"],
+    "meaning_short": "Hope, spirituality, renewal, inspiration",
+    "meaning_upright": "Hope, spirituality, recovery, rebirth, inspiration, serenity. Hope made fresh, and renewal. Old wounds are healed. Faith and hope are restored. Spiritual love. Horizons widen for body and spirit; promises are made and kept. Inspiration. An influence upon others. Strength, trust, protection.",
+    "meaning_reversed": "Faith is wanting; despair, courage lost. Doubt of the self. Obstinacy. Reluctance, and no power to adapt as circumstances change or to accept the opportunities they bring. Distrust and suspicion. Obstacles upon the road to happiness. The self cannot be freely expressed. An unyielding mind."
+  },
+  "the-moon": {
+    "keywords_upright": ["Illusion", "Fear", "Anxiety", "Insecurity", "The subconscious"],
+    "keywords_reversed": ["Release of fear", "Unhappiness", "Confusion"],
+    "meaning_short": "Illusion, fear, anxiety, insecurity, the subconscious",
+    "meaning_upright": "Illusion, fear, anxiety, insecurity, the subconscious. Imagination. Dreams and psychic impressions. Psychic work. Hallucination. What is plain cannot be clearly seen, and at times the heart grows heavy. Daily life slips from control. The unconscious mind.",
+    "meaning_reversed": "Release from fear, unhappiness, confusion. The influences are those of the upright card, yet magnified. A need for secrecy. Deception. Hallucination. Flight into daydreams, that reality need not be faced. Truth cannot be told from fantasy. A deceiver. Mysterious forces. Treacherous schemes. At times the truth cannot be spoken. Disappointment, and a desperate need of help."
+  },
+  "the-sun": {
+    "keywords_upright": ["Joy", "Warmth", "Success", "Positivity", "Vitality"],
+    "keywords_reversed": ["Temporary depression", "Lack of success"],
+    "meaning_short": "Joy, warmth, success, positivity, vitality",
+    "meaning_upright": "Joy, warmth, success, positivity, abundant vitality. Contentment and happiness in the attainment of success. Good health. Vitality of spirit, mind and body. Learning and success. Reward. Acclaim. Recognition. Children. Energy in abundance. Achievement, joy and happiness.",
+    "meaning_reversed": "A passing burden, and success withheld. Troubles in partnership and marriage. The upright card, yet dimmed. Vows and contracts broken. Failure and arrogance. A difficult relationship. Vanity, and a nature easily wounded. Misjudgement. Happiness delayed."
+  },
+  "judgement": {
+    "keywords_upright": ["Judgement", "Rebirth", "Inner calling", "Absolution"],
+    "keywords_reversed": ["Self-doubt", "Lack of consideration"],
+    "meaning_short": "Judgement, rebirth, inner calling, absolution",
+    "meaning_upright": "Judgement, rebirth, the calling of the soul, absolution. Change and betterment. A satisfying outcome to a certain matter or stage of life. Joy in achievement. Awakening. Rebirth. A favourable hour to change one's profession. Renewal, health, vitality and a wakeful mind. At times it points to weighty decisions still to be made, which shall alter the pattern of life for the better.",
+    "meaning_reversed": "Doubt of the self, and a refusal to look within. Stagnation. Fear of change, and at times fear of death. Progress fails because weighty decisions are left unmade; loss and separation, though not always lasting. Guilt."
+  },
+  "the-world": {
+    "keywords_upright": ["Completion", "Integration", "Accomplishment", "Travel"],
+    "keywords_reversed": ["Lack of completion", "Lack of closure"],
+    "meaning_short": "Completion, integration, accomplishment, travel",
+    "meaning_upright": "Completion, wholeness, integration, attainment, exploration, travel. Accomplishment. A personal cycle, a chain of events or a chapter of life comes full circle. Success. The culmination of events. A sense of fullness.",
+    "meaning_reversed": "Wholeness is wanting, and closure with it. Disappointment. Completion delayed. Fear of change. No power to bring about a satisfying end. Change is resisted. Trust is wanting. Though reversed, the card is a sign that matters have not reached their conclusion, yet are nearly complete. Hesitation."
+  },
+  "ace-of-cups": {
+    "keywords_upright": ["Love", "Longing", "Creativity", "Intense emotion"],
+    "keywords_reversed": ["Repressed emotions", "Blockage"],
+    "meaning_short": "Love, longing, creativity, intense emotion",
+    "meaning_upright": "The Ace of Cups shows a hand reaching out of a cloud, and upon it a cup. The pure drops within speak of purity and innocence in love. Five streams of water stand for the power of intuition, the voice that dwells deep in every soul. If you would have happiness and success, you must heed that inner voice and learn exactly what you desire. Upright, the Ace declares this an ideal season to lay to rest whatever has troubled and held you. It is a season of beginnings. New bonds of affection will come, and with them contentment and fulfilment. The card knows, too, that wounds of the past have brought you low; now is the time to begin again, so grant yourself the chance of a new journey. Set the past aside and savour what the present holds, for only so may you be happy.",
+    "meaning_reversed": "Reversed, the Ace of Cups bids you restrain your feelings for the sake of a greater good. When a relationship ends, you may long to weep aloud, yet the Ace counsels you to hold back your tears and strive to regain your balance. At times you show too much emotion, laying bare your weaknesses or, worse, unwittingly harming those around you. Let your feelings be shown in due measure, that you may go on with life balanced and steady."
+  },
+  "two-of-cups": {
+    "keywords_upright": ["Unified love", "Partnership", "Attraction", "Relationships"],
+    "keywords_reversed": ["Break-up", "Imbalance in a relationship", "Lack of harmony"],
+    "meaning_short": "Unified love, partnership, attraction",
+    "meaning_upright": "Upright, the Two of Cups shows a man and a woman exchanging cups. The symbol that rises between them stands for negotiation, energy and partnership. The card is most often a fair sign where bonds of the heart are concerned. It tells that this new partnership will hold balance and mutual respect, for it is a relationship built upon respect and equality. You begin to feel the admiration of those around you; they honour you and are at ease in your company. It is a good omen of sincere love and friendship, and the feelings you share draw you closer to your other half.",
+    "meaning_reversed": "With the Two of Cups reversed, you will meet trouble in forming a new romance or partnership, through lack of trust or matters left unfinished in the past. You are loath to open your heart and speak your true feelings, and so you cut yourself off from those around you. Your gestures and manner have grown too guarded and constrained."
+  },
+  "three-of-cups": {
+    "keywords_upright": ["Celebration", "Friendship", "Creativity", "Community"],
+    "keywords_reversed": ["A love affair", "“Three’s a crowd”"],
+    "meaning_short": "Celebration, friendship, creativity, community",
+    "meaning_upright": "The card shows three maidens raising their cups together at a feast of celebration. Each wears a garland, the sign of contentment and joy. They stand smiling on ground lush with flowers and leaves, an image of growth and of beauty of soul in full bloom. Upright, the Three of Cups foretells a season of happiness. You will set your troubles aside for a while and enjoy life among friends and family. It speaks also of a joyful reunion with a dear friend or kinsman, and of a celebration or anniversary drawing near. It tells of time spent beside the friends you hold dear. The three women are a close circle of friends, and in this season you will receive much support and care from friends or colleagues. If you are caught in troubles, the card brings word that the dark days are nearly over; reflect with care and you shall find the way out.",
+    "meaning_reversed": "Among the love readings the author has given, the Three of Cups reversed has seldom appeared where a third person has entered a relationship. Most often it says that you, the one who asks, are that third person: you may have come between two others, or be courting one who is unfaithful. When it appears in a spread, look to the other cards to learn more of the bond. The Seven of Swords tells of betrayal or an affair. The Five of Swords tells that you may know of the other relationship yet feign not to see. And if The Devil appears, weigh well the nature of this bond, for it may be mere pleasure of the flesh, and unhealthy."
+  },
+  "four-of-cups": {
+    "keywords_upright": ["Meditation", "Contemplation", "Apathy", "Re-evaluation"],
+    "keywords_reversed": ["Boredom", "Missed opportunity", "Aloofness"],
+    "meaning_short": "Meditation, contemplation, apathy, re-evaluation",
+    "meaning_upright": "The card shows a young man seated beneath a tree, lost in thought. Three cups stand on the ground, and another hovers in the air. His gaze rests only on the three below, and he does not know that he need but reach out his hand to have a cup of his own. Upright, the Four of Cups says that you are losing the will that drives you, and the road ahead seems to lead nowhere. Life stands still, and you have wearied of all your early passions. Nothing that happens now can stir you; indifference to all things is your present state. Yet the card hints that you need only observe and look up to see an answer to every trouble. A way out exists, but you stubbornly refuse to seek it. Recover a hopeful spirit, the card advises, for every problem can be solved. Life will always rise and fall; it is for us to make our own joy.",
+    "meaning_reversed": "Reversed, the Four of Cups reveals that a longed-for opportunity is appearing, but you must labour hard to grasp it. It lies before your very eyes; do not let it pass! You are so intent upon your own troubles that you miss this chance, or do not even know that it exists. Open the door to every opportunity, and trust to your own abilities to seize it."
+  },
+  "five-of-cups": {
+    "keywords_upright": ["Loss", "Regret", "Disappointment", "Bereavement"],
+    "keywords_reversed": ["Moving on", "Acceptance", "Forgiveness"],
+    "meaning_short": "Loss, regret, disappointment, bereavement",
+    "meaning_upright": "The Five of Cups speaks of what was never brought to pass, or of an outcome that fell short of hope. You are disappointed that a matter did not unfold as you wished, and instead of making another plan you steep yourself in self-reproach and regret for what is lost. The water spilt from the cups shows that the cause of your regret lies in the heart more than in the purse. You are plunging towards the depths of despair, and your view of the future darkens day by day. The card shows how hard you find it to forget the past and to learn from your mistakes. It often mirrors one who is swept back into the past and cannot go on, and so has lost new opportunities. Bitter memories still trouble you, and responsibility for past deeds weighs upon your shoulders. All may seem at an impasse, yet the Tarot not only points to the heart of the matter but helps you to find the right road.",
+    "meaning_reversed": "Reversed, the Five of Cups tells of rising from regret and accepting the past. Now you begin to see how the past has shaped you, and to prize the lessons drawn from experience. You may even perceive the worth of painful experience in a wider light, as preparation for what is yet to come. You are ready to face the two cups that remain, and to let your affections grow."
+  },
+  "six-of-cups": {
+    "keywords_upright": ["Reunion", "Nostalgia", "Childhood memories", "Innocence"],
+    "keywords_reversed": ["Stuck in the past", "Naivety", "Being unrealistic"],
+    "meaning_short": "Reunion, nostalgia, childhood memories, innocence",
+    "meaning_upright": "The Six of Cups is a card of childhood, nostalgia, innocent happiness and generosity. You long to return to the happy memories of your past, whether as a child, a youth or one fully grown. Yet memories belong to the past, and reflect the life you lived in former days. It may seem to you that the only way to touch this happiness is to escape into the past, where you may dwell on fair and happy memories instead of meeting the trials of the present. What matters is that you live in the present and accept it, and do not dream your days away in what has been.",
+    "meaning_reversed": "Reversed, the Six of Cups may show that you are clinging to the past. Some knot from former days may still lie untied. It is well to reflect upon old memories and read their meaning, but do not let them become a burden. Ideas and beliefs you formed long ago may hold back your progress. Let the past be a guide to the future, and set your heart on living in the present."
+  },
+  "seven-of-cups": {
+    "keywords_upright": ["Fantasy", "Illusion", "Wishful thinking", "Choice", "Imagination"],
+    "keywords_reversed": ["Temptation", "Illusion", "Diversionary tactics"],
+    "meaning_short": "Fantasy, illusion, wishful thinking, choice, imagination",
+    "meaning_upright": "The Seven of Cups tells that the images in your mind must be dealt with, not in dreams alone but in the waking world as well. Weigh with care the illusions hidden within the choices before you. The figure in this card is a dreamer, who can see in the future both beauty and excitement, hardship and fear. If you are forever swept away by dream and imagination, or held by fear, you shall never move forward, nor make those dreams real, nor overcome those fears.",
+    "meaning_reversed": "Reversed, the Seven of Cups is a card of illusion, temptation and diversionary tactics. Your view of life at this hour is somewhat deluded, and your fantasies cannot be fulfilled in the real world. You do not wish to face life’s daily reality. You cannot name what you truly seek, and so cannot make it real. Illusion and inconstancy must be dispelled, that you may see what is truly yours. You may find it wise to return to the energy of the Six of Cups. There you may seek out familiar places once more, such as the family home or the lands where you grew up, to soothe your spirit."
+  },
+  "eight-of-cups": {
+    "keywords_upright": ["Walking away", "Disappointment", "Abandonment", "Withdrawal"],
+    "keywords_reversed": ["Hopelessness", "Futility", "Giving up"],
+    "meaning_short": "Walking away, disappointment, abandonment, withdrawal",
+    "meaning_upright": "Now is the time to ask what you can do to bring contentment and joy into your life, apart from things of money and matter. You seek the true meaning of life, and are intent on learning who you are. You wish to leave the scramble of the world behind and follow a higher, more spiritual aim. You are ready to give up material wealth in exchange for something of greater meaning. Thus the Eight of Cups often reflects the beginning of a journey of discovery, above all one of the spirit.",
+    "meaning_reversed": "Reversed, the Eight of Cups says that you are perplexed by your choice. You wish to explore new horizons and new possibilities, and yet you fear to lose what you already have."
+  },
+  "nine-of-cups": {
+    "keywords_upright": ["Wishes fulfilled", "Comfort", "Happiness", "Satisfaction"],
+    "keywords_reversed": ["Greed", "Dissatisfaction", "Materialism"],
+    "meaning_short": "Wishes fulfilled, comfort, happiness, satisfaction",
+    "meaning_upright": "Nine is the number of wholeness and completion, the last stage of growth. This final stage may bring troubles of its own. Experience, and the ways one has learned to respond, become important and are part of the inner meaning of nine. So the Nine of Cups shows a leaning towards dreams and the enjoyment of life’s pleasures. You spend many hours pondering great ideas and grand designs for a more ideal way of life. Do now what must be done to bring those ideas to pass. Ambition is needful, yet you must also know the measure of your own strength if you would succeed.",
+    "meaning_reversed": "The Nine of Cups is the Tarot’s card of satisfaction and desire. Reversed, it shows that you may be disappointed when your wish does not turn out as you expected. Your hopes may be unrealistic, or you take no positive action to pursue the dream, and trust instead that you may sow one seed and reap ten."
+  },
+  "ten-of-cups": {
+    "keywords_upright": ["Harmony", "Marriage", "Happiness", "Alignment"],
+    "keywords_reversed": ["Misalignment of personal values", "Broken home or marriage"],
+    "meaning_short": "Harmony, marriage, happiness, alignment",
+    "meaning_upright": "The Ten of Cups embodies happiness, joy, contentment and the heart’s fulfilment, above all in relationships and family. It stands for harmony in love, for the bliss that comes when all your dreams and wishes have come true and you are content with your good fortune. The card counsels you to pause a while, to prize all that you have attained, and to give thanks for the blessings bestowed upon you.",
+    "meaning_reversed": "Upright, the Ten of Cups is a card of the happy family and of deep love, and it shows respect given and returned. Reversed, it reveals that something has come between, and the bonds of feeling are blocked. You may have hoped for a special time with one you love, yet all seems to have fallen apart. Perhaps you have quarrelled, spent too little time together, or failed to respect and care for one another truly. For now, the hope of a harmonious bond is barred. Turn your mind to how you may treat others with compassion and respect, that they may understand your heart and answer it."
+  },
+  "page-of-cups": {
+    "keywords_upright": ["A message", "Creative beginnings", "Synchronicity"],
+    "keywords_reversed": ["Emotional immaturity", "Creative block"],
+    "meaning_short": "A message, creative beginnings, synchronicity",
+    "meaning_upright": "The Page of Cups signifies the beginning of a creative project or venture. It is a sign that a creative idea worth trying has arisen in your consciousness. Unfold this new creativity through art, drama, dance and the like.",
+    "meaning_reversed": "Reversed, the Page of Cups stands for one who is immature or troubled in matters of the heart. It may depict someone who seeks to drown sorrow in drugs or drink, or one in flight from reality who dwells in a world of their own. Here is a soul whose emotions are insecure, unable to form healthy bonds while wishing to receive more than is given. Such a person lives without restraint and abuses their own feelings. They cannot govern their emotions, and so wound themselves and others unawares, never knowing why. They are suspicious, false, selfish and easily discouraged. This may be someone you know, or even you yourself."
+  },
+  "knight-of-cups": {
+    "keywords_upright": ["Romance", "Charm", "“Knight in shining armour”", "Imagination"],
+    "keywords_reversed": ["Being unrealistic", "Jealousy", "Moodiness"],
+    "meaning_short": "Romance, charm, “knight in shining armour”, imagination",
+    "meaning_upright": "The Knight of Cups is the most feminine of the Knights, yet he is no less a knight for that. It means only that he is in touch with his intuition and his emotions, and uses them in his own fashion to work romance and enchantment. He is full of charm and draws others to him, whatever their gender, while showing forth in his own singular way the romance and poetry of life. He dwells in an overflowing of love. This knight looks to feeling, too, to steer his course. He is ruled by his heart. When faced with a decision, he will always follow what his heart holds true, whether it be reasonable or not. The choice is made with little thought, for he trusts chiefly to his experience of warmth, friendliness and love, and to his wish to share them with all.",
+    "meaning_reversed": "Reversed, the Knight of Cups lets emotion take full command of his life. He may grow moody or jealous, or let his feelings surge until they are past control. He leaps to conclusions before the matter is made clear. Look again at yourself and at what you do, or recognise that the person spoken of in the reading is acting from emotion and not from reason."
+  },
+  "queen-of-cups": {
+    "keywords_upright": ["Emotional security", "Calm", "Intuition", "Compassion"],
+    "keywords_reversed": ["Emotional insecurity", "Co-dependency"],
+    "meaning_short": "Emotional security, calm, intuition",
+    "meaning_upright": "The Queen of Cups is the emblem of nurture, care, compassion and sensitivity. She is a good wife and a loving mother, for she is secure in her emotions and can meet others heart to heart. She is admired for her fairness, her honesty and her kindness. Often she is a healer, a counsellor or a spiritual guide, a woman who knows right from wrong. She knows precisely the just and sensible answer to troubles of relationship, affection and feeling. With ease she enters into your emotions, and helps you to work through them with gentleness and compassion. Thus her intuition is strong indeed, and she can sense the flowing energy of emotion.",
+    "meaning_reversed": "Reversed, the Queen of Cups says that you feel severed from your emotions, or are forced to listen less to your inner self. You find it hard to express yourself well, and you keep your feelings closed away. If matters of the heart are left unresolved, they will one day burst forth. Your burden of stress may grow, and your power to cope with daily troubles suffer with it."
+  },
+  "king-of-cups": {
+    "keywords_upright": ["Emotional balance and control", "Generosity"],
+    "keywords_reversed": ["Emotional manipulation", "Moodiness and gloom", "Gullibility", "Credulous and irresolute"],
+    "meaning_short": "Emotional balance and control, generosity",
+    "meaning_upright": "The King of Cups, like the other court cards of his suit, stands for emotion, creativity and the unconscious. Yet he differs in this: he shows greater restraint in his emotional state. He is the master of his private feelings and holds them under control. This does not mean that he represses his emotions and affections. On the contrary, the King of Cups signifies the balance between feeling and intellect. The card often points to a close bond in a relationship founded on forbearance and understanding.",
+    "meaning_reversed": "Reversed, the King of Cups shows an uncommon power to control and manipulate emotion. Here is one who is surly, gloomy and sullen, and who readily turns away from others, above all when things do not go his way. When he hates, he may punish by playing upon the other’s feelings. He uses emotion to threaten and to rule, to bend others to his will and to further the designs he has laid. He makes you lose faith in yourself, and believe that every fault is yours and none is his. So your emotions lose their footing. If this calls to mind someone from your past, you must go on striving to be free of that person’s influence."
+  },
+  "ace-of-wands": {
+    "keywords_upright": ["Inspiration", "Power", "Creation", "Beginnings", "Potential"],
+    "keywords_reversed": ["Stagnation", "Lack of motivation", "Weighed down"],
+    "meaning_short": "Inspiration, power, creation, beginnings, potential",
+    "meaning_upright": "The Ace of Wands shows a hand gripping a green branch, which lives and grows though it is planted in no soil. Clouds and a halo of light surround it, signs of plenty, vigour and abundance. The castle far away stands for the opportunities of the future, awaiting one to claim them. This is the boldest card of the Minor Arcana. The creativity it speaks of is not learned from books but issues from your own voice; your way of working and your will, filled with fervour, shall create a land where you may grow in every part of yourself. Use all the energy you possess. When a new idea comes, do not shrink from trying it, for the card calls you to follow your instinct. If you truly believe in it and find it exciting, pursue it to the end. At times the card is a sign that you are waiting for an opportunity; if it comes, do not ponder so long that you let it pass. It is sometimes the venture that yields the most memorable moments.",
+    "meaning_reversed": "Reversed, the Ace of Wands shows that you find it hard to say clearly what you want. You lack direction, and little by little your energy runs dry, until all seems tedious and your motivation is gone. And so you often ask whether this is what you truly desire, and whether something finer lies yet undiscovered. As you think of other opportunities, your faith begins to waver. To mend this, turn first to your true passion. Without motivation and passion you cannot succeed. Therefore take a little time to reflect on what you truly long for."
+  },
+  "two-of-wands": {
+    "keywords_upright": ["Future planning", "Progress", "Decisions", "Discovery"],
+    "keywords_reversed": ["Hidden fear", "Lack of planning"],
+    "meaning_short": "Future planning, progress, decisions, discovery",
+    "meaning_upright": "The Two of Wands shows a king surveying the realm he rules. The sceptre and the map stand for power, and his face is both content and strained. The card signifies the satisfaction of success. You have reached the goal you set, and turned an idea into truth. Step by step you are leaving your cocoon and tasting a new world. Though the beginning may be hard, the card says, go forward with all your courage. In another light, the Two of Wands turns upon the making of a decision. Either you are content with your present life, or you desire a greater fulfilment still. In that case you must leave safe ground and open up new territory.",
+    "meaning_reversed": "Reversed, the Two of Wands shows that you must begin to order your long-term goals and put first what matters to you and what you truly wish to attain. At this hour you may desire too many things, yet you know well that you cannot have them all. So consider once more what is important to you, and what drives and guides you upon the road ahead. Set your heart on your passion, and begin to draw up plans towards those goals."
+  },
+  "three-of-wands": {
+    "keywords_upright": ["Preparation", "Foresight", "Enterprise", "Expansion"],
+    "keywords_reversed": ["Lack of foresight", "Delays", "Obstacles to long-term goals"],
+    "meaning_short": "Preparation, foresight, enterprise, expansion",
+    "meaning_upright": "The Three of Wands is a neutral card. It shows a man beside a cliff, his gaze resting far off upon sea and hills. He ponders the decisions he must make in the time to come. Upright, it points to the plans you are building to strengthen and perfect your future; good will come of them, for they are thorough and sound. You are striving to give yourself a firm support. The man’s gaze also signifies your opportunities. Fair chances will come, so keep your mind at ease to receive them. At times you must change yourself to grasp an opportunity and step beyond your safe ground. The card may also herald a journey now being dreamed of. Travel far a time or two, to widen your mind and your vision, for opportunity may appear upon that very road.",
+    "meaning_reversed": "Reversed, the Three of Wands shows that you have tried to set out on the journey of bettering yourself, but could not fulfil the goals you set. You may have met mishaps and delays upon your way. You are disappointed, and believe you have wasted your time from the very start. Perhaps you do not see it, but failure is the mother of success, and an important part of your life. Failures help you to grow and to become more complete."
+  },
+  "four-of-wands": {
+    "keywords_upright": ["Celebration", "Harmony", "Marriage", "Home", "Community"],
+    "keywords_reversed": ["Domestic discord", "Transition"],
+    "meaning_short": "Celebration, harmony, marriage, home, community",
+    "meaning_upright": "The Four of Wands shows a young couple making merry among flowers and leaves. Four great pillars are hung with brilliant blossoms, as though for a feast, a welcome to joy and contentment. Upright, the card tells that a festival is at hand, a rejoicing that heralds harmony and happiness in relationships, above all in the family. The four pillars are a foundation to be trusted; this shall be a season of happiness and balance. It is also a fitting time to undo old knots and misunderstandings between members of the family. Outings and travels together will be delightful, and will draw you closer. The card announces, too, a favourable season for buying a new home or investing in property, and luck may be with you.",
+    "meaning_reversed": "Reversed, the Four of Wands shows a want of harmony, or quarrelling, within your family or your home. There may be tension among kin or loved ones, and you find yourself caught in that stifling air. It leaves you unsure of the relationship, and of what you may or may not depend upon. You may also be passing through a transition in family life, and feel a like strain."
+  },
+  "five-of-wands": {
+    "keywords_upright": ["Disagreement", "Competition", "Conflict", "Tension"],
+    "keywords_reversed": ["Conflict avoidance", "Greater focus on goals"],
+    "meaning_short": "Disagreement, competition, conflict, tension",
+    "meaning_upright": "The Five of Wands brings before us five young men with staves, an image of strife within. Such rivalry is good or ill according to circumstance. It may be a peaceful debate, yet carried too far it will become conflict. Upright, the card says that the five are talking together, but none truly wishes to hear another’s trouble. Each needs to share, and this can be resolved only if they speak one by one. You will have to compete, it says, in a field wholly new to you, where you have never been tried. You will meet challenges and face people of ability, and envy and aggression will stir. Accept the challenge without ill will, the card advises, and receive it with an easy spirit. It hints as well that the challenges of this season will be truly exciting, and will let you show what you can do. Contend in friendship, and play fair.",
+    "meaning_reversed": "Reversed, the Five of Wands bids you avoid conflict wherever you can. You may find that tension or strife of any kind makes you uneasy and eager to leave. And so you turn much of your energy aside and overlook the problems, where there are any. The trouble is that in doing this you only push your cares away and do not truly resolve them. Some conflict can be good, above all when it is constructive and lays bare the root of a matter, that a better answer may be found. Consider whether avoiding conflict is truly the best road, or whether it only harms what matters to you."
+  },
+  "six-of-wands": {
+    "keywords_upright": ["Public recognition", "Victory", "Progress", "Self-confidence"],
+    "keywords_reversed": ["Egotism", "Disrepute", "Lack of confidence", "Fall from grace"],
+    "meaning_short": "Public recognition, victory, progress, self-confidence",
+    "meaning_upright": "The Six of Wands shows a man riding a white horse, the wreath of victory upon his head. Below, the crowd acclaims him with fervour. The card portrays success acknowledged by the many. The staff he bears affirms a personal triumph. He is neither shy nor afraid, but gladly receives the cheers beneath him. Upright, the card carries a message of success. You not only reach your own goal but are recognised and admired by all. Awards or noble titles may come to you before long. The greatest reward you win is public praise, which lifts the spirit high; rewards of money also appear in the Six of Wands.",
+    "meaning_reversed": "With the Six of Wands reversed, you will find yourself doubting your own abilities. You may think ill of yourself, and believe that you are a burden upon those around you. Your confidence is wanting, and you need the support and recognition of others to lend you strength."
+  },
+  "seven-of-wands": {
+    "keywords_upright": ["Challenge", "Competition", "Perseverance"],
+    "keywords_reversed": ["Giving up", "Overwhelmed", "Overly protective"],
+    "meaning_short": "Challenge, competition, perseverance",
+    "meaning_upright": "The Seven of Wands shows a man standing upon a hill, poised to strike back at the forces that oppose him. The uneven ground stands for the unsteadiness of life. Upright, the card points to the battles you must go through to keep your position. These hardships cannot be avoided if you are to gain what you desire. Whatever difficulty arises, it advises, hold your ground. You must fight to defend what you have won, and never lose faith. Trust that every effort will receive its due reward.",
+    "meaning_reversed": "The Seven of Wands reversed reflects that you are overwhelmed by the challenges and duties of life, and so have lost the wider view. You have made too many commitments, and now seek a chance to do well the one or two tasks before you. You feel, too, that you must compete against others, or forever measure yourself against them, and this leaves you weak and easily wounded. Return to the Six of Wands; build up your self-respect and confidence, and the faith that you can attain what you have set out to do."
+  },
+  "eight-of-wands": {
+    "keywords_upright": ["Speed", "Action", "Air travel", "Movement", "Swift change"],
+    "keywords_reversed": ["Delays", "Frustration", "Holding off"],
+    "meaning_short": "Speed, action, air travel, movement",
+    "meaning_upright": "In the Eight of Wands, staves hang in the air. Seen in a hopeful light, they are like magic wands coming into bloom. Rivers and mountains lie beneath, majestic and strong. The hovering staves seem about to descend and end a long journey. Upright, the card tells that hardships are nearly over. Much important news will soon be revealed, and you will be met by sudden growth. The Eight of Wands also signifies waiting; in this season you must be patient indeed, for opportunities are very near. Be patient, the card advises, before all that is appearing and will appear in your life, for abruptness and haste may ruin the work.",
+    "meaning_reversed": "Reversed, the Eight of Wands may point to considerable delay, above all in travel or in moving swiftly with a plan. Though you have energy and zeal in plenty to drive things forward, you face many obstacles in your designs. Day by day this leaves you vexed and impatient. Go on seeking other ways to overcome the barriers and carry out your plan."
+  },
+  "nine-of-wands": {
+    "keywords_upright": ["Courage", "Persistence", "Test of faith", "Resilience"],
+    "keywords_reversed": ["Insecurity", "Defensiveness", "Hesitancy", "Paranoia"],
+    "meaning_short": "Courage, persistence, test of faith, resilience",
+    "meaning_upright": "In the Nine of Wands a man with a wary face holds a staff. His body bears a few wounds, yet his gaze is unbroken. It is a card of challenge and of hope. Upright, it expresses the hope of rising above every hardship in search of happiness and success. To face difficulty may frighten you and tempt you to give up, but if you come through it you will have strength and a hopeful spirit. At times the card stands for those who are distrustful and have lost their faith in life. It foretells that certain things will turn their lives about and lead them into perilous trials, yet by this their protective shell will be taken away. The Nine of Wands encourages experience and the overcoming of challenge. Only by passing through hardship and trial can one grow strong.",
+    "meaning_reversed": "Reversed, the Nine of Wands shows that you may hesitate to make a lasting commitment. Life seems all work and no play; duty weighs upon your shoulders, or support is wanting from those around you. You may also lack what is needful, such as money, skill or time, to deal with the one who sets these challenges. And so you waver before any commitment, for fear that your responsibilities will grow past bearing."
+  },
+  "ten-of-wands": {
+    "keywords_upright": ["Burden", "Responsibility", "Hard work", "Stress", "Achievement"],
+    "keywords_reversed": ["Taking on too much", "Avoiding responsibility"],
+    "meaning_short": "Burden, responsibility, hard work, stress, achievement",
+    "meaning_upright": "Upright, the Ten of Wands shows a man clasping a great bundle of staves, whose weight seems almost beyond his strength. Houses and lands appear in the distance, the rewards he shall enjoy when the hardship is past. The card says that you will soon come through this time of toil, and success will shortly be yours. After days of want you will enjoy a life of happiness and plenty. Yet it hints that you alone carry every trouble that arises, and answer for all. Challenges come to you from many sides, and you must order your goals and set them by importance, to balance the work with the time given to it. In another light, the card shows that you have attained success yet still bear many responsibilities. You see them as a challenge and strive on to fulfil them; this is good for the tempering of character, but it strains you beyond your strength.",
+    "meaning_reversed": "Upright, the Ten of Wands reflects that you carry too many burdens. Reversed, it shows that what you carry is not truly necessary. If you feel weighed down by your present circumstances, seek different ways to lighten the load. Is there work or duty you could entrust to another? Are you troubled over matters that do not concern you, or that cannot be changed? Do not become a martyr, but be more realistic about what you can do."
+  },
+  "page-of-wands": {
+    "keywords_upright": ["Enthusiasm", "Exploration", "Discovery", "Free spirit"],
+    "keywords_reversed": ["Lack of ideas", "Pessimism", "Lack of direction"],
+    "meaning_short": "Enthusiasm, exploration, discovery, free spirit",
+    "meaning_upright": "In the Page of Wands a neatly dressed youth rests his staff upon parched ground. His handsome cloak is like the abundant energy that shines from him. When the card appears upright, you possess energy in abundance and an admirable fighting spirit. You are eager and curious about every task entrusted to you, yet that eagerness soon melts away, and contradictions take its place. The card hints that battles within are keeping you from action, for fear of the risks. If you are strong and wise enough, you will see this when you meet the Page of Wands. You are fully able to pass beyond your own limits and go forward with all your passion. Think with care, and awaken all your energy. Success may well be yours, if courage is brought to bear in time.",
+    "meaning_reversed": "Reversed, the Page of Wands shows that you have tried some new projects without success. You catch a new vision and begin a new pastime or project, believing that all will turn out well, but soon perceive that you approached it wrongly and the outcome is not what you hoped. You may have begun to see that you were not truly intent upon the goal, and that this is why the result you wanted did not come. Happily, you have not gone too far, and may easily withdraw from projects of small return. At times failure can help you to taste new lands and discover what suits you."
+  },
+  "knight-of-wands": {
+    "keywords_upright": ["Energy", "Passion", "Lust", "Adventurous action", "Impulsiveness"],
+    "keywords_reversed": ["Haste", "Scattered energy", "Delays", "Frustration"],
+    "meaning_short": "Energy, passion, lust, adventurous action",
+    "meaning_upright": "Upright, the Knight of Wands shows a man on horseback, arrayed as grandly as a general. He is ready for battle, his mind wholly intent. High resolve is plain to read upon his face. The card bears a message of action and adventure; you are filled with fervour and confidence. In this season your former intentions will be fulfilled, and you will possess what you have always awaited. The card hints, too, that journeys will give you new energy, and at times a change of house or dwelling will bring forth fresh ideas. You always wish for change to make life exciting, yet change sometimes brings what you never wished for. Live more slowly. Every decision needs time for reflection, and haste often drives matters into deadlock and error.",
+    "meaning_reversed": "Reversed, the Knight of Wands points to delay and frustration, to receiving nothing, and to anger at obstacles and at being refused what you want. In this position it speaks of the loss of personal power, or of power put to negative use. It may show that you are trying to disguise your inability to control the situation, or to make up for it. The feelings that attend it may touch upon loss of self-respect, and pessimism."
+  },
+  "queen-of-wands": {
+    "keywords_upright": ["Exuberance", "Warmth", "Vibrancy", "Determination"],
+    "keywords_reversed": ["Shyness", "Abrasiveness", "Demanding nature"],
+    "meaning_short": "Exuberance, warmth, vibrancy, determination",
+    "meaning_upright": "The card shows a woman seated proudly upon a throne, in her hand a sunflower, the sign of happiness and contentment. It portrays the strength, reason and wisdom of the queen. Upright, the Queen of Wands declares that you are courageous and clever in dealing with troublesome matters. You meet with success in your work. If you are still searching for employment, the card foretells that a woman with direct influence upon your career will soon appear. Sometimes she is a superior who sees your ability and gives you many chances to grow. The card hints, too, that you have a burning ambition to succeed, that you have the qualities of a leader, and that you know how to look at things with logic.",
+    "meaning_reversed": "Reversed, the Queen of Wands describes a situation in which someone behaves with self-importance or selfishness. One of you is held in a lasting ill humour, whether anger, vexation or jealousy. You may be attacked or bullied, or be behaving so yourself. Perception is warped and truth distorted, until it turns to lies. Someone is making harsh demands, seizing control, or acting in a petty and narrow manner."
+  },
+  "king-of-wands": {
+    "keywords_upright": ["Natural-born leader", "Vision", "Entrepreneur", "Honour"],
+    "keywords_reversed": ["Impulsiveness", "Haste", "Ruthlessness", "High expectations"],
+    "meaning_short": "Natural-born leader, vision, entrepreneur, honour",
+    "meaning_upright": "Upright, the King of Wands shows a king with a wand that buds and blossoms, the sign of creativity and passion. His throne and the pattern of his robe bear creatures of valour and might, such as the lion, and fire. The card points to the inborn creativity and the gift of leadership that shine from him; once he has a goal and knows his direction, every decision will bring success. Upright, it shows that you are intelligent and of strong character. You are attaining success in your career, and this is a season when opportunity and success are in full bloom. You look forward to facing many challenges, and to conquering them.",
+    "meaning_reversed": "Reversed, the King of Wands signifies decisions that are hasty and impulsive. Such a person may be domineering, self-important and overbearing. This is no way to win the obedience of others; it is only a bent towards power that has slipped from control. Often the King of Wands does not even know that he has crossed the line between decisiveness and tyranny."
+  },
+  "ace-of-swords": {
+    "keywords_upright": ["Raw power", "Victory", "Breakthrough", "Mental strength"],
+    "keywords_reversed": ["Confusion", "Chaos", "Lack of clarity"],
+    "meaning_short": "Raw power, victory, breakthrough, mental strength",
+    "meaning_upright": "The Ace of Swords shows the beginning of a situation whose potential is double-edged, like the sword itself. The Ace implies the use of great power, at times even to excess, yet we cannot know to what end that energy is turned, nor by what means. Whatever the goal may be, with so vast a strength hidden in its resolve to fulfil its wish, the Ace of Swords all but destroys everything that bars its way.",
+    "meaning_reversed": "Reversed, the Ace of Swords shows that your goals and aspirations lack clarity. You have deep understanding, yet cannot express it plainly. The card often appears where clarity is wanting, or where the task is not fully understood. You must take time to define, clearly and realistically, what you want in life. Set yourself some wise and definite goals, that you may know well what you are striving towards. Attend to the fundamentals, and plan with care."
+  },
+  "two-of-swords": {
+    "keywords_upright": ["Uncertainty", "Indecision", "Choices", "Truce", "Stalemate", "Blocked emotions"],
+    "keywords_reversed": ["Uncertainty", "Indecision", "Confusion", "Information overload"],
+    "meaning_short": "Uncertainty, indecision, choices, truce, stalemate",
+    "meaning_upright": "The Two of Swords speaks of choice, and of how hard it is to decide. The woman is blindfolded, perhaps by her own will, a sign that she avoids a most difficult decision. Her calm and ease reveal that she is trying to escape this weighty choice for the sake of peace of mind. Yet the decision must still be made. So the appearance of the Two of Swords tells that you face a hard decision but are trying to hide from it, deceiving yourself and others that if you ignore it long enough, an answer will come of its own accord. But matters will not be so simple. Your conscience will torment you for having fled from the choice.",
+    "meaning_reversed": "Reversed, the Two of Swords shows that you are caught between a rock and a hard place, and to decide at this hour is difficult indeed. You are truly struggling to find the most fitting choice. Set out the merits and flaws of each, and weigh which will bring the most favourable outcome."
+  },
+  "three-of-swords": {
+    "keywords_upright": ["Separation", "Sorrow", "Heartbreak", "Rejection"],
+    "keywords_reversed": ["Releasing pain", "Optimism", "Forgiveness"],
+    "meaning_short": "Separation, sorrow, heartbreak, rejection",
+    "meaning_upright": "The Three of Swords is rejection, sadness, loneliness, heartbreak, betrayal, separation and grief. The pain is keen, for it comes so unforeseen. Yet the Three of Swords is often a warning of these very things. Prepare your mind and your heart, that you may not be too shaken when the blow falls.",
+    "meaning_reversed": "Reversed, the Three of Swords says that you have only lately recovered from the sorrow of a relationship ended, a loved one departed, or a situation that touched you deeply. Mercifully, it has passed. Your wounds are slowly healing, and you see that after the rain the rainbow comes again. You have been able to accept the pain, and are ready to go forward."
+  },
+  "four-of-swords": {
+    "keywords_upright": ["Contemplation", "Recuperation", "Passivity", "Relaxation", "Rest"],
+    "keywords_reversed": ["Restlessness", "Burn-out", "Lack of progress"],
+    "meaning_short": "Contemplation, recuperation, passivity, relaxation",
+    "meaning_upright": "The Four of Swords shows a time of rest and recovery after trial. Afterwards you may take up the challenge once more. Meanwhile the card sets a new one: to keep silence and lie still. This is the hour to build strength of mind. Meditate, and spend long in the enjoyment of peace. You must replenish your strength and give much time to thoughts of the spirit. You need to rest and be at ease.",
+    "meaning_reversed": "Reversed, the Four of Swords shows that you feel you are working without cease and wish to do all things at once. Even while your body cries out for rest and ease, your mind drives you onward, striving to finish a long list of tasks. You will collapse or grow strained, and so it is vital to stop and rest before your strength is spent."
+  },
+  "five-of-swords": {
+    "keywords_upright": ["Conflict", "Tension", "Loss", "Defeat", "Win at all costs", "Betrayal"],
+    "keywords_reversed": ["Open to change", "Resentment passes"],
+    "meaning_short": "Conflict, tension, loss, defeat",
+    "meaning_upright": "The Five of Swords shows that you have entered into conflict, or found yourself at odds with others, and that tension and enmity have followed. Though you believe you have won, you may yet be the loser, for you have wounded others and set yourself apart. You try to act as though the conflict were past, but others have lost faith in you and do not wish to be near you. It seems that all stand against you, and that you have lost some of your companions. Is your point of view truly so important that it is worth putting your relationships in peril?",
+    "meaning_reversed": "A card of conflict, tension and discord, the Five of Swords reversed shows that you truly long to end the battle now, to forgive and forget, and then to turn your energy to restoring your relationships. The conflict grows bitter, and you see that you may be the loser in this fight. Now you wish only to leave it all behind and go forward."
+  },
+  "six-of-swords": {
+    "keywords_upright": ["Regretful but necessary change", "Departure"],
+    "keywords_reversed": ["Unable to move on", "Carrying baggage"],
+    "meaning_short": "Regretful but necessary change",
+    "meaning_upright": "The Six of Swords shows that you will have to pass through a sorrowful transition because of your own decisions. To go forward you must leave something important behind, and though your regret is great, you know that this is the best choice. There are times when you will be forced to give something up, and letting go is often very hard. Yet the sadness of loss will soon give way to change. Do not fear to give up what you have now or had before, but look to the future to find the choice that is best and most lasting. The decision will be hard indeed, yet your life will turn to a new page.",
+    "meaning_reversed": "The Six of Swords tells that you are trying to escape the past and make an important transition. Yet with the card reversed, it is clear that you find it hard to leave, and the past clings to you still. There is much you must put behind you, but it haunts your mind and will not let you reach the new land. Or at times you doubt your decision; then the Six of Swords encourages you to be at peace with your choice."
+  },
+  "seven-of-swords": {
+    "keywords_upright": ["Betrayal", "Deception", "Getting away with something", "Stealth"],
+    "keywords_reversed": ["Mental challenges", "Breaking free"],
+    "meaning_short": "Betrayal, deception, getting away with something, stealth",
+    "meaning_upright": "The Seven of Swords is a card of deceit and betrayal. It shows how hard it is to seize a thing and slip away unseen. When you do something in secret, you commonly hope to be safe and undiscovered. When it is laid bare, you are thrown into confusion. So the card calls you to be wary of using trickery or deceit to gain advantage over others. This is not to be accepted, whatever your situation. Perhaps you must work in the shadows behind another’s back to satisfy your ambition, or feel that cheating is needful for an easy victory. If circumstance compels you, know well the consequences you must bear when it comes to light. The short road is not always the good one; at times it is far rougher and harder to travel.",
+    "meaning_reversed": "The Seven of Swords is a challenge to the mind. Reversed, it shows that you find it hard to take the first steps in a new direction. At times it seems that you cannot bring about change, when you must struggle against failure without end. Yet when the hour is ripe, you will be at one with your dreams, and your heart will be delivered from sorrow."
+  },
+  "eight-of-swords": {
+    "keywords_upright": ["Isolation", "Self-imposed restriction", "Imprisonment"],
+    "keywords_reversed": ["Open to new perspectives", "Release"],
+    "meaning_short": "Isolation, self-imposed restriction, imprisonment",
+    "meaning_upright": "The Eight of Swords reflects that you feel trapped by your own thoughts and views. The woman in this card is blindfolded and hemmed in on every side. She believes that there is no way out. Yet if she took off the cloth and changed her thinking, she would see that she has many choices. So the card shows that you must look upon a hard situation from a new angle. Use both your reason and your feeling to determine the best road forward.",
+    "meaning_reversed": "Reversed, the Eight of Swords tells that you have come through a hard time and are growing more open to change and to accepting yourself. You have been able to reflect on what you did or did not do in the past, and have altered your views and your approach. You acknowledge that there are truly many choices, and you refuse to play the “victim”."
+  },
+  "nine-of-swords": {
+    "keywords_upright": ["Depression", "Nightmares", "Anxiety", "Despair"],
+    "keywords_reversed": ["Hopelessness", "Severe depression", "Torment"],
+    "meaning_short": "Depression, nightmares, anxiety, despair",
+    "meaning_upright": "The Nine of Swords is the card of fear, nightmares and negativity. Yet the troubles it hints at are chiefly of the mind, and do not always point to suffering in the outer world. They are what fear and anxiety have made within your own mind, and have no part in your real circumstances. Your experience of the world has been deeply coloured by expectation, desire and fear. Thus you create a world of your own, and your attitude decides how you experience it.",
+    "meaning_reversed": "Upright, the Nine of Swords is worry that robs you of sleep, as thoughts whirl wildly through your mind. Reversed, it shows that you are growing greatly strained and anxious without need, for in truth the matter is not so tangled. You always make too much of things, and will not pause to look at how they really stand. Regain your balance, know your fear for what it is, and do all you can to lessen its ill effects. Have faith that all will fall into place again."
+  },
+  "ten-of-swords": {
+    "keywords_upright": ["Back-stabbing", "Defeat", "Crisis", "Betrayal", "Endings", "Loss"],
+    "keywords_reversed": ["Recovery", "Rebirth", "Fear of ruin", "Inevitable end"],
+    "meaning_short": "Back-stabbing, defeat, crisis, betrayal",
+    "meaning_upright": "The Ten of Swords often signifies an unexpected defeat or calamity, a force beyond your control. It crushes you without warning and without mercy. At times you may turn aside the course of the coming disaster, but for the most part you can only clench your teeth and endure. The card may also mark a time when you are stabbed in the back or betrayed by one you trusted. Deep is your pain, and great your shock, at such a betrayal.",
+    "meaning_reversed": "Reversed, the Ten of Swords shows that a painful ending must take place for growth and rebirth to come. The suit of Swords stands for thoughts, plans and attitudes, and so this card is well suited to a change of mind. It tells of a reappraisal, or a casting off, of your former attitude to life, your view of yourself and of what you hold important, and your plans for the future. You must understand that your downfall may be neither reasonable nor just; yet consider what you truly need to change to reach a better place in life. Do not end here, caught amid the pain; look ahead, and see new directions for yourself."
+  },
+  "page-of-swords": {
+    "keywords_upright": ["Talkativeness", "Curiosity", "Mental restlessness", "Full of energy"],
+    "keywords_reversed": ["All talk and no action", "Haste", "Undelivered promises"],
+    "meaning_short": "Talkativeness, curiosity, mental restlessness",
+    "meaning_upright": "The Page of Swords reflects an abundance of energy, passion and fervour. You cannot wait to begin a new project or idea, and to share it with others. You enter upon new projects and journeys with great energy and delight. Yet can you sustain it? The Pages bring promise, but much effort is needed to keep all things going.",
+    "meaning_reversed": "Reversed, the Page of Swords may say that you are acting in haste, without careful thought. You have energy in plenty but cannot yet use it well. Better to settle one thing at a time than to do all at once."
+  },
+  "knight-of-swords": {
+    "keywords_upright": ["Headstrong", "Haste", "Drive to action", "Communication"],
+    "keywords_reversed": ["Scattered thought", "Disregard for consequences"],
+    "meaning_short": "Headstrong, haste, drive to action, communication",
+    "meaning_upright": "When we are possessed by an idea and wish to express it, we often do not see the difficulties or consequences of our actions. The Knight of Swords is a mighty figure, full of life and energy, who must be balanced by responsibility and compassion. Once he has set out, nothing can stop him! He neither sees nor cares for any challenge, risk or danger, but charges ahead with strong intent, resolved to seize success and victory. In its fair aspect, the card shows great ambition, resolve and the strength to succeed unhindered. In its darker aspect, he may be blind to hidden challenges and consequences, and rush headlong into perilous lands without foresight or preparation. He may also pass over the needs of others when he is set upon his goal.",
+    "meaning_reversed": "Reversed, the Knight is impatient in the extreme, impulsive and fierce with his energy. Such a person has energy in plenty but does not know how to govern it. Their thoughts are scattered. They may be disorganised, unserious and unpredictable. If you meet with one of this kind, be wary indeed, and make certain that you are not swept up in their energy."
+  },
+  "queen-of-swords": {
+    "keywords_upright": ["Quick thinker", "Organised", "Perceptive", "Independent"],
+    "keywords_reversed": ["Overly emotional", "Bad-tempered", "Cold-hearted"],
+    "meaning_short": "Quick thinker, organised, perceptive, independent",
+    "meaning_upright": "The Queen of Swords stands for a mature intellect, free of emotion. In myth the feminine is bound to feeling, but the woman of this card is stern, and little moved. So the card expresses the power to judge and discern with fairness, untouched by emotion or sentiment. She delights to know how, what, why, where, when and who: all that helps her to know her surroundings and to understand others well. It is not that she does not care for people, but she meets them through the understanding of the intellect and not of the emotions.",
+    "meaning_reversed": "Reversed, the Queen of Swords tells that at present you use your heart more than your head. You let much feeling enter into a certain situation or matter, and it distorts your view of what lies before you. You must use your head to understand what is happening and read the signs more truly. Look upon your situation with detachment and think with your head, for this will give you a clearer view and help you to judge what must be done next."
+  },
+  "king-of-swords": {
+    "keywords_upright": ["Clear thinking", "Intellectual power", "Authority", "Truth"],
+    "keywords_reversed": ["Manipulation", "Tyranny", "Abuse"],
+    "meaning_short": "Clear thinking, intellectual power, authority, truth",
+    "meaning_upright": "The King of Swords is an emblem of intellectual power and authority, and has the courage to accomplish all that he desires. He stands for judgement, command and rule. So the King of Swords asks you to analyse your goal in a given situation, to determine the truth and seek out the facts. You must use your intellect to prove your point with success. Your knowledge and experience are of great importance, and so are your daily observations and thoughts. You may also resolve a matter by means of historical fact, rules, law and diplomacy.",
+    "meaning_reversed": "Reversed, the King of Swords may speak of the abuse of power by one in high position. Here he stands for manipulation and persuasion in the service of selfish needs. He is an older man of great intelligence (or at times a woman), who loves to show others his cleverness by using learned words or speaking on subjects that no one else knows. He is harsh of speech, critical of others, and stern in his own way. The card may stand for someone in your life, or for you yourself. Be on your guard against such a person, for though they may be charming and clever, they can only do you harm. They care for nothing but their own gain, and will do whatever they can to win it, even treading upon others as they go."
+  },
+  "ace-of-pentacles": {
+    "keywords_upright": ["Manifestation", "New financial opportunity", "Prosperity"],
+    "keywords_reversed": ["Lost opportunity", "Lack of planning and foresight"],
+    "meaning_short": "Manifestation, new financial opportunity, prosperity",
+    "meaning_upright": "The Ace of Pentacles signifies a new beginning, new energy and new inspiration. In alchemy the suit of Pentacles belongs to the element of Earth, and so it stands for the material world and the body. Pentacles also represent money and matters of finance at the present hour. Thus the Ace shows the dawning of new energy, and a concern with the material or financial parts of your life. It speaks of investment in a new business venture. You may also inherit property, or money may fall to you as if from the sky. The Ace of Pentacles heralds prosperity, abundance and good things in general.",
+    "meaning_reversed": "Reversed, the Ace of Pentacles shows an opportunity that has been missed. It may have been a rise in pay, or new employment. The card also warns you to be careful of what you can afford. Do not take on too great a monthly debt, nor lean upon the promise of some future financial opportunity, such as a rise in pay or a promotion. Save, that you may be ready for misfortune."
+  },
+  "two-of-pentacles": {
+    "keywords_upright": ["Balance", "Adaptability", "Time management"],
+    "keywords_reversed": ["Disorganisation", "Financial disarray"],
+    "meaning_short": "Balance, adaptability, time management",
+    "meaning_upright": "In the Two of Pentacles, awareness, whose element is Water, is carried away by cares that pull against one another. Where the Ace of Pentacles stands for the beginning of new work, the Two stands for the need to balance the important parts of life: family and friends, body, mind, spirit and happiness. The card shows a balance held between these opposing wishes and interests. Life changes without cease, yet if you can bring balance and harmony among these demands, happiness and prosperity shall be yours.",
+    "meaning_reversed": "In your daily life, the Two of Pentacles reversed shows that you are very busy, and at times must strain to the utmost to manage your activities and commitments. You may also find it hard to manage your money and pay what is owed. Under this strain you are easily overwhelmed by your responsibilities. So the card encourages you to bring more order and more planning to your daily work."
+  },
+  "three-of-pentacles": {
+    "keywords_upright": ["Teamwork", "Initial fulfilment", "Collaboration", "Learning"],
+    "keywords_reversed": ["Lack of teamwork", "Lack of skill"],
+    "meaning_short": "Teamwork, initial fulfilment, collaboration, learning",
+    "meaning_upright": "The Three of Pentacles stands for the first completion of a goal or plan. Here the number three implies the carrying out and manifestation of a creative enterprise, or the building of a project. The inspiration of the one, the craftsman, is beginning to be set in stone in the material world, and the decisions of the two, the monks, have been carried out with success. A first contentment is now enjoyed, and the work goes well. You have every skill you need to fulfil your goals in life, and so you are able to succeed in all your projects. You are intent on improving the quality of your life or your work.",
+    "meaning_reversed": "Reversed, the Three of Pentacles may point to a want of team spirit. Each competes with the other and strives to stand out. You may try to work alongside others, yet there is always tension, for everyone wishes to hold the reins."
+  },
+  "four-of-pentacles": {
+    "keywords_upright": ["Control", "Stability", "Security", "Possession", "Conservatism"],
+    "keywords_reversed": ["Greed", "Materialism", "Self-protection"],
+    "meaning_short": "Control, stability, security, possession, conservatism",
+    "meaning_upright": "The Four of Pentacles stirs feelings both fair and dark. On the one hand, it says that you have fulfilled many goals and gained great material wealth along the way. On the other, there is a danger that you will heed only the worth of material things, and grow greedy and selfish.",
+    "meaning_reversed": "Reversed, the conservatism of the Four of Pentacles turns to greed and miserliness. You are haunted by a fear of poverty, and compel yourself to chase after material things. You are guarded about your possessions and your feelings alike, and afraid to trust others. You do not wish to spend, but clutch your money to your breast. Or else, on the contrary, you may be spending too much, and need to manage your resources better."
+  },
+  "five-of-pentacles": {
+    "keywords_upright": ["Isolation", "Insecurity", "Worry", "Financial loss", "Poverty"],
+    "keywords_reversed": ["Recovery from financial loss", "Spiritual poverty"],
+    "meaning_short": "Isolation, insecurity, worry, financial loss, poverty",
+    "meaning_upright": "The Five of Pentacles most often points to a time of financial hardship, poverty and adversity. It shows that you have suffered considerable financial loss, or even failure. The card reveals the many faces of misfortune and want: loss, poverty, sickness, unemployment and loneliness. If you are in difficulty, do not fear, for those around you are always ready to help. There is always an answer, and always a way out. Open your eyes and see clearly the road ahead, or close them and let the light within be your guide.",
+    "meaning_reversed": "Reversed, the Five of Pentacles shows the end of hard times, above all if you have lately suffered great financial loss or lost your employment. You may find new sources of income, new work, or someone who will help you with money, that you may stand on your own feet again. You may begin to feel that life is still beautiful, and to regain your confidence. At last you may find a way out of your financial hardship, and your hope is being restored."
+  },
+  "six-of-pentacles": {
+    "keywords_upright": ["Generosity", "Charity", "Giving", "Prosperity", "Sharing wealth"],
+    "keywords_reversed": ["Debt", "Selfishness", "One-sided charity"],
+    "meaning_short": "Generosity, charity, giving, prosperity",
+    "meaning_upright": "The Six of Pentacles is a card of material harmony. You spend with balance, and always share with those who are in hardship or in need of help. It signifies charity as well. You may be the wealthy man of this card, giving alms from what he owns, or one of the beggars, showing gratitude to the one who has helped.",
+    "meaning_reversed": "Reversed, the Six of Pentacles shows a one-way road where charity is concerned. You may lend money to a friend or another, and not expect it to be returned or repaid. Or you may expect to have it back, yet it does not come about as you wished. Take care to whom you lend, above all when friends are in financial trouble. Generosity is good, but be certain that your own finances remain safe while you help others. You may be spending or giving away more than you are able."
+  },
+  "seven-of-pentacles": {
+    "keywords_upright": ["Vision", "Perseverance", "Profit", "Reward", "Investment"],
+    "keywords_reversed": ["Lack of long-term vision", "Limited success"],
+    "meaning_short": "Vision, perseverance, profit, reward, investment",
+    "meaning_upright": "The Seven of Pentacles shows that you have a strong desire to invest in what will bring lasting benefit. You understand the worth of giving time and energy over the long term, and do not need to “succeed overnight”. You wish also to be sure that your attention rests on what will yield the finest return, and is not wasted on trifles. Your vision reaches far, and is set upon results that endure.",
+    "meaning_reversed": "Reversed, the Seven of Pentacles shows that your efforts may be scattered at this time, and you begin to ask whether you have invested wisely. You have lost some money on things that will not truly bear fruit. So examine your present investments and your plans, in money and in time alike. Draw up a list of what must be done, to be sure that you do not waste time and money on what yields nothing."
+  },
+  "eight-of-pentacles": {
+    "keywords_upright": ["Apprenticeship", "Education", "Quality", "Engagement"],
+    "keywords_reversed": ["Perfectionism", "Lack of ambition", "Lack of focus"],
+    "meaning_short": "Apprenticeship, education, quality, engagement",
+    "meaning_upright": "The Eight of Pentacles speaks of apprenticeship. Whether in fact or in metaphor, apprenticeship is the learning of new skills and the beginning of work one could not do before. In this sense the card shows that you are passing through a change, or tasting a new beginning, in your work and in your finances. Yet unlike other cards of change and renewal, the Eight of Pentacles signifies the resolve to master new skills, and the effort of one who chooses a new career with full awareness. It shows diligence and a will to work hard. It tells of success won through perseverance and personal initiative, and not through luck or the help of others.",
+    "meaning_reversed": "Reversed, the Eight of Pentacles may reflect that your attention to every detail is holding back renewal. It is perfection within a closed world. What will happen if you must do something wholly unlike your usual tasks, or turn your focus to another goal? It may bring you down altogether! If you must take a risk or make a change, the card reversed shows that your perfectionism has become a barrier to your success."
+  },
+  "nine-of-pentacles": {
+    "keywords_upright": ["Gratitude repaid", "Luxury", "Self-sufficiency", "Culmination of success"],
+    "keywords_reversed": ["Over-investment", "Financial failure"],
+    "meaning_short": "Gratitude repaid, luxury, self-sufficiency",
+    "meaning_upright": "The Nine of Pentacles shows that you have reached a point in life where you feel confident, self-sufficient and free. You have succeeded in your own way, and now is the time to enjoy money, leisure and material wealth. You prize what you have, for it was won by your own sweat and tears. Through confidence, discipline and patience you can accomplish any task.",
+    "meaning_reversed": "Reversed, the Nine of Pentacles shows that your business is failing, or that you are suffering a loss through unwise decisions or foolish deeds. Next time, strive to build a solid foundation."
+  },
+  "ten-of-pentacles": {
+    "keywords_upright": ["Wealth", "Inheritance", "Family", "Retirement"],
+    "keywords_reversed": ["Financial failure", "Loneliness", "Loss"],
+    "meaning_short": "Wealth, inheritance, family, retirement",
+    "meaning_upright": "The Ten of Pentacles is a wondrous card. It shows that, despite the challenges and obstacles along the way, you will reach your destination and fulfil your goal. It is the sum of all your labours: rising in your career, spending with thrift, building a peaceful home and keeping a lasting relationship. It is one of the cards which show that all things will come to your hand in the end. You will feel that you should share this success with your family, that they too may know your care and concern.",
+    "meaning_reversed": "Reversed, the Ten of Pentacles shows that something keeps you from building a settled and peaceful family life. Perhaps the warmth of a marriage has long gone unrenewed, or your finances have begun to decline, and you feel insecure. In some cases your marriage may have lately broken apart; or it may be only a passing state, with a chance still to mend it."
+  },
+  "page-of-pentacles": {
+    "keywords_upright": ["Manifestation", "Financial opportunity", "New work"],
+    "keywords_reversed": ["Lack of progress and planning", "Focus on short-term goals"],
+    "meaning_short": "Manifestation, financial opportunity, new work",
+    "meaning_upright": "The Page of Pentacles speaks of dreams and desires in the material world. You may set your hand to a new project, or meet with a new experience of learning. The Page is a sign of enthusiasm, and of a mind intent upon a goal. So the card encourages you to make a clear plan and to act with effort, that you may attain your dreams and goals. Weigh every plan with care. Attend to whether your plans can be done, and do not run blindly after fancies far from reality. Now is the time to begin to act on the ideas you have so long held close.",
+    "meaning_reversed": "Reversed, the Page of Pentacles shows that your work has come to a standstill, because you did not plan enough, or have grown lazy and self-satisfied and lost sight of your goal. You also dream of many new goals, yet take no action to make them real. So look again at your goals, and at what moved you in the beginning."
+  },
+  "knight-of-pentacles": {
+    "keywords_upright": ["Efficiency", "Routine", "Conservatism", "Methodical"],
+    "keywords_reversed": ["Laziness", "Boredom", "Feeling “stuck”"],
+    "meaning_short": "Efficiency, routine, conservatism, methodical",
+    "meaning_upright": "The Knight of Pentacles works with great method and rigour. Though his vision breaks no new ground, and his methods are not traditional either, he shows that all he has pledged will succeed. He has patience enough to complete every task, and is worthy of the deepest trust, so strong is his sense of duty. The Knight of Pentacles may stand for a part of yourself, or for an event or a person in your life.",
+    "meaning_reversed": "Reversed, the Knight of Pentacles speaks of the feeling of being caught in a routine or a pattern of behaviour. Life grows ever more dull, and you begin to thirst for some spontaneous change. To free yourself from this weariness, do different work each day."
+  },
+  "queen-of-pentacles": {
+    "keywords_upright": ["Practicality", "Homeliness", "Security", "Motherhood"],
+    "keywords_reversed": ["Imbalance of work and family"],
+    "meaning_short": "Practicality, homeliness, security, motherhood",
+    "meaning_upright": "The Queen of Pentacles bears the primal energy of Mother Earth. She proves her love for others by cooking and cleaning, keeping the home warm and bringing income to the family. She may also work part of her time, caring for children or cleaning houses, and she reads the financial papers. She has a bank account of her own, of which no one knows.",
+    "meaning_reversed": "Reversed, the Queen of Pentacles shows that you are setting career above family. All will be well, of course, if this lasts only a short while. To restore balance to your life, spend more time in nature, among mountains and forests, seas, rivers and lakes."
+  },
+  "king-of-pentacles": {
+    "keywords_upright": ["Security", "Control", "Power", "Discipline", "Abundance"],
+    "keywords_reversed": ["Authoritative", "Domineering", "Dictatorial"],
+    "meaning_short": "Security, control, power, discipline, abundance",
+    "meaning_upright": "The King of Pentacles stands for abundance, security, ambition, strength, stability, discipline, trust and control. He is a father who loves to care for others through counsel, guidance and financial support. He creates much of worth for himself from what he has gathered, and shares it with others.",
+    "meaning_reversed": "Reversed, the King of Pentacles may speak of certain failings. He cares too much for material things, among them fine food, wine or the pleasures of the flesh. Such enjoyment may run to extremes. He is also stubborn and bound to tradition in some matters, and grows angry when crossed."
+  }
+}

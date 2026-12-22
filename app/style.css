@@ -90,8 +90,11 @@ h1, h2 { text-wrap: balance; }
 }
 
 /* ---------- Màn chính ---------- */
-.home-top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 0 4px; font-weight: 600; color: var(--gold); font-variant-numeric: tabular-nums; }
-.home-top .xp { text-align: right; }
+.home-top { display: grid; grid-template-columns: 1fr auto 1fr; column-gap: 8px; align-items: center; padding: 0 4px; font-weight: 600; color: var(--gold); font-variant-numeric: tabular-nums; }
+.home-top .xp { display: flex; justify-content: flex-end; align-items: center; gap: 8px; white-space: nowrap; }
+/* Nút đổi ngôn ngữ: vùng chạm rộng hơn hình nhìn thấy */
+.lang { position: relative; display: flex; padding: 5px 7px; border: 1px solid var(--gold); border-radius: 99px; background: none; font: 600 11px/1 'Be Vietnam Pro', sans-serif; color: var(--gold); cursor: pointer; }
+.lang::after { content: ''; position: absolute; inset: -12px -6px; }
 .title { margin: 0; text-align: center; font: 700 30px/1.1 var(--serif); color: var(--text); }
 /* Màn chính vừa một màn hình: quạt bài co giãn theo chỗ còn trống. */
 #app:has(.levels) { gap: 10px; }

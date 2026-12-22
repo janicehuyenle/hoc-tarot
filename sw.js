@@ -1,6 +1,6 @@
 // Service worker: lưu sẵn toàn bộ game (kể cả 78 ảnh lá) để chơi offline.
 // Đổi VERSION mỗi khi sửa file trong SHELL hoặc dữ liệu, để máy người chơi tải bản mới.
-const VERSION = 'v11';
+const VERSION = 'v12';
 const CACHE = `hoc-tarot-${VERSION}`;
 
 const SHELL = [
@@ -9,6 +9,7 @@ const SHELL = [
   'manifest.webmanifest',
   'app/main.js',
   'app/data.js',
+  'app/i18n.js',
   'app/quiz.js',
   'app/srs.js',
   'app/streak.js',
@@ -28,7 +29,9 @@ const SHELL = [
   'app/icons/maskable-512.png',
   'app/icons/apple-touch-icon.png',
   'data/cards.json',
+  'data/cards_en.json',
   'data/combos.json',
+  'data/combos_en.json',
   'data/combo_questions.json',
 ];
 

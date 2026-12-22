@@ -1,36 +1,53 @@
-// Đọc dữ liệu lá bài từ data/cards.json (nguồn duy nhất).
+// Đọc dữ liệu lá bài từ data/cards.json (nguồn duy nhất) và bản dịch tiếng Anh data/*_en.json.
 
-export async function loadCards() {
-  const res = await fetch('data/cards.json');
-  if (!res.ok) throw new Error(`Không tải được cards.json (${res.status})`);
+import { getLang, t } from './i18n.js';
+
+async function loadJson(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(t('loadError', url, res.status));
   return res.json();
 }
 
-// Tên lá luôn hiển thị "Tên tiếng Anh (Tên tiếng Việt)".
+// Đọc cả hai ngôn ngữ một lần; đổi ngôn ngữ thì gọi localize() lại, không tải thêm.
+export async function loadData() {
+  const [cards, cardsEn, questions, combos, combosEn] = await Promise.all([
+    'data/cards.json', 'data/cards_en.json',
+    'data/combo_questions.json', 'data/combos.json', 'data/combos_en.json',
+  ].map(loadJson));
+  return { cards, cardsEn, questions, combos, combosEn };
+}
+
+// Trả { cards, combos } theo ngôn ngữ đang chọn.
+// combos: câu hỏi tổ hợp (soạn tay, rút gọn từ data/combos.json) kèm đoạn gốc để giải thích.
+export function localize(raw) {
+  const en = getLang() === 'en';
+  return {
+    cards: en ? raw.cards.map((c) => cardEn(c, raw)) : raw.cards,
+    combos: raw.questions.map((q, i) => {
+      const matches = raw.combos[q.combo]?.card === q.card;
+      const texts = en ? raw.combosEn.combos : raw.combos.map((c) => c.text);
+      return { ...q, ...(en ? raw.combosEn.questions[i] : {}), source: matches ? texts[q.combo] : '' };
+    }),
+  };
+}
+
+// Lá chưa dịch thì giữ tiếng Việt. Đáp án sai là meaning_short của lá khác cùng bộ, nên lấy bản dịch của lá đó.
+function cardEn(card, raw) {
+  const tr = raw.cardsEn[card.id];
+  if (!tr) return card;
+  const distractors = card.distractors.map((text) => {
+    const from = raw.cards.find((c) => c.suit === card.suit && c.meaning_short === text);
+    return raw.cardsEn[from?.id]?.meaning_short ?? text;
+  });
+  return { ...card, ...tr, distractors };
+}
+
+// Bản Việt: "Tên tiếng Anh (Tên tiếng Việt)". Bản Anh: chỉ tên tiếng Anh.
 export function cardName(card) {
-  return card.name_vi ? `${card.name_en} (${card.name_vi})` : card.name_en;
+  return card.name_vi && getLang() === 'vi' ? `${card.name_en} (${card.name_vi})` : card.name_en;
 }
 
 export const SUIT_ORDER = ['major', 'cups', 'wands', 'swords', 'pentacles'];
-
-export const SUIT_LABEL = {
-  major: 'Ẩn chính',
-  cups: 'Cốc',
-  wands: 'Gậy',
-  swords: 'Kiếm',
-  pentacles: 'Tiền',
-};
-
-// Câu hỏi tổ hợp (soạn tay, rút gọn từ data/combos.json) kèm đoạn gốc để giải thích.
-export async function loadCombos() {
-  const [qs, combos] = await Promise.all(
-    ['data/combo_questions.json', 'data/combos.json'].map(async (url) => {
-      const res = await fetch(url);
-      if (!res.ok) throw new Error(`Không tải được ${url} (${res.status})`);
-      return res.json();
-    }));
-  return qs.map((q) => ({ ...q, source: combos[q.combo]?.card === q.card ? combos[q.combo].text : '' }));
-}
 
 // Ảnh lá bài: images/cards/<id>.jpg (tải bằng scripts/tai_anh.py).
 export function cardImage(card) {

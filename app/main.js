@@ -1,6 +1,7 @@
-import { loadCards, loadCombos, cardName, cardImage, SUIT_ORDER, SUIT_LABEL } from './data.js';
+import { loadData, localize, cardName, cardImage, SUIT_ORDER } from './data.js';
+import { t, getLang, setLang, LANGS } from './i18n.js';
 import {
-  makeQuestion, makeReverseQuestion, makeComboQuestion, makeStoryQuestion, SPREADS, shuffle,
+  makeQuestion, makeReverseQuestion, makeComboQuestion, makeStoryQuestion, shuffle,
 } from './quiz.js';
 import { loadProgress, saveProgress } from './storage.js';
 import { review, pickCards, suitStats } from './srs.js';
@@ -27,10 +28,6 @@ const MODE_ART = {
 // 'story' ghép nghĩa 3 lá theo một cách trải bài.
 // 'mix' trộn các kiểu câu trong một bài, kiểu Duolingo (mặc định).
 const MODES = ['mix', 'meaning', 'card', 'match', 'story', 'flash', 'combo'];
-const MODE_LABEL = {
-  mix: 'Trộn', meaning: 'Chọn nghĩa', card: 'Chọn lá', match: 'Nối lá',
-  story: 'Ghép chuyện', flash: 'Lật thẻ', combo: 'Tổ hợp',
-};
 // Lá đại diện cho mỗi cấp trên màn chính.
 const LEVEL_ART = {
   major: 'the-high-priestess', cups: 'ace-of-cups', wands: 'ace-of-wands',
@@ -40,15 +37,6 @@ const COMBO_SUITS = ['major'];
 const MIX_MATCH = 2; // số vòng nối lá trong bài trộn
 const MIX_COMBO = 2; // số câu tổ hợp trong bài trộn (chỉ cấp có tổ hợp)
 const MIX_STORY = 1; // số câu ghép chuyện trong bài trộn
-const MODE_HINT = {
-  mix: 'Mỗi bài trộn nhiều kiểu: chọn nghĩa, chọn lá, nối lá, ghép chuyện (và tổ hợp ở Ẩn chính).',
-  meaning: 'Cho tên lá, chọn ý nghĩa đúng.',
-  card: 'Cho ý nghĩa, chọn lá đúng.',
-  match: 'Nối 4 lá với 4 ý nghĩa rồi bấm Kiểm tra. Còn cặp sai thì mất 1 tim.',
-  story: 'Rút 3 lá theo một cách trải bài, chọn lời giải ghép đúng nghĩa từng lá.',
-  flash: 'Lật thẻ xem từ khóa và nghĩa, rồi tự đánh giá. Không mất tim, không mở bộ mới.',
-  combo: 'Chọn ý nghĩa khi 2-3 lá đi cạnh nhau. Chỉ có ở Ẩn chính, không mở bộ mới.',
-};
 
 function currentMode() {
   return MODES.includes(state.progress.mode) ? state.progress.mode : MODES[0];
@@ -119,7 +107,7 @@ function icon(name) {
 }
 
 function heartsView(n) {
-  const label = `${n} tim`;
+  const label = t('hearts', n);
   return el('span', { class: 'hearts', 'aria-label': label, title: label },
     Array.from({ length: MAX_HEARTS }, (_, i) =>
       el('span', { class: i < n ? 'heart' : 'heart lost', 'aria-hidden': 'true', text: '♥' })));
@@ -136,7 +124,7 @@ function distinctMates(lead, pool, n) {
 }
 
 const storyQ = (lead, pool) =>
-  makeStoryQuestion(shuffle([lead, ...distinctMates(lead, pool, 2)]), shuffle(SPREADS)[0]);
+  makeStoryQuestion(shuffle([lead, ...distinctMates(lead, pool, 2)]), shuffle(t('spreads'))[0]);
 
 // ---------- Màn chính: chọn cấp độ ----------
 
@@ -150,25 +138,25 @@ function renderHome() {
     const pool = state.cards.filter((c) => c.suit === suit);
     const { learned, due } = suitStats(pool, state.progress.srs);
     let meta;
-    if (noCombo) meta = 'Sách chưa có tổ hợp cho cấp này';
-    else if (!unlocked) meta = `${pool.length} lá · Đang khóa`;
-    else if (comboMode) meta = `${state.combos.length} câu tổ hợp`;
-    else if (learned === 0) meta = `${pool.length} lá · Bắt đầu`;
-    else meta = `Đã học ${learned}/${pool.length} lá` + (due ? ` · ${due} lá cần ôn` : '');
+    if (noCombo) meta = t('noCombo');
+    else if (!unlocked) meta = t('metaLocked', pool.length);
+    else if (comboMode) meta = t('metaCombo', state.combos.length);
+    else if (learned === 0) meta = t('metaNew', pool.length);
+    else meta = t('metaLearned', learned, pool.length, due);
     // Cấp đã mở: lá ngửa (lá đầu của bộ). Cấp khóa: lá úp.
     const btn = el('button', {
       class: `level ${done ? 'done' : ''} ${unlocked ? '' : 'locked'}`,
       type: 'button',
-      'aria-label': `${SUIT_LABEL[suit]}: ${meta}`,
+      'aria-label': `${t('suit')[suit]}: ${meta}`,
     }, [
       el('span', { class: 'level-card' }, [
         unlocked ? cardImg(pool.find((c) => c.id === LEVEL_ART[suit]), 'level-img') : icon(noCombo ? 'star' : 'lock'),
         done && unlocked ? el('span', { class: 'level-done', text: '✓' }) : '',
       ]),
-      el('span', { class: 'level-name', text: SUIT_LABEL[suit] }),
-      el('span', { class: 'level-meta', text: !unlocked ? (noCombo ? 'Chưa có' : 'Khóa')
-        : comboMode ? `${state.combos.length} câu`
-          : due ? `Ôn ${due} lá` : `${learned}/${pool.length} lá` }),
+      el('span', { class: 'level-name', text: t('suit')[suit] }),
+      el('span', { class: 'level-meta', text: !unlocked ? t(noCombo ? 'shortNone' : 'shortLocked')
+        : comboMode ? t('shortCombo', state.combos.length)
+          : due ? t('shortDue', due) : t('shortLearned', learned, pool.length) }),
     ]);
     if (unlocked) btn.addEventListener('click', () => startLesson(suit));
     else btn.disabled = true;
@@ -177,24 +165,41 @@ function renderHome() {
 
   app.replaceChildren(
     el('header', { class: 'home-top' }, [
-      el('span', { class: 'streak', title: 'Số ngày học liên tiếp', text: `🔥 ${currentStreak(state.progress)} ngày` }),
+      el('span', { class: 'streak', title: t('streakTitle'), text: t('streakDays', currentStreak(state.progress)) }),
       el('h1', { class: 'title', text: 'Tarocat' }),
-      el('span', { class: 'xp', text: `${state.progress.xp} XP` }),
+      el('span', { class: 'xp' }, [`${state.progress.xp} XP`, langSwitch()]),
     ]),
     fanView(homeCards()),
     dailyButton(),
     modeSwitch(),
-    el('p', { class: 'mode-hint', text: MODE_HINT[currentMode()] }),
-    el('h2', { class: 'levels-title', text: 'Chọn bộ bài để bắt đầu' }),
+    el('p', { class: 'mode-hint', text: t('modeHint')[currentMode()] }),
+    el('h2', { class: 'levels-title', text: t('chooseSuit') }),
     list,
-    el('p', { class: 'home-note', text: 'Xong một bài của bộ này để mở bộ tiếp theo.' }),
+    el('p', { class: 'home-note', text: t('unlockNote') }),
   );
+}
+
+// Nút đổi ngôn ngữ, ghi tên ngôn ngữ sẽ chuyển sang (EN hoặc VI): chạm để đổi ngôn ngữ, lưu ở progress.lang. Tiến độ dùng chung cho cả hai.
+function langSwitch() {
+  const other = LANGS.find((l) => l !== getLang());
+  return el('button', { class: 'lang', type: 'button', text: other.toUpperCase(), 'aria-label': t('switchLang'), onclick: () => {
+    state.progress.lang = other;
+    saveProgress(state.progress);
+    applyLang();
+    renderHome();
+    app.querySelector('.lang').focus({ preventScroll: true });
+  } });
+}
+
+function applyLang() {
+  setLang(state.progress.lang);
+  Object.assign(state, localize(rawData));
 }
 
 // Chọn kiểu bài; lựa chọn được lưu lại cho lần sau.
 function modeSwitch() {
   const current = currentMode();
-  return el('div', { class: 'modes', role: 'radiogroup', 'aria-label': 'Kiểu bài' },
+  return el('div', { class: 'modes', role: 'radiogroup', 'aria-label': t('modeGroup') },
     MODES.map((m) => el('button', {
       class: m === current ? 'mode active' : 'mode',
       type: 'button',
@@ -205,7 +210,7 @@ function modeSwitch() {
         saveProgress(state.progress);
         renderHome();
       },
-    }, [cardImg(state.cards.find((c) => c.id === MODE_ART[m]), 'mode-img'), el('span', { text: MODE_LABEL[m] })])));
+    }, [cardImg(state.cards.find((c) => c.id === MODE_ART[m]), 'mode-img'), el('span', { text: t('modeLabel')[m] })])));
 }
 
 // ---------- Lá bài hôm nay ----------
@@ -217,7 +222,7 @@ function todaysDraw() {
   return card ? { card, reversed: d.reversed } : null;
 }
 
-const dirLabel = (reversed) => (reversed ? 'Chiều ngược' : 'Chiều xuôi');
+const dirLabel = (reversed) => t(reversed ? 'reversed' : 'upright');
 
 function dailyImg({ card, reversed }, size) {
   return cardImg(card, reversed ? `${size} reversed` : size);
@@ -228,10 +233,10 @@ function dailyButton() {
   return el('button', { class: 'daily-btn', type: 'button', onclick: () => renderDaily() }, [
     draw ? dailyImg(draw, 'daily-thumb') : el('span', { class: 'card-back daily-thumb' }, icon('star')),
     el('span', {}, [
-      el('span', { class: 'daily-btn-title', text: 'Lá bài hôm nay' }),
+      el('span', { class: 'daily-btn-title', text: t('daily') }),
       el('span', { class: 'daily-btn-sub', text: draw
         ? `${cardName(draw.card)} · ${dirLabel(draw.reversed)}`
-        : 'Bốc một lá, xem năng lượng của ngày' }),
+        : t('dailySub') }),
     ]),
   ]);
 }
@@ -241,8 +246,8 @@ function renderDaily() {
   scrollTo(0, 0);
   app.replaceChildren(
     el('header', { class: 'top' }, [
-      el('button', { class: 'close', type: 'button', 'aria-label': 'Về màn chính', text: '✕', onclick: renderHome }),
-      el('h1', { class: 'daily-title', text: 'Lá bài hôm nay' }),
+      el('button', { class: 'close', type: 'button', 'aria-label': t('backHome'), text: '✕', onclick: renderHome }),
+      el('h1', { class: 'daily-title', text: t('daily') }),
     ]),
     ...(draw ? dailyResult(draw) : dailyDeck()),
   );
@@ -254,8 +259,8 @@ function renderDaily() {
 function dailyDeck() {
   const cards = shuffle(state.cards);
   const backs = cards.map((_, i) => el('span', { class: 'deck-card', style: `--turn:${192 + (i / (cards.length - 1)) * 336}deg` }));
-  const deck = el('button', { class: 'deck', type: 'button', 'aria-label': `Bộ bài ${cards.length} lá úp, chạm để rút một lá` }, [
-    ...backs, el('span', { class: 'deck-hint', text: 'Chạm vào một lá bất kỳ' }),
+  const deck = el('button', { class: 'deck', type: 'button', 'aria-label': t('deckLabel', cards.length) }, [
+    ...backs, el('span', { class: 'deck-hint', text: t('deckHint') }),
   ]);
   deck.addEventListener('click', (event) => {
     let i = backs.indexOf(event.target);
@@ -271,9 +276,9 @@ function dailyDeck() {
     setTimeout(() => { if (deck.isConnected) renderDaily(); }, 500);
   });
   return [
-    el('p', { class: 'prompt', text: 'Hít một hơi, nghĩ về ngày hôm nay rồi rút một lá.' }),
+    el('p', { class: 'prompt', text: t('dailyPrompt') }),
     deck,
-    el('p', { class: 'home-note', text: 'Mỗi ngày rút một lá.' }),
+    el('p', { class: 'home-note', text: t('dailyOnce') }),
   ];
 }
 
@@ -282,12 +287,12 @@ function dailyResult(draw) {
   return [
     el('div', { class: 'card-face daily-face' }, [
       dailyImg(draw, 'big'),
-      el('span', { class: 'suit', text: `${SUIT_LABEL[card.suit]} · ${dirLabel(reversed)}` }),
+      el('span', { class: 'suit', text: `${t('suit')[card.suit]} · ${dirLabel(reversed)}` }),
       el('h2', { class: 'card-name', text: cardName(card) }),
     ]),
     el('div', { class: 'daily-meaning' },
-      flashSide('Năng lượng của ngày hôm nay', card, reversed ? 'reversed' : 'upright')),
-    el('p', { class: 'home-note', text: 'Ngày mai quay lại để rút lá mới nhé.' }),
+      flashSide(t('dailyEnergy'), card, reversed ? 'reversed' : 'upright')),
+    el('p', { class: 'home-note', text: t('dailyTomorrow') }),
   ];
 }
 
@@ -354,7 +359,7 @@ function makeMixLesson(suit, pool) {
 
 function lessonTop(withHearts) {
   return el('header', { class: 'top' }, [
-    el('button', { class: 'close', type: 'button', 'aria-label': 'Thoát bài học', text: '✕', onclick: quitLesson }),
+    el('button', { class: 'close', type: 'button', 'aria-label': t('quit'), text: '✕', onclick: quitLesson }),
     el('div', { class: 'progress' }, [
       el('div', { class: 'progress-bar', style: `width:${(state.index / state.lesson.length) * 100}%` }),
     ]),
@@ -386,7 +391,7 @@ function renderQuestion() {
 
   app.replaceChildren(
     lessonTop(true),
-    ...questionHead(q, `Câu ${state.index + 1}/${total}`),
+    ...questionHead(q, t('counter', state.index + 1, total)),
     options,
     el('footer', { class: 'feedback', id: 'feedback' }),
   );
@@ -435,7 +440,7 @@ function renderMatch(q) {
   const left = el('div', { class: 'match-col' }, shuffle(q.cards).map((c) => makeTile('name', c)));
   const right = el('div', { class: 'match-col' }, shuffle(q.cards).map((c) => makeTile('meaning', c)));
   const note = el('p', { class: 'match-note', role: 'status' });
-  const checkBtn = el('button', { class: 'next', type: 'button', text: 'Kiểm tra', onclick: check });
+  const checkBtn = el('button', { class: 'next', type: 'button', text: t('check'), onclick: check });
 
   function unpair(n) {
     if (n < 0) return;
@@ -474,8 +479,8 @@ function renderMatch(q) {
     }
     const left4 = pairs.filter((p) => !p).length;
     checkBtn.disabled = left4 > 0;
-    checkBtn.textContent = left4 ? `Còn ${left4} cặp chưa nối` : 'Kiểm tra';
-    if (!note.textContent) note.textContent = 'Muốn đổi? Chạm lại ô đã nối để chọn lại.';
+    checkBtn.textContent = left4 ? t('pairsLeft', left4) : t('check');
+    if (!note.textContent) note.textContent = t('matchNote');
   }
 
   function check() {
@@ -498,7 +503,7 @@ function renderMatch(q) {
       }
       unpair(n);
     }
-    note.textContent = `${wrong.length} cặp chưa đúng, mất 1 tim. Nối lại các ô chưa có dấu ✓ nhé.`;
+    note.textContent = t('matchWrong', wrong.length);
     paint();
     if (state.hearts <= 0) {
       for (const t of tiles) t.btn.disabled = true;
@@ -525,15 +530,15 @@ function renderMatch(q) {
     checkBtn.parentNode.remove();
     fb.replaceChildren(
       el('p', { class: 'verdict', text: state.hearts <= 0
-        ? 'Hết tim'
-        : perfect ? `Hoàn hảo! +${XP_PER_CORRECT} XP` : `Xong ${state.mode === 'mix' ? 'câu' : 'vòng'} này · +${XP_PER_CORRECT} XP` }),
-      el('button', { class: 'next', type: 'button', text: 'Tiếp tục', onclick: next }),
+        ? t('noHearts')
+        : perfect ? t('perfect', XP_PER_CORRECT) : t(state.mode === 'mix' ? 'questionDone' : 'roundDone', XP_PER_CORRECT) }),
+      el('button', { class: 'next', type: 'button', text: t('next'), onclick: next }),
     );
   }
 
   app.replaceChildren(
     lessonTop(true),
-    el('p', { class: 'prompt', text: `${state.mode === 'mix' ? 'Câu' : 'Vòng'} ${state.index + 1}/${total}: nối mỗi lá với ý nghĩa của nó (chiều xuôi).` }),
+    el('p', { class: 'prompt', text: t('askMatch', t(state.mode === 'mix' ? 'counter' : 'round', state.index + 1, total)) }),
     el('div', { class: 'match' }, [left, right]),
     el('div', { class: 'match-check' }, [note, checkBtn]),
     el('footer', { class: 'feedback', id: 'feedback' }),
@@ -560,11 +565,11 @@ function flashSide(label, card, dir) {
 function renderFlash(q) {
   const { card } = q;
   const total = state.lesson.length;
-  const face = el('button', { class: 'card-face flash-front', type: 'button', 'aria-label': 'Lật thẻ' }, [
+  const face = el('button', { class: 'card-face flash-front', type: 'button', 'aria-label': t('flip') }, [
     cardImg(card, 'big'),
-    el('span', { class: 'suit', text: SUIT_LABEL[card.suit] }),
+    el('span', { class: 'suit', text: t('suit')[card.suit] }),
     el('h1', { class: 'card-name', text: cardName(card) }),
-    el('span', { class: 'flip-hint', text: 'Chạm để lật thẻ' }),
+    el('span', { class: 'flip-hint', text: t('flipHint') }),
   ]);
   const footer = el('footer', { class: 'feedback flash-rate', id: 'feedback' });
 
@@ -573,24 +578,24 @@ function renderFlash(q) {
       el('div', { class: 'flash-head' }, [
         cardImg(card, 'small'),
         el('div', {}, [
-          el('span', { class: 'suit', text: SUIT_LABEL[card.suit] }),
+          el('span', { class: 'suit', text: t('suit')[card.suit] }),
           el('h1', { class: 'card-name', text: cardName(card) }),
         ]),
       ]),
-      flashSide('Chiều xuôi', card, 'upright'),
-      flashSide('Chiều ngược', card, 'reversed'),
+      flashSide(t('upright'), card, 'upright'),
+      flashSide(t('reversed'), card, 'reversed'),
     ]));
     footer.className = 'feedback flash-rate show';
     footer.replaceChildren(el('div', { class: 'rate-buttons' }, [
-      el('button', { class: 'secondary', type: 'button', text: 'Chưa nhớ', onclick: () => rateFlash(false) }),
-      el('button', { class: 'next', type: 'button', text: 'Đã nhớ', onclick: () => rateFlash(true) }),
+      el('button', { class: 'secondary', type: 'button', text: t('forgot'), onclick: () => rateFlash(false) }),
+      el('button', { class: 'next', type: 'button', text: t('remembered'), onclick: () => rateFlash(true) }),
     ]));
   };
   face.addEventListener('click', flip);
 
   app.replaceChildren(
     lessonTop(false),
-    el('p', { class: 'prompt', text: `Thẻ ${state.index + 1}/${total}: nhớ lại từ khóa và ý nghĩa của lá này.` }),
+    el('p', { class: 'prompt', text: t('askFlash', state.index + 1, total) }),
     face,
     footer,
   );
@@ -615,9 +620,9 @@ function questionHead(q, counter) {
     const { item } = q;
     const withText = item.with_cards.length
       ? item.with_cards.map((id) => cardName(byId(id))).join(' / ')
-      : item.with_suits.map((s) => `nhiều lá ${SUIT_LABEL[s]} (${s[0].toUpperCase()}${s.slice(1)})`).join(', ');
+      : item.with_suits.map((s) => t('manyOf', s)).join(', ');
     return [
-      el('p', { class: 'prompt', text: `${counter}: các lá này đi cạnh nhau nói lên điều gì?` }),
+      el('p', { class: 'prompt', text: t('askCombo', counter) }),
       el('div', { class: 'card-face combo-face' }, [
         el('div', { class: 'combo-imgs' }, [
           ...[item.card, ...item.with_cards].map((id) => cardImg(byId(id), 'small')),
@@ -625,7 +630,7 @@ function questionHead(q, counter) {
           ...item.with_suits.map((s) => el('div', { class: 'combo-stack' },
             state.cards.filter((c) => c.suit === s).slice(0, 3).map((c) => cardImg(c, 'small')))),
         ]),
-        el('span', { class: 'suit', text: 'Tổ hợp' }),
+        el('span', { class: 'suit', text: t('combo') }),
         comboPart(cardName(byId(item.card)), 'main'),
         el('span', { class: 'combo-plus', 'aria-hidden': 'true', text: '+' }),
         comboPart(withText),
@@ -635,7 +640,7 @@ function questionHead(q, counter) {
   }
   if (q.type === 'story') {
     return [
-      el('p', { class: 'prompt', text: `${counter}: ghép đúng nghĩa từng lá (chiều xuôi)` }),
+      el('p', { class: 'prompt', text: t('askStory', counter) }),
       el('div', { class: 'card-face story-face' }, [
         el('p', { class: 'story-intro', text: q.spread.intro }),
         el('div', { class: 'story-cards' }, q.cards.map((c, i) => el('div', { class: 'story-card' }, [
@@ -648,15 +653,15 @@ function questionHead(q, counter) {
   }
   if (q.type === 'card') {
     return [
-      el('p', { class: 'prompt', text: `${counter}: lá nào mang ý nghĩa này (chiều xuôi)?` }),
+      el('p', { class: 'prompt', text: t('askCard', counter) }),
       el('h1', { class: 'card-meaning', text: q.card.meaning_short }),
     ];
   }
   return [
-    el('p', { class: 'prompt', text: `${counter}: lá bài này mang ý nghĩa gì (chiều xuôi)?` }),
+    el('p', { class: 'prompt', text: t('askMeaning', counter) }),
     el('div', { class: 'card-face with-img' }, [
       cardImg(q.card, 'medium'),
-      el('span', { class: 'suit', text: SUIT_LABEL[q.card.suit] }),
+      el('span', { class: 'suit', text: t('suit')[q.card.suit] }),
       el('h1', { class: 'card-name', text: cardName(q.card) }),
     ]),
   ];
@@ -694,16 +699,16 @@ function answer(btn, opt, optionsBox) {
   const fb = document.getElementById('feedback');
   fb.className = `feedback show ${opt.correct ? 'good' : 'bad'}`;
   fb.replaceChildren(
-    el('p', { class: 'verdict', text: opt.correct ? `Chính xác! +${XP_PER_CORRECT} XP` : 'Chưa đúng' }),
+    el('p', { class: 'verdict', text: opt.correct ? t('correct', XP_PER_CORRECT) : t('wrong') }),
     opt.correct ? ''
       : q.type === 'story'
-        ? el('p', { class: 'answer', text: `Ghép sai ở: ${q.spread.positions
-          .filter((_, i) => opt.parts[i] !== q.cards[i].meaning_short).join(', ')}. Đáp án đúng tô xanh ở trên.` })
-        : el('p', { class: 'answer', text: `Đáp án: ${q.answer}` }),
+        ? el('p', { class: 'answer', text: t('storyWrong', q.spread.positions
+          .filter((_, i) => opt.parts[i] !== q.cards[i].meaning_short).join(', ')) })
+        : el('p', { class: 'answer', text: t('answer', q.answer) }),
     q.type === 'combo' && q.item.source
-      ? el('p', { class: 'combo-source', text: `Theo sách: ${q.item.source}` })
+      ? el('p', { class: 'combo-source', text: t('bySource', q.item.source) })
       : '',
-    el('button', { class: 'next', type: 'button', text: 'Tiếp tục', onclick: next }),
+    el('button', { class: 'next', type: 'button', text: t('next'), onclick: next }),
   );
 }
 
@@ -715,7 +720,7 @@ function next() {
 }
 
 function quitLesson() {
-  if (confirm('Thoát bài học? Bài này sẽ không được tính XP.')) renderHome();
+  if (confirm(t('quitConfirm'))) renderHome();
 }
 
 // Tối đa 5 lá khác nhau đã gặp trong bài, để xòe quạt ở màn kết quả.
@@ -744,18 +749,18 @@ function finishLesson() {
   app.replaceChildren(
     el('section', { class: 'result' }, [
       fanView(lessonCards()),
-      el('h1', { text: 'Hoàn thành bài học!' }),
+      el('h1', { text: t('lessonDone') }),
       el('p', { class: 'score', text: isFlash
-        ? `Đã nhớ ${state.score}/${total} lá · +${state.xpGained} XP`
+        ? t('scoreFlash', state.score, total, state.xpGained)
         : state.mode === 'match'
-          ? `Xong ${total} vòng nối lá · +${state.xpGained} XP`
-          : `Đúng ${state.score}/${total} câu · +${state.xpGained} XP` }),
-      streakUp ? el('p', { class: 'streak-up', text: `🔥 Chuỗi ${p.streak} ngày học liên tiếp` }) : '',
+          ? t('scoreMatch', total, state.xpGained)
+          : t('scoreQuiz', state.score, total, state.xpGained) }),
+      streakUp ? el('p', { class: 'streak-up', text: t('streakUp', p.streak) }) : '',
       firstPass && nextSuit
-        ? el('p', { class: 'unlock', text: `Đã mở cấp mới: ${SUIT_LABEL[nextSuit]}` })
+        ? el('p', { class: 'unlock', text: t('unlocked', nextSuit) })
         : '',
-      el('button', { class: 'next', type: 'button', text: 'Về màn chính', onclick: renderHome }),
-      el('button', { class: 'secondary', type: 'button', text: 'Học lại', onclick: () => startLesson(state.suit) }),
+      el('button', { class: 'next', type: 'button', text: t('backHome'), onclick: renderHome }),
+      el('button', { class: 'secondary', type: 'button', text: t('again'), onclick: () => startLesson(state.suit) }),
     ]),
   );
 }
@@ -764,21 +769,23 @@ function renderOutOfHearts() {
   app.replaceChildren(
     el('section', { class: 'result' }, [
       fanView(lessonCards()),
-      el('h1', { text: 'Hết tim rồi' }),
+      el('h1', { text: t('outOfHearts') }),
       heartsView(0),
       el('p', { class: 'score', text: state.mode === 'match'
-        ? `Xong ${state.score} vòng. Bài này chưa được tính, hãy thử lại nhé.`
-        : `Đúng ${state.score} câu. Bài này chưa được tính, hãy thử lại nhé.` }),
-      el('button', { class: 'next', type: 'button', text: 'Thử lại', onclick: () => startLesson(state.suit) }),
-      el('button', { class: 'secondary', type: 'button', text: 'Về màn chính', onclick: renderHome }),
+        ? t('failMatch', state.score)
+        : t('failQuiz', state.score) }),
+      el('button', { class: 'next', type: 'button', text: t('retry'), onclick: () => startLesson(state.suit) }),
+      el('button', { class: 'secondary', type: 'button', text: t('backHome'), onclick: renderHome }),
     ]),
   );
 }
 
-Promise.all([loadCards(), loadCombos()])
-  .then(([cards, combos]) => {
-    state.cards = cards;
-    state.combos = combos;
+let rawData = null; // dữ liệu gốc cả hai ngôn ngữ, xem localize()
+setLang(state.progress.lang);
+loadData()
+  .then((raw) => {
+    rawData = raw;
+    applyLang();
     renderHome();
   })
   .catch((err) => {
