@@ -44,10 +44,10 @@ const MODE_HINT = {
   mix: 'Mỗi bài trộn nhiều kiểu: chọn nghĩa, chọn lá, nối lá, ghép chuyện (và tổ hợp ở Ẩn chính).',
   meaning: 'Cho tên lá, chọn ý nghĩa đúng.',
   card: 'Cho ý nghĩa, chọn lá đúng.',
-  match: 'Nối 4 lá với 4 ý nghĩa, đổi cặp thoải mái rồi bấm Kiểm tra. Còn cặp sai thì mất 1 tim.',
-  story: 'Rút 3 lá theo một cách trải bài, chọn lời giải ghép đúng nghĩa từng lá vào đúng vị trí.',
-  flash: 'Xem tên lá, lật thẻ để xem từ khóa và nghĩa, rồi tự đánh giá. Không mất tim, không mở cấp mới.',
-  combo: 'Cho 2-3 lá đi cạnh nhau, chọn ý nghĩa của tổ hợp. Sách chỉ có tổ hợp ở cấp Ẩn chính. Không mở cấp mới.',
+  match: 'Nối 4 lá với 4 ý nghĩa rồi bấm Kiểm tra. Còn cặp sai thì mất 1 tim.',
+  story: 'Rút 3 lá theo một cách trải bài, chọn lời giải ghép đúng nghĩa từng lá.',
+  flash: 'Lật thẻ xem từ khóa và nghĩa, rồi tự đánh giá. Không mất tim, không mở bộ mới.',
+  combo: 'Chọn ý nghĩa khi 2-3 lá đi cạnh nhau. Chỉ có ở Ẩn chính, không mở bộ mới.',
 };
 
 function currentMode() {
@@ -178,16 +178,16 @@ function renderHome() {
   app.replaceChildren(
     el('header', { class: 'home-top' }, [
       el('span', { class: 'streak', title: 'Số ngày học liên tiếp', text: `🔥 ${currentStreak(state.progress)} ngày` }),
+      el('h1', { class: 'title', text: 'Tarocat' }),
       el('span', { class: 'xp', text: `${state.progress.xp} XP` }),
     ]),
     fanView(homeCards()),
-    el('h1', { class: 'title', text: 'Tarocat' }),
     dailyButton(),
     modeSwitch(),
     el('p', { class: 'mode-hint', text: MODE_HINT[currentMode()] }),
     el('h2', { class: 'levels-title', text: 'Chọn bộ bài để bắt đầu' }),
     list,
-    el('p', { class: 'home-note', text: 'Hoàn thành một bài của bộ này để mở bộ tiếp theo (Lật thẻ và Tổ hợp không tính).' }),
+    el('p', { class: 'home-note', text: 'Xong một bài của bộ này để mở bộ tiếp theo.' }),
   );
 }
 
@@ -372,11 +372,10 @@ function renderQuestion() {
 
   const options = el('div', { class: `options ${q.type === 'story' ? 'story-options' : q.type === 'card' ? 'card-options' : ''}` });
   q.options.forEach((opt) => {
-    // Ghép chuyện: mỗi vị trí một dòng, nhãn vị trí tô vàng.
+    // Ghép chuyện: mỗi vị trí một cột, thẳng dưới lá của vị trí đó.
     const btn = opt.parts
       ? el('button', { class: 'option', type: 'button', 'aria-label': opt.text },
-        opt.parts.map((m, i) => el('span', { class: 'story-line' }, [
-          el('span', { class: 'story-label', text: `${q.spread.positions[i]}: ` }), m])))
+        opt.parts.map((m) => el('span', { text: m })))
       : opt.card
         ? el('button', { class: 'option card-option', type: 'button' }, [
           cardImg(opt.card, 'pick'), el('span', { text: opt.text })])
@@ -391,6 +390,20 @@ function renderQuestion() {
     options,
     el('footer', { class: 'feedback', id: 'feedback' }),
   );
+  fitImages(q.type === 'card' ? 2 : 1);
+}
+
+// Câu hỏi dài hơn màn hình thì thu nhỏ ảnh lá cho vừa, khỏi phải kéo. rows: số hàng ảnh xếp chồng.
+const MIN_IMG = 84;
+function fitImages(rows) {
+  const overflow = () => app.offsetHeight - parseFloat(getComputedStyle(app).minHeight);
+  const over = overflow();
+  if (over <= 0) return;
+  for (const img of app.querySelectorAll('.card-img')) {
+    img.style.height = `${Math.max(MIN_IMG, img.offsetHeight - Math.ceil(over / rows))}px`;
+  }
+  // Vẫn còn dài (đáp án nhiều chữ): thu cả chữ và khoảng cách.
+  if (overflow() > 0) app.querySelector('.options').classList.add('tight');
 }
 
 // ---------- Nối lá ----------
@@ -622,7 +635,7 @@ function questionHead(q, counter) {
   }
   if (q.type === 'story') {
     return [
-      el('p', { class: 'prompt', text: `${counter}: chọn lời giải ghép đúng nghĩa từng lá (chiều xuôi).` }),
+      el('p', { class: 'prompt', text: `${counter}: ghép đúng nghĩa từng lá (chiều xuôi)` }),
       el('div', { class: 'card-face story-face' }, [
         el('p', { class: 'story-intro', text: q.spread.intro }),
         el('div', { class: 'story-cards' }, q.cards.map((c, i) => el('div', { class: 'story-card' }, [
