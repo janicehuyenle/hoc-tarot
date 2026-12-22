@@ -43,7 +43,7 @@ const MODE_HINT = {
   mix: 'Mỗi bài trộn nhiều kiểu: chọn nghĩa, chọn lá, nối lá, ghép chuyện (và tổ hợp ở Ẩn chính).',
   meaning: 'Cho tên lá, chọn ý nghĩa đúng.',
   card: 'Cho ý nghĩa, chọn lá đúng.',
-  match: 'Mỗi vòng nối 4 lá với 4 ý nghĩa. Nối sai mất 1 tim.',
+  match: 'Nối 4 lá với 4 ý nghĩa, đổi cặp thoải mái rồi bấm Kiểm tra. Còn cặp sai thì mất 1 tim.',
   story: 'Rút 3 lá theo một cách trải bài, chọn lời giải ghép đúng nghĩa từng lá vào đúng vị trí.',
   flash: 'Xem tên lá, lật thẻ để xem từ khóa và nghĩa, rồi tự đánh giá. Không mất tim, không mở cấp mới.',
   combo: 'Cho 2-3 lá đi cạnh nhau, chọn ý nghĩa của tổ hợp. Sách chỉ có tổ hợp ở cấp Ẩn chính. Không mở cấp mới.',
@@ -309,14 +309,16 @@ function renderQuestion() {
 }
 
 // ---------- Nối lá ----------
-// Chạm một ô bên trái (tên lá) và một ô bên phải (ý nghĩa), thứ tự nào cũng được.
-// Nối đúng: cả hai ô khóa lại. Nối sai: mất 1 tim, cả hai lá bị ghi là chưa thuộc trong vòng này.
+// Chạm một ô bên trái (tên lá) và một ô bên phải (ý nghĩa), thứ tự nào cũng được: hai ô thành cặp,
+// mang cùng số và màu. Chạm lại ô đã nối để gỡ và chọn lại. Chỉ chấm khi bấm "Kiểm tra":
+// cặp đúng khóa lại, cặp sai được gỡ ra để nối lại; mỗi lần kiểm tra còn cặp sai mất 1 tim.
 
 function renderMatch(q) {
   const total = state.lesson.length;
   const missed = new Set();
-  let matched = 0;
-  let picked = null; // { side, id, btn }
+  const tiles = [];
+  const pairs = Array(q.cards.length).fill(null); // số cặp -> { name, meaning }
+  let picked = null;
 
   const makeTile = (side, card) => {
     const btn = el('button', {
@@ -324,36 +326,85 @@ function renderMatch(q) {
       type: 'button',
     }, side === 'name'
       ? [cardImg(card, 'tile-img'), el('span', { text: cardName(card) })]
-      : card.meaning_short);
-    btn.addEventListener('click', () => pick(side, card.id, btn));
+      : el('span', { text: card.meaning_short }));
+    const badge = el('span', { class: 'pair-badge' });
+    btn.append(badge);
+    const tile = { side, id: card.id, btn, badge, pair: -1, locked: false };
+    btn.addEventListener('click', () => pick(tile));
+    tiles.push(tile);
     return btn;
   };
   const left = el('div', { class: 'match-col' }, shuffle(q.cards).map((c) => makeTile('name', c)));
   const right = el('div', { class: 'match-col' }, shuffle(q.cards).map((c) => makeTile('meaning', c)));
+  const note = el('p', { class: 'match-note', role: 'status' });
+  const checkBtn = el('button', { class: 'next', type: 'button', text: 'Kiểm tra', onclick: check });
 
-  function pick(side, id, btn) {
-    if (state.hearts <= 0 || btn.disabled) return;
-    if (!picked || picked.side === side) {
-      if (picked) picked.btn.classList.remove('picked');
-      picked = { side, id, btn };
-      btn.classList.add('picked');
-      return;
-    }
-    const a = picked;
-    picked = null;
-    a.btn.classList.remove('picked');
-    if (a.id === id) {
-      for (const b of [a.btn, btn]) { b.classList.add('matched'); b.disabled = true; }
-      if (++matched === q.cards.length) roundDone();
+  function unpair(n) {
+    if (n < 0) return;
+    pairs[n].name.pair = -1;
+    pairs[n].meaning.pair = -1;
+    pairs[n] = null;
+  }
+
+  function pick(tile) {
+    if (tile.locked) return;
+    if (picked && picked.side !== tile.side) {
+      unpair(tile.pair); // ô này đang nối với ô khác: chuyển sang cặp mới
+      const n = pairs.indexOf(null);
+      pairs[n] = { [picked.side]: picked, [tile.side]: tile };
+      picked.pair = n;
+      tile.pair = n;
+      picked = null;
+    } else if (picked === tile) {
+      picked = null;
     } else {
-      missed.add(a.id).add(id);
-      state.hearts--;
-      document.querySelector('.top .hearts').replaceWith(heartsView(state.hearts));
-      for (const b of [a.btn, btn]) {
-        b.classList.add('mismatch');
-        setTimeout(() => b.classList.remove('mismatch'), 500);
+      unpair(tile.pair);
+      picked = tile;
+    }
+    note.textContent = '';
+    paint();
+  }
+
+  function paint() {
+    for (const t of tiles) {
+      t.btn.classList.toggle('picked', t === picked);
+      t.btn.classList.toggle('matched', t.locked);
+      t.btn.disabled = t.locked;
+      if (t.pair < 0) delete t.btn.dataset.pair;
+      else t.btn.dataset.pair = t.pair + 1;
+      t.badge.textContent = t.locked ? '✓' : t.pair < 0 ? '' : t.pair + 1;
+    }
+    const left4 = pairs.filter((p) => !p).length;
+    checkBtn.disabled = left4 > 0;
+    checkBtn.textContent = left4 ? `Còn ${left4} cặp chưa nối` : 'Kiểm tra';
+    if (!note.textContent) note.textContent = 'Muốn đổi? Chạm lại ô đã nối để chọn lại.';
+  }
+
+  function check() {
+    const wrong = [];
+    pairs.forEach((p, n) => {
+      if (p.name.id === p.meaning.id) p.name.locked = p.meaning.locked = true;
+      else wrong.push(n);
+    });
+    if (!wrong.length) {
+      paint();
+      return roundDone();
+    }
+    state.hearts--;
+    document.querySelector('.top .hearts').replaceWith(heartsView(state.hearts));
+    for (const n of wrong) {
+      for (const t of [pairs[n].name, pairs[n].meaning]) {
+        missed.add(t.id);
+        t.btn.classList.add('mismatch');
+        setTimeout(() => t.btn.classList.remove('mismatch'), 900);
       }
-      if (state.hearts <= 0) roundDone();
+      unpair(n);
+    }
+    note.textContent = `${wrong.length} cặp chưa đúng, mất 1 tim. Nối lại các ô chưa có dấu ✓ nhé.`;
+    paint();
+    if (state.hearts <= 0) {
+      for (const t of tiles) t.btn.disabled = true;
+      roundDone();
     }
   }
 
@@ -372,7 +423,8 @@ function renderMatch(q) {
       state.xpGained += XP_PER_CORRECT;
     }
     const fb = document.getElementById('feedback');
-    fb.className = `feedback show ${perfect ? 'good' : 'bad'}`;
+    fb.className = `feedback show ${state.hearts > 0 ? 'good' : 'bad'}`;
+    checkBtn.parentNode.remove();
     fb.replaceChildren(
       el('p', { class: 'verdict', text: state.hearts <= 0
         ? 'Hết tim'
@@ -385,8 +437,10 @@ function renderMatch(q) {
     lessonTop(true),
     el('p', { class: 'prompt', text: `${state.mode === 'mix' ? 'Câu' : 'Vòng'} ${state.index + 1}/${total}: nối mỗi lá với ý nghĩa của nó (chiều xuôi).` }),
     el('div', { class: 'match' }, [left, right]),
+    el('div', { class: 'match-check' }, [note, checkBtn]),
     el('footer', { class: 'feedback', id: 'feedback' }),
   );
+  paint();
 }
 
 // ---------- Flashcard ----------

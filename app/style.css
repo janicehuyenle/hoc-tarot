@@ -286,6 +286,7 @@ h1, h2 { text-wrap: balance; }
 .match { display: grid; grid-template-columns: 1.2fr 1fr; gap: 10px; }
 .match-col { display: grid; grid-template-rows: repeat(4, 1fr); gap: 10px; }
 .tile {
+  position: relative;
   min-height: min(132px, 15vh);
   padding: 8px;
   font-size: 13px;
@@ -299,7 +300,27 @@ h1, h2 { text-wrap: balance; }
 .tile-img { flex: none; height: min(114px, 13vh); border-radius: 5px; }
 @media (max-width: 340px) { .tile-img { height: 62px; } }
 .tile.picked { border-color: var(--gold); background: #5f2f9c; box-shadow: 0 0 0 2px var(--gold); }
-.tile.matched { border-color: var(--good); background: #14553f; opacity: .6; cursor: default; }
+/* Hai ô cùng cặp mang cùng số và cùng màu. */
+.pair-badge {
+  position: absolute;
+  right: -5px; top: -7px;
+  display: none;
+  place-items: center;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  font-size: 14px;
+  color: var(--panel);
+  background: var(--pair);
+}
+.tile[data-pair] { border-color: var(--pair); background: #4a2180; }
+.tile[data-pair] .pair-badge { display: grid; }
+.tile[data-pair='1'] { --pair: #ffd98f; }
+.tile[data-pair='2'] { --pair: #8fd0ff; }
+.tile[data-pair='3'] { --pair: #ffb0dc; }
+.tile[data-pair='4'] { --pair: #ffffff; }
+.match-note { margin: 0 0 8px; text-align: center; text-wrap: balance; font-size: 14px; line-height: 1.4; color: var(--muted); }
+.next:disabled { color: var(--muted); background: var(--panel); border: 1.5px solid var(--line); opacity: 1; cursor: default; }
+.tile.tile.matched { border-color: var(--good); --pair: var(--good); background: #14553f; cursor: default; }
 .tile.mismatch { border-color: var(--bad); background: #7a1f45; animation: shake .3s; }
 @keyframes shake {
   25% { transform: translateX(-4px); }
