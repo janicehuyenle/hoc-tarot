@@ -1,7 +1,7 @@
 // Tạo câu hỏi trắc nghiệm 4 đáp án.
 // - Kiểu 'meaning' (xuôi): cho tên lá, chọn ý nghĩa đúng.
 // - Kiểu 'card' (ngược): cho ý nghĩa, chọn lá đúng; 3 lá sai lấy cùng bộ.
-// - Kiểu 'odd' (tìm lá khác) và 'story' (ghép chuyện 3 lá) ở cuối file.
+// - Kiểu 'story' (ghép chuyện 3 lá) ở cuối file.
 
 import { cardName } from './data.js';
 
@@ -26,8 +26,8 @@ export function makeQuestion(card) {
 export function makeReverseQuestion(card, pool) {
   const others = shuffle(pool.filter((c) => c.id !== card.id && c.meaning_short !== card.meaning_short));
   const options = shuffle([
-    { text: cardName(card), correct: true },
-    ...others.slice(0, 3).map((c) => ({ text: cardName(c), correct: false })),
+    { text: cardName(card), card, correct: true },
+    ...others.slice(0, 3).map((c) => ({ text: cardName(c), card: c, correct: false })),
   ]);
   return { type: 'card', card, options, answer: cardName(card) };
 }
@@ -46,25 +46,6 @@ export function makeComboQuestion(item, all) {
     ...others.slice(0, 3).map((o) => ({ text: o.answer, correct: false })),
   ]);
   return { type: 'combo', item, options, answer: item.answer };
-}
-
-// Câu "Tìm lá khác": 3 ý nghĩa cùng bộ với `lead` + 1 ý nghĩa của lá bộ khác, chọn ý nghĩa lạc nhóm.
-// Lá lạc nhóm: ở cấp Ẩn phụ lấy từ bộ Ẩn phụ khác (để so cảm xúc / hành động / lý trí / vật chất);
-// ở cấp Ẩn chính lấy một lá Ẩn phụ bất kỳ.
-export function makeOddQuestion(lead, pool, allCards) {
-  const used = new Set([lead.meaning_short]);
-  const mates = shuffle(pool.filter((c) => c.id !== lead.id)).filter((c) => {
-    if (used.has(c.meaning_short)) return false;
-    used.add(c.meaning_short);
-    return true;
-  }).slice(0, 2);
-  const odd = shuffle(allCards.filter((c) => c.suit !== lead.suit && c.suit !== 'major'
-    && !used.has(c.meaning_short)))[0];
-  const options = shuffle([
-    ...[lead, ...mates].map((c) => ({ text: c.meaning_short, card: c, correct: false })),
-    { text: odd.meaning_short, card: odd, correct: true },
-  ]);
-  return { type: 'odd', group: [lead, ...mates], odd, options, answer: odd.meaning_short };
 }
 
 // Các cách trải 3 lá (chỉ là vị trí, không thêm ý nghĩa ngoài sách).

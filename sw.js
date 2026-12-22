@@ -1,6 +1,6 @@
 // Service worker: lưu sẵn toàn bộ game (kể cả 78 ảnh lá) để chơi offline.
 // Đổi VERSION mỗi khi sửa file trong SHELL hoặc dữ liệu, để máy người chơi tải bản mới.
-const VERSION = 'v4';
+const VERSION = 'v6';
 const CACHE = `hoc-tarot-${VERSION}`;
 
 const SHELL = [
@@ -15,6 +15,14 @@ const SHELL = [
   'app/dates.js',
   'app/storage.js',
   'app/style.css',
+  'app/fonts/fonts.css',
+  'app/fonts/be-vietnam-pro-400-latin.woff2',
+  'app/fonts/be-vietnam-pro-400-vietnamese.woff2',
+  'app/fonts/be-vietnam-pro-600-latin.woff2',
+  'app/fonts/be-vietnam-pro-600-vietnamese.woff2',
+  'app/fonts/playfair-display-700-latin.woff2',
+  'app/fonts/playfair-display-700-vietnamese.woff2',
+  'images/bg/nen.jpg',
   'app/icons/icon-192.png',
   'app/icons/icon-512.png',
   'app/icons/maskable-512.png',
@@ -43,14 +51,14 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
-// Ảnh: lấy từ bộ nhớ trước. Còn lại (HTML, JS, CSS, JSON): thử mạng trước để có bản mới,
+// Ảnh và phông chữ: lấy từ bộ nhớ trước. Còn lại (HTML, JS, CSS, JSON): thử mạng trước để có bản mới,
 // mất mạng thì dùng bản đã lưu.
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== self.location.origin) return;
 
-  if (url.pathname.includes('/images/')) {
+  if (/\/images\/|\.woff2$/.test(url.pathname)) {
     event.respondWith((async () => {
       const hit = await caches.match(req);
       if (hit) return hit;

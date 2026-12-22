@@ -1,6 +1,6 @@
 import { loadCards, loadCombos, cardName, cardImage, SUIT_ORDER, SUIT_LABEL } from './data.js';
 import {
-  makeQuestion, makeReverseQuestion, makeComboQuestion, makeOddQuestion, makeStoryQuestion, SPREADS, shuffle,
+  makeQuestion, makeReverseQuestion, makeComboQuestion, makeStoryQuestion, SPREADS, shuffle,
 } from './quiz.js';
 import { loadProgress, saveProgress } from './storage.js';
 import { review, pickCards, suitStats } from './srs.js';
@@ -15,26 +15,35 @@ const XP_LESSON_BONUS = 20; // thưởng khi hoàn thành bài
 const MATCH_ROUNDS = 5; // bài nối lá: 5 vòng, mỗi vòng 4 cặp
 const MATCH_SIZE = 4;
 
+// Ảnh minh họa trên nút chọn kiểu bài.
+const MODE_ART = {
+  mix: 'the-fool', meaning: 'the-star', card: 'the-magician', match: 'the-lovers',
+  story: 'the-world', flash: 'the-sun', combo: 'the-empress',
+};
+
 // Kiểu bài: 'meaning' cho lá chọn nghĩa, 'card' cho nghĩa chọn lá, 'flash' lật thẻ ghi nhớ.
 // 'match' nối 4 lá với 4 ý nghĩa. 'combo' ý nghĩa khi 2-3 lá đi cạnh nhau (chỉ có ở Ẩn chính).
-// 'odd' tìm ý nghĩa lạc nhóm (khác bộ). 'story' ghép nghĩa 3 lá theo một cách trải bài.
+// 'story' ghép nghĩa 3 lá theo một cách trải bài.
 // 'mix' trộn các kiểu câu trong một bài, kiểu Duolingo (mặc định).
-const MODES = ['mix', 'meaning', 'card', 'match', 'odd', 'story', 'flash', 'combo'];
+const MODES = ['mix', 'meaning', 'card', 'match', 'story', 'flash', 'combo'];
 const MODE_LABEL = {
   mix: 'Trộn', meaning: 'Chọn nghĩa', card: 'Chọn lá', match: 'Nối lá',
-  odd: 'Tìm lá khác', story: 'Ghép chuyện', flash: 'Lật thẻ', combo: 'Tổ hợp',
+  story: 'Ghép chuyện', flash: 'Lật thẻ', combo: 'Tổ hợp',
+};
+// Lá đại diện cho mỗi cấp trên màn chính.
+const LEVEL_ART = {
+  major: 'the-high-priestess', cups: 'ace-of-cups', wands: 'ace-of-wands',
+  swords: 'ace-of-swords', pentacles: 'ace-of-pentacles',
 };
 const COMBO_SUITS = ['major'];
 const MIX_MATCH = 2; // số vòng nối lá trong bài trộn
 const MIX_COMBO = 2; // số câu tổ hợp trong bài trộn (chỉ cấp có tổ hợp)
-const MIX_ODD = 1; // số câu tìm lá khác trong bài trộn
 const MIX_STORY = 1; // số câu ghép chuyện trong bài trộn
 const MODE_HINT = {
-  mix: 'Mỗi bài trộn nhiều kiểu: chọn nghĩa, chọn lá, nối lá, tìm lá khác, ghép chuyện (và tổ hợp ở Ẩn chính).',
+  mix: 'Mỗi bài trộn nhiều kiểu: chọn nghĩa, chọn lá, nối lá, ghép chuyện (và tổ hợp ở Ẩn chính).',
   meaning: 'Cho tên lá, chọn ý nghĩa đúng.',
   card: 'Cho ý nghĩa, chọn lá đúng.',
   match: 'Mỗi vòng nối 4 lá với 4 ý nghĩa. Nối sai mất 1 tim.',
-  odd: 'Có 4 ý nghĩa: 3 cái cùng một bộ, 1 cái thuộc bộ khác. Tìm ý nghĩa lạc nhóm.',
   story: 'Rút 3 lá theo một cách trải bài, chọn lời giải ghép đúng nghĩa từng lá vào đúng vị trí.',
   flash: 'Xem tên lá, lật thẻ để xem từ khóa và nghĩa, rồi tự đánh giá. Không mất tim, không mở cấp mới.',
   combo: 'Cho 2-3 lá đi cạnh nhau, chọn ý nghĩa của tổ hợp. Sách chỉ có tổ hợp ở cấp Ẩn chính. Không mở cấp mới.',
@@ -81,6 +90,33 @@ function cardImg(card, size) {
   return img;
 }
 
+// Quạt lá bài trang trí (màn chính, màn kết quả).
+function fanView(cards) {
+  const mid = (cards.length - 1) / 2;
+  return el('div', { class: 'fan', 'aria-hidden': 'true' }, cards.map((c, i) => {
+    const img = cardImg(c, 'fan-card');
+    img.setAttribute('style', `--i:${i - mid};--a:${Math.abs(i - mid)}`);
+    return img;
+  }));
+}
+
+// 5 lá cho màn chính, bốc ngẫu nhiên từ các cấp đã mở, giữ nguyên tới lần mở game sau.
+let homeFan = null;
+function homeCards() {
+  homeFan ??= shuffle(state.cards.filter((c) => isUnlocked(c.suit))).slice(0, 5);
+  return homeFan;
+}
+
+const ICON = {
+  lock: 'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3',
+  star: 'M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z',
+};
+function icon(name) {
+  const span = el('span', { class: `icon ${name}`, 'aria-hidden': 'true' });
+  span.innerHTML = `<svg viewBox="0 0 24 24"><path d="${ICON[name]}"/></svg>`;
+  return span;
+}
+
 function heartsView(n) {
   const label = `${n} tim`;
   return el('span', { class: 'hearts', 'aria-label': label, title: label },
@@ -98,7 +134,6 @@ function distinctMates(lead, pool, n) {
   }).slice(0, n);
 }
 
-const oddQ = (lead, pool) => makeOddQuestion(lead, pool, state.cards);
 const storyQ = (lead, pool) =>
   makeStoryQuestion(shuffle([lead, ...distinctMates(lead, pool, 2)]), shuffle(SPREADS)[0]);
 
@@ -119,15 +154,20 @@ function renderHome() {
     else if (comboMode) meta = `${state.combos.length} câu tổ hợp`;
     else if (learned === 0) meta = `${pool.length} lá · Bắt đầu`;
     else meta = `Đã học ${learned}/${pool.length} lá` + (due ? ` · ${due} lá cần ôn` : '');
+    // Cấp đã mở: lá ngửa (lá đầu của bộ). Cấp khóa: lá úp.
     const btn = el('button', {
       class: `level ${done ? 'done' : ''} ${unlocked ? '' : 'locked'}`,
       type: 'button',
+      'aria-label': `${SUIT_LABEL[suit]}: ${meta}`,
     }, [
-      el('span', { class: 'level-num', text: done ? '✓' : unlocked || noCombo ? String(i + 1) : '🔒' }),
-      el('span', { class: 'level-body' }, [
-        el('span', { class: 'level-name', text: SUIT_LABEL[suit] }),
-        el('span', { class: 'level-meta', text: meta }),
+      el('span', { class: 'level-card' }, [
+        unlocked ? cardImg(pool.find((c) => c.id === LEVEL_ART[suit]), 'level-img') : icon(noCombo ? 'star' : 'lock'),
+        done && unlocked ? el('span', { class: 'level-done', text: '✓' }) : '',
       ]),
+      el('span', { class: 'level-name', text: SUIT_LABEL[suit] }),
+      el('span', { class: 'level-meta', text: !unlocked ? (noCombo ? 'Chưa có' : 'Khóa')
+        : comboMode ? `${state.combos.length} câu`
+          : due ? `Ôn ${due} lá` : `${learned}/${pool.length} lá` }),
     ]);
     if (unlocked) btn.addEventListener('click', () => startLesson(suit));
     else btn.disabled = true;
@@ -136,16 +176,16 @@ function renderHome() {
 
   app.replaceChildren(
     el('header', { class: 'home-top' }, [
-      el('h1', { class: 'title', text: 'Học Tarot' }),
-      el('span', { class: 'stats' }, [
-        el('span', { class: 'streak', title: 'Số ngày học liên tiếp', text: `🔥 ${currentStreak(state.progress)}` }),
-        el('span', { class: 'xp', text: `${state.progress.xp} XP` }),
-      ]),
+      el('span', { class: 'streak', title: 'Số ngày học liên tiếp', text: `🔥 ${currentStreak(state.progress)} ngày` }),
+      el('span', { class: 'xp', text: `${state.progress.xp} XP` }),
     ]),
+    fanView(homeCards()),
+    el('h1', { class: 'title', text: 'Học Tarot' }),
     modeSwitch(),
     el('p', { class: 'mode-hint', text: MODE_HINT[currentMode()] }),
-    el('p', { class: 'prompt', text: 'Chọn cấp độ. Hoàn thành một bài của cấp này để mở cấp sau (Lật thẻ và Tổ hợp không tính).' }),
+    el('h2', { class: 'levels-title', text: 'Chọn bộ bài để bắt đầu' }),
     list,
+    el('p', { class: 'home-note', text: 'Hoàn thành một bài của bộ này để mở bộ tiếp theo (Lật thẻ và Tổ hợp không tính).' }),
   );
 }
 
@@ -158,13 +198,12 @@ function modeSwitch() {
       type: 'button',
       role: 'radio',
       'aria-checked': String(m === current),
-      text: MODE_LABEL[m],
       onclick: () => {
         state.progress.mode = m;
         saveProgress(state.progress);
         renderHome();
       },
-    })));
+    }, [cardImg(state.cards.find((c) => c.id === MODE_ART[m]), 'mode-img'), el('span', { text: MODE_LABEL[m] })])));
 }
 
 // ---------- Bài học ----------
@@ -189,7 +228,6 @@ function startLesson(suit) {
     const make = {
       meaning: makeQuestion,
       card: (card) => makeReverseQuestion(card, pool),
-      odd: (card) => oddQ(card, pool),
       story: (card) => storyQ(card, pool),
       flash: (card) => ({ type: 'flash', card }),
     }[mode];
@@ -208,7 +246,7 @@ function startLesson(suit) {
 }
 
 // Bài trộn: câu đầu luôn là "Chọn nghĩa" (dễ vào bài), sau đó xen kẽ ngẫu nhiên
-// chọn nghĩa / chọn lá, MIX_MATCH vòng nối lá, MIX_ODD câu tìm lá khác, MIX_STORY câu ghép chuyện
+// chọn nghĩa / chọn lá, MIX_MATCH vòng nối lá, MIX_STORY câu ghép chuyện
 // và (nếu có) MIX_COMBO câu tổ hợp. Hai câu lớn (nối lá/tổ hợp/ghép chuyện) không đứng liền nhau khi xếp được.
 function makeMixLesson(suit, pool) {
   const combos = COMBO_SUITS.includes(suit) ? shuffle(state.combos).slice(0, MIX_COMBO) : [];
@@ -218,11 +256,10 @@ function makeMixLesson(suit, pool) {
   const leads = cards.slice();
   const matches = leads.splice(0, MIX_MATCH)
     .map((lead) => ({ type: 'match', cards: [lead, ...distinctMates(lead, pool, MATCH_SIZE - 1)] }));
-  const odds = leads.splice(0, MIX_ODD).map((lead) => oddQ(lead, pool));
   const stories = leads.splice(0, MIX_STORY).map((lead) => storyQ(lead, pool));
   const singles = leads.map(single);
   const first = makeQuestion(singles.shift().card);
-  const rest = [...singles, ...matches, ...odds, ...stories,
+  const rest = [...singles, ...matches, ...stories,
     ...combos.map((item) => makeComboQuestion(item, state.combos))];
   const big = (q) => q.type === 'match' || q.type === 'combo' || q.type === 'story';
   let order = shuffle(rest);
@@ -242,19 +279,23 @@ function lessonTop(withHearts) {
 
 function renderQuestion() {
   const q = state.lesson[state.index];
+  scrollTo(0, 0);
   if (q.type === 'flash') return renderFlash(q);
   if (q.type === 'match') return renderMatch(q);
   state.answered = false;
   const total = state.lesson.length;
 
-  const options = el('div', { class: `options ${q.type === 'story' ? 'story-options' : ''}` });
+  const options = el('div', { class: `options ${q.type === 'story' ? 'story-options' : q.type === 'card' ? 'card-options' : ''}` });
   q.options.forEach((opt) => {
     // Ghép chuyện: mỗi vị trí một dòng, nhãn vị trí tô vàng.
     const btn = opt.parts
       ? el('button', { class: 'option', type: 'button', 'aria-label': opt.text },
         opt.parts.map((m, i) => el('span', { class: 'story-line' }, [
           el('span', { class: 'story-label', text: `${q.spread.positions[i]}: ` }), m])))
-      : el('button', { class: 'option', type: 'button', text: opt.text });
+      : opt.card
+        ? el('button', { class: 'option card-option', type: 'button' }, [
+          cardImg(opt.card, 'pick'), el('span', { text: opt.text })])
+        : el('button', { class: 'option', type: 'button', text: opt.text });
     btn.addEventListener('click', () => answer(btn, opt, options));
     options.append(btn);
   });
@@ -281,8 +322,9 @@ function renderMatch(q) {
     const btn = el('button', {
       class: `tile ${side}`,
       type: 'button',
-      text: side === 'name' ? cardName(card) : card.meaning_short,
-    });
+    }, side === 'name'
+      ? [cardImg(card, 'tile-img'), el('span', { text: cardName(card) })]
+      : card.meaning_short);
     btn.addEventListener('click', () => pick(side, card.id, btn));
     return btn;
   };
@@ -376,8 +418,13 @@ function renderFlash(q) {
 
   const flip = () => {
     face.replaceWith(el('div', { class: 'card-face flash-back' }, [
-      el('span', { class: 'suit', text: SUIT_LABEL[card.suit] }),
-      el('h1', { class: 'card-name small', text: cardName(card) }),
+      el('div', { class: 'flash-head' }, [
+        cardImg(card, 'small'),
+        el('div', {}, [
+          el('span', { class: 'suit', text: SUIT_LABEL[card.suit] }),
+          el('h1', { class: 'card-name', text: cardName(card) }),
+        ]),
+      ]),
       flashSide('Chiều xuôi', card, 'upright'),
       flashSide('Chiều ngược', card, 'reversed'),
     ]));
@@ -420,19 +467,18 @@ function questionHead(q, counter) {
     return [
       el('p', { class: 'prompt', text: `${counter}: các lá này đi cạnh nhau nói lên điều gì?` }),
       el('div', { class: 'card-face combo-face' }, [
-        el('div', { class: 'combo-imgs' },
-          [item.card, ...item.with_cards].map((id) => cardImg(byId(id), 'small'))),
+        el('div', { class: 'combo-imgs' }, [
+          ...[item.card, ...item.with_cards].map((id) => cardImg(byId(id), 'small')),
+          // "Nhiều lá một bộ": xếp chồng ba lá đầu của bộ đó.
+          ...item.with_suits.map((s) => el('div', { class: 'combo-stack' },
+            state.cards.filter((c) => c.suit === s).slice(0, 3).map((c) => cardImg(c, 'small')))),
+        ]),
         el('span', { class: 'suit', text: 'Tổ hợp' }),
         comboPart(cardName(byId(item.card)), 'main'),
         el('span', { class: 'combo-plus', 'aria-hidden': 'true', text: '+' }),
         comboPart(withText),
         item.context ? el('p', { class: 'combo-context', text: item.context }) : '',
       ]),
-    ];
-  }
-  if (q.type === 'odd') {
-    return [
-      el('p', { class: 'prompt', text: `${counter}: ba ý nghĩa cùng một bộ, ý nghĩa nào khác nhóm?` }),
     ];
   }
   if (q.type === 'story') {
@@ -451,10 +497,7 @@ function questionHead(q, counter) {
   if (q.type === 'card') {
     return [
       el('p', { class: 'prompt', text: `${counter}: lá nào mang ý nghĩa này (chiều xuôi)?` }),
-      el('div', { class: 'card-face' }, [
-        el('span', { class: 'suit', text: SUIT_LABEL[q.card.suit] }),
-        el('h1', { class: 'card-meaning', text: q.card.meaning_short }),
-      ]),
+      el('h1', { class: 'card-meaning', text: q.card.meaning_short }),
     ];
   }
   return [
@@ -478,7 +521,6 @@ function answer(btn, opt, optionsBox) {
     saveProgress(p);
   }
   // Ghép chuyện: lá nào bị đặt sai nghĩa trong lời giải đã chọn thì ghi "sai", còn lại ghi "đúng".
-  // Tìm lá khác hỏi về bộ chứ không về nghĩa từng lá nên không ghi lịch ôn.
   if (q.type === 'story') {
     q.cards.forEach((c, i) => { p.srs[c.id] = review(p.srs[c.id], opt.parts[i] === c.meaning_short); });
     saveProgress(p);
@@ -494,8 +536,6 @@ function answer(btn, opt, optionsBox) {
   [...optionsBox.children].forEach((b, i) => {
     b.disabled = true;
     if (q.options[i].correct) b.classList.add('correct');
-    // Tìm lá khác: hiện tên lá dưới mỗi ý nghĩa để người chơi thấy bộ của từng cái.
-    if (q.type === 'odd') b.append(el('span', { class: 'option-card', text: cardName(q.options[i].card) }));
   });
   if (!opt.correct) btn.classList.add('wrong');
 
@@ -503,14 +543,11 @@ function answer(btn, opt, optionsBox) {
   fb.className = `feedback show ${opt.correct ? 'good' : 'bad'}`;
   fb.replaceChildren(
     el('p', { class: 'verdict', text: opt.correct ? `Chính xác! +${XP_PER_CORRECT} XP` : 'Chưa đúng' }),
-    q.type === 'odd'
-      ? el('p', { class: 'answer', text: `Ba ý nghĩa kia thuộc bộ ${SUIT_LABEL[q.group[0].suit]}; `
-        + `ý nghĩa khác nhóm thuộc bộ ${SUIT_LABEL[q.odd.suit]}: ${cardName(q.odd)}.` })
-      : opt.correct ? ''
-        : q.type === 'story'
-          ? el('p', { class: 'answer', text: `Ghép sai ở: ${q.spread.positions
-            .filter((_, i) => opt.parts[i] !== q.cards[i].meaning_short).join(', ')}. Đáp án đúng tô xanh ở trên.` })
-          : el('p', { class: 'answer', text: `Đáp án: ${q.answer}` }),
+    opt.correct ? ''
+      : q.type === 'story'
+        ? el('p', { class: 'answer', text: `Ghép sai ở: ${q.spread.positions
+          .filter((_, i) => opt.parts[i] !== q.cards[i].meaning_short).join(', ')}. Đáp án đúng tô xanh ở trên.` })
+        : el('p', { class: 'answer', text: `Đáp án: ${q.answer}` }),
     q.type === 'combo' && q.item.source
       ? el('p', { class: 'combo-source', text: `Theo sách: ${q.item.source}` })
       : '',
@@ -529,6 +566,15 @@ function quitLesson() {
   if (confirm('Thoát bài học? Bài này sẽ không được tính XP.')) renderHome();
 }
 
+// Tối đa 5 lá khác nhau đã gặp trong bài, để xòe quạt ở màn kết quả.
+function lessonCards() {
+  const seen = new Map();
+  for (const q of state.lesson) {
+    for (const c of q.cards ?? (q.card ? [q.card] : [state.cards.find((x) => x.id === q.item.card)])) seen.set(c.id, c);
+  }
+  return [...seen.values()].slice(0, 5);
+}
+
 function finishLesson() {
   const p = state.progress;
   const isFlash = state.mode === 'flash';
@@ -545,6 +591,7 @@ function finishLesson() {
   const total = state.lesson.length;
   app.replaceChildren(
     el('section', { class: 'result' }, [
+      fanView(lessonCards()),
       el('h1', { text: 'Hoàn thành bài học!' }),
       el('p', { class: 'score', text: isFlash
         ? `Đã nhớ ${state.score}/${total} lá · +${state.xpGained} XP`
@@ -564,6 +611,7 @@ function finishLesson() {
 function renderOutOfHearts() {
   app.replaceChildren(
     el('section', { class: 'result' }, [
+      fanView(lessonCards()),
       el('h1', { text: 'Hết tim rồi' }),
       heartsView(0),
       el('p', { class: 'score', text: state.mode === 'match'
