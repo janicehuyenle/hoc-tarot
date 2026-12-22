@@ -180,7 +180,7 @@ function renderHome() {
       el('span', { class: 'xp', text: `${state.progress.xp} XP` }),
     ]),
     fanView(homeCards()),
-    el('h1', { class: 'title', text: 'Học Tarot' }),
+    el('h1', { class: 'title', text: 'Tarocat' }),
     modeSwitch(),
     el('p', { class: 'mode-hint', text: MODE_HINT[currentMode()] }),
     el('h2', { class: 'levels-title', text: 'Chọn bộ bài để bắt đầu' }),
