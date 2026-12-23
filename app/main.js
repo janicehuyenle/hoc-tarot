@@ -460,15 +460,30 @@ function dailyDeck() {
 
 function dailyResult(draw, label) {
   const { card, reversed } = draw;
+  const dir = reversed ? 'reversed' : 'upright';
   return [
     el('div', { class: 'card-face daily-face' }, [
       dailyImg(draw, 'big'),
       el('span', { class: 'suit', text: `${t('suit')[card.suit]} · ${dirLabel(reversed)}` }),
       el('h2', { class: 'card-name', text: cardName(card) }),
     ]),
-    el('div', { class: 'daily-meaning' },
-      flashSide(label, card, reversed ? 'reversed' : 'upright')),
+    dailyReading(label, state.daily[card.id], dir),
+    el('div', { class: 'daily-meaning' }, flashSide(t('dailyBook'), card, dir)),
   ];
+}
+
+// Lời diễn giải soạn sẵn (data/daily.json), câu tự hỏi buổi tối và danh ngôn (data/quotes.json).
+function dailyReading(label, { quote, ...sides }, dir) {
+  const { text, ask } = sides[dir];
+  return el('section', { class: 'daily-reading' }, [
+    el('h2', { text: label }),
+    el('p', { class: 'daily-text', text }),
+    el('p', { class: 'daily-ask' }, [el('span', { text: t('dailyAsk') }), el('em', { text: ask })]),
+    el('figure', { class: 'daily-quote' }, [
+      el('blockquote', { text: quote.text }),
+      el('figcaption', { text: quote.source }),
+    ]),
+  ]);
 }
 
 // ---------- Bài học ----------

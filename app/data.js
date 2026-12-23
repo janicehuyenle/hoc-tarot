@@ -10,16 +10,17 @@ async function loadJson(url) {
 
 // Đọc cả hai ngôn ngữ một lần; đổi ngôn ngữ thì gọi localize() lại, không tải thêm.
 export async function loadData() {
-  const [cards, cardsEn, questions, combos, combosEn, themes] = await Promise.all([
+  const [cards, cardsEn, questions, combos, combosEn, themes, daily, quotes] = await Promise.all([
     'data/cards.json', 'data/cards_en.json',
     'data/combo_questions.json', 'data/combos.json', 'data/combos_en.json',
-    'data/themes.json',
+    'data/themes.json', 'data/daily.json', 'data/quotes.json',
   ].map(loadJson));
-  return { cards, cardsEn, questions, combos, combosEn, themes };
+  return { cards, cardsEn, questions, combos, combosEn, themes, daily, quotes };
 }
 
-// Trả { cards, combos, themes } theo ngôn ngữ đang chọn.
+// Trả { cards, combos, themes, daily } theo ngôn ngữ đang chọn.
 // themes: { love | work: { <id lá>: { text, groups } } }, nghĩa xuôi theo chủ đề (40 lá, soạn tay từ data/theme_texts.json).
+// daily: { <id lá>: { upright | reversed: { text, ask }, quote: { text, source } } }, lời diễn giải và danh ngôn của Lá bài hôm nay.
 // combos: câu hỏi tổ hợp (soạn tay, rút gọn từ data/combos.json) kèm đoạn gốc để giải thích.
 export function localize(raw) {
   const en = getLang() === 'en';
@@ -32,6 +33,11 @@ export function localize(raw) {
     }),
     themes: Object.fromEntries(Object.entries(raw.themes).map(([theme, byCard]) => [theme,
       Object.fromEntries(Object.entries(byCard).map(([id, m]) => [id, { text: en ? m.en : m.vi, groups: m.groups }]))])),
+    daily: Object.fromEntries(Object.entries(raw.daily).map(([id, d]) => {
+      const lang = getLang();
+      const q = raw.quotes[id];
+      return [id, { upright: d.upright[lang], reversed: d.reversed[lang], quote: { text: q[lang], source: q[`source_${lang}`] } }];
+    })),
   };
 }
 

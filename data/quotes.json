@@ -1,0 +1,548 @@
+{
+ "the-fool": {
+  "vi": "Hành trình ngàn dặm bắt đầu từ một bước chân.",
+  "en": "The journey of a thousand li commenced with a single step.",
+  "source_vi": "Lão Tử, Đạo Đức Kinh, chương 64",
+  "source_en": "Lao Tzu, Tao Te Ching (tr. Legge), ch. 64",
+  "ly_do": "Khởi đầu, dám bước đi"
+ },
+ "the-magician": {
+  "vi": "Thiện căn ở tại lòng ta,\nChữ tâm kia mới bằng ba chữ tài.",
+  "en": "The root of goodness lies within our hearts; one heart outweighs three talents.",
+  "source_vi": "Nguyễn Du, Truyện Kiều",
+  "source_en": "Nguyễn Du, The Tale of Kiều",
+  "ly_do": "Có tài thì cần có tâm; hợp cả chiều ngược (thao túng)"
+ },
+ "the-high-priestess": {
+  "vi": "Trái tim có những lý lẽ mà lý trí không biết đến.",
+  "en": "The heart has its reasons, which reason does not know.",
+  "source_vi": "Blaise Pascal, Suy tưởng",
+  "source_en": "Blaise Pascal, Thoughts",
+  "ly_do": "Trực giác, tiềm thức"
+ },
+ "the-empress": {
+  "vi": "Nơi ta chăm một đóa hồng, cây gai chẳng thể mọc lên.",
+  "en": "Where you tend a rose, my lad, a thistle cannot grow.",
+  "source_vi": "Frances Hodgson Burnett, Khu vườn bí mật",
+  "source_en": "Frances Hodgson Burnett, The Secret Garden",
+  "ly_do": "Nuôi dưỡng, tự nhiên, sung túc"
+ },
+ "the-emperor": {
+  "vi": "Người lấy đức mà trị thì như sao Bắc Đẩu, đứng yên một chỗ mà các sao khác chầu về.",
+  "en": "He who exercises government by means of his virtue may be compared to the north polar star, which keeps its place and all the stars turn towards it.",
+  "source_vi": "Khổng Tử, Luận Ngữ, thiên 2",
+  "source_en": "Confucius, Analects (tr. Legge), Book 2",
+  "ly_do": "Lãnh đạo bằng nền tảng, không bằng áp đặt"
+ },
+ "the-hierophant": {
+  "vi": "Ôn điều cũ mà biết thêm điều mới thì có thể làm thầy người khác.",
+  "en": "If a man keeps cherishing his old knowledge, so as continually to be acquiring new, he may be a teacher of others.",
+  "source_vi": "Khổng Tử, Luận Ngữ, thiên 2",
+  "source_en": "Confucius, Analects (tr. Legge), Book 2",
+  "ly_do": "Truyền thống, học đạo"
+ },
+ "the-lovers": {
+  "vi": "Linh hồn được làm từ gì đi nữa, thì của anh ấy và của tôi vẫn là một.",
+  "en": "Whatever our souls are made of, his and mine are the same.",
+  "source_vi": "Emily Brontë, Đồi gió hú",
+  "source_en": "Emily Brontë, Wuthering Heights",
+  "ly_do": "Tình yêu, hòa hợp"
+ },
+ "the-chariot": {
+  "vi": "Thắng được người là mạnh; thắng được chính mình mới là hùng.",
+  "en": "He who overcomes others is strong; he who overcomes himself is mighty.",
+  "source_vi": "Lão Tử, Đạo Đức Kinh, chương 33",
+  "source_en": "Lao Tzu, Tao Te Ching (tr. Legge), ch. 33",
+  "ly_do": "Ý chí, tự kiểm soát"
+ },
+ "strength": {
+  "vi": "Thứ mềm mại nhất trong thiên hạ thắng được thứ cứng rắn nhất.",
+  "en": "The softest thing in the world dashes against and overcomes the hardest.",
+  "source_vi": "Lão Tử, Đạo Đức Kinh, chương 43",
+  "source_en": "Lao Tzu, Tao Te Ching (tr. Legge), ch. 43",
+  "ly_do": "Sức mạnh dịu dàng, kiên nhẫn"
+ },
+ "the-hermit": {
+  "vi": "Không nơi nào con người lui về được yên tĩnh và thảnh thơi hơn là tâm hồn của chính mình.",
+  "en": "Nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul.",
+  "source_vi": "Marcus Aurelius, Suy tưởng, quyển 4",
+  "source_en": "Marcus Aurelius, Meditations (tr. Long), Book 4",
+  "ly_do": "Xem xét nội tâm"
+ },
+ "wheel-of-fortune": {
+  "vi": "Mọi sự đều có mùa, mọi việc dưới bầu trời đều có lúc.",
+  "en": "To every thing there is a season, and a time to every purpose under the heaven.",
+  "source_vi": "Kinh Thánh, Truyền Đạo 3:1",
+  "source_en": "The Bible (KJV), Ecclesiastes 3:1",
+  "ly_do": "Chu kỳ, bước ngoặt"
+ },
+ "justice": {
+  "vi": "Nói hay làm với tâm trong sạch, hạnh phúc sẽ theo ta như bóng không rời hình.",
+  "en": "If a man speaks or acts with a pure thought, happiness follows him, like a shadow that never leaves him.",
+  "source_vi": "Kinh Pháp Cú, câu 2",
+  "source_en": "Dhammapada (tr. Müller), verse 2",
+  "ly_do": "Nhân quả, ngay thẳng"
+ },
+ "the-hanged-man": {
+  "vi": "Ai làm nước đục hóa trong được? Cứ để yên, nước sẽ dần dần trong lại.",
+  "en": "Who can make the muddy water clear? Let it be still, and it will gradually become clear.",
+  "source_vi": "Lão Tử, Đạo Đức Kinh, chương 15",
+  "source_en": "Lao Tzu, Tao Te Ching (tr. Legge), ch. 15",
+  "ly_do": "Trì hoãn, buông lỏng"
+ },
+ "death": {
+  "vi": "Hạt lúa gieo xuống đất, có chết đi mới sinh được nhiều bông hạt.",
+  "en": "Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit.",
+  "source_vi": "Kinh Thánh, Giăng 12:24",
+  "source_en": "The Bible (KJV), John 12:24",
+  "ly_do": "Kết thúc để bắt đầu"
+ },
+ "temperance": {
+  "vi": "Thái quá cũng sai như bất cập.",
+  "en": "To go beyond is as wrong as to fall short.",
+  "source_vi": "Khổng Tử, Luận Ngữ, thiên 11",
+  "source_en": "Confucius, Analects (tr. Legge), Book 11",
+  "ly_do": "Cân bằng, điều độ"
+ },
+ "the-devil": {
+  "vi": "Con người sinh ra tự do, vậy mà đâu đâu cũng thấy họ mang xiềng xích.",
+  "en": "Man is born free; and everywhere he is in chains.",
+  "source_vi": "Jean-Jacques Rousseau, Khế ước xã hội",
+  "source_en": "Jean-Jacques Rousseau, The Social Contract (tr. Cole)",
+  "ly_do": "Lệ thuộc; chiều ngược là tháo xiềng"
+ },
+ "the-tower": {
+  "vi": "Nhà sụp, và sụp đổ tan tành.",
+  "en": "And it fell: and great was the fall of it.",
+  "source_vi": "Kinh Thánh, Ma-thi-ơ 7:27",
+  "source_en": "The Bible (KJV), Matthew 7:27",
+  "ly_do": "Đổ vỡ nền móng yếu"
+ },
+ "the-star": {
+  "vi": "Mọi sự khôn ngoan của con người gói trong mấy chữ: “Hãy chờ đợi và hy vọng.”",
+  "en": "All human wisdom is contained in these two words: “Wait and hope.”",
+  "source_vi": "Alexandre Dumas, Bá tước Monte Cristo",
+  "source_en": "Alexandre Dumas, The Count of Monte Cristo",
+  "ly_do": "Hy vọng, bình yên"
+ },
+ "the-moon": {
+  "vi": "Trong đêm, khi tưởng tượng ra nỗi sợ, một bụi cây dễ hóa thành con gấu biết bao!",
+  "en": "Or in the night, imagining some fear, how easy is a bush supposed a bear!",
+  "source_vi": "William Shakespeare, Giấc mộng đêm hè",
+  "source_en": "William Shakespeare, A Midsummer Night’s Dream",
+  "ly_do": "Ảo tưởng, lo sợ"
+ },
+ "the-sun": {
+  "vi": "Trời còn để có hôm nay,\nTan sương đầu ngõ, vén mây giữa trời.",
+  "en": "Heaven has granted us this day: mist lifts from the lane, clouds part in the sky.",
+  "source_vi": "Nguyễn Du, Truyện Kiều",
+  "source_en": "Nguyễn Du, The Tale of Kiều",
+  "ly_do": "Niềm vui, ánh sáng trở lại"
+ },
+ "judgement": {
+  "vi": "Đã chết mà nay sống lại, đã mất mà nay tìm thấy.",
+  "en": "Was dead, and is alive again; he was lost, and is found.",
+  "source_vi": "Kinh Thánh, Lu-ca 15:24",
+  "source_en": "The Bible (KJV), Luke 15:24",
+  "ly_do": "Tái sinh, xá tội"
+ },
+ "the-world": {
+  "vi": "Tôi là một phần của tất cả những gì tôi từng gặp.",
+  "en": "I am a part of all that I have met.",
+  "source_vi": "Alfred Tennyson, bài thơ Ulysses",
+  "source_en": "Alfred Tennyson, Ulysses",
+  "ly_do": "Hợp nhất, hành trình trọn vẹn"
+ },
+ "ace-of-cups": {
+  "vi": "Lòng em rộng mênh mông như biển, tình em cũng sâu như biển.",
+  "en": "My bounty is as boundless as the sea, my love as deep.",
+  "source_vi": "William Shakespeare, Romeo và Juliet",
+  "source_en": "William Shakespeare, Romeo and Juliet",
+  "ly_do": "Tình yêu dâng tràn"
+ },
+ "two-of-cups": {
+  "vi": "Hãy để có những khoảng trống trong sự gần gũi của hai người.",
+  "en": "Let there be spaces in your togetherness.",
+  "source_vi": "Kahlil Gibran, Nhà tiên tri",
+  "source_en": "Kahlil Gibran, The Prophet",
+  "ly_do": "Gắn kết mà vẫn cân bằng"
+ },
+ "three-of-cups": {
+  "vi": "Có bạn từ phương xa đến, chẳng vui lắm sao?",
+  "en": "Is it not delightful to have friends coming from distant quarters?",
+  "source_vi": "Khổng Tử, Luận Ngữ, thiên 1",
+  "source_en": "Confucius, Analects (tr. Legge), Book 1",
+  "ly_do": "Tình bạn, ăn mừng"
+ },
+ "four-of-cups": {
+  "vi": "Chỉ ngày nào ta thức tỉnh đón lấy, ngày ấy mới thật sự rạng.",
+  "en": "Only that day dawns to which we are awake.",
+  "source_vi": "Henry David Thoreau, Walden",
+  "source_en": "Henry David Thoreau, Walden",
+  "ly_do": "Thờ ơ, bỏ lỡ cơ hội"
+ },
+ "five-of-cups": {
+  "vi": "Điều đã qua và không thể cứu vãn thì cũng nên thôi đau buồn.",
+  "en": "What’s gone and what’s past help should be past grief.",
+  "source_vi": "William Shakespeare, Câu chuyện mùa đông",
+  "source_en": "William Shakespeare, The Winter’s Tale",
+  "ly_do": "Mất mát, rồi chấp nhận"
+ },
+ "six-of-cups": {
+  "vi": "Quay về ngày hôm qua cũng vô ích, vì khi ấy tôi là một người khác.",
+  "en": "It’s no use going back to yesterday, because I was a different person then.",
+  "source_vi": "Lewis Carroll, Alice ở xứ sở thần tiên",
+  "source_en": "Lewis Carroll, Alice’s Adventures in Wonderland",
+  "ly_do": "Ký ức; đừng mắc kẹt ở quá khứ"
+ },
+ "seven-of-cups": {
+  "vi": "Nếu bạn đã xây lâu đài trên không, công sức ấy không uổng. Giờ hãy đặt nền móng bên dưới.",
+  "en": "If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.",
+  "source_vi": "Henry David Thoreau, Walden",
+  "source_en": "Henry David Thoreau, Walden",
+  "ly_do": "Mơ mộng cần nền móng"
+ },
+ "eight-of-cups": {
+  "vi": "Tôi vào rừng vì muốn sống có chủ đích.",
+  "en": "I went to the woods because I wished to live deliberately.",
+  "source_vi": "Henry David Thoreau, Walden",
+  "source_en": "Henry David Thoreau, Walden",
+  "ly_do": "Rời đi để tìm ý nghĩa"
+ },
+ "nine-of-cups": {
+  "vi": "Người biết đủ là người giàu.",
+  "en": "He who is satisfied with his lot is rich.",
+  "source_vi": "Lão Tử, Đạo Đức Kinh, chương 33",
+  "source_en": "Lao Tzu, Tao Te Ching (tr. Legge), ch. 33",
+  "ly_do": "Hài lòng; chiều ngược là tham lam"
+ },
+ "ten-of-cups": {
+  "vi": "Mọi gia đình hạnh phúc đều giống nhau; mỗi gia đình bất hạnh lại bất hạnh theo cách riêng.",
+  "en": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+  "source_vi": "Lev Tolstoy, Anna Karenina",
+  "source_en": "Leo Tolstoy, Anna Karenina (tr. Garnett)",
+  "ly_do": "Hạnh phúc gia đình, đúng cả hai chiều"
+ },
+ "page-of-cups": {
+  "vi": "Thật thích khi những điều mình tưởng tượng thành sự thật, phải không?",
+  "en": "It’s delightful when your imaginations come true, isn’t it?",
+  "source_vi": "L. M. Montgomery, Anne tóc đỏ dưới chái nhà xanh",
+  "source_en": "L. M. Montgomery, Anne of Green Gables",
+  "ly_do": "Sáng tạo, tin vui bất ngờ"
+ },
+ "knight-of-cups": {
+  "vi": "Trí tưởng tượng của một cô gái nhanh lắm: từ mến mộ nhảy sang yêu, từ yêu nhảy sang cưới, chỉ trong chốc lát.",
+  "en": "A lady’s imagination is very rapid; it jumps from admiration to love, from love to matrimony in a moment.",
+  "source_vi": "Jane Austen, Kiêu hãnh và định kiến",
+  "source_en": "Jane Austen, Pride and Prejudice",
+  "ly_do": "Lãng mạn, dễ mơ mộng"
+ },
+ "queen-of-cups": {
+  "vi": "Lòng nhân từ không thể ép buộc; nó rơi xuống như mưa lành từ trời.",
+  "en": "The quality of mercy is not strain’d, it droppeth as the gentle rain from heaven.",
+  "source_vi": "William Shakespeare, Người lái buôn thành Venice",
+  "source_en": "William Shakespeare, The Merchant of Venice",
+  "ly_do": "Từ bi, dịu dàng"
+ },
+ "king-of-cups": {
+  "vi": "Người chậm giận hơn người dũng mãnh.",
+  "en": "He that is slow to anger is better than the mighty.",
+  "source_vi": "Kinh Thánh, Châm Ngôn 16:32",
+  "source_en": "The Bible (KJV), Proverbs 16:32",
+  "ly_do": "Làm chủ cảm xúc"
+ },
+ "ace-of-wands": {
+  "vi": "Phải còn hỗn mang trong mình mới sinh ra được một ngôi sao nhảy múa.",
+  "en": "One must still have chaos in one, to give birth to a dancing star.",
+  "source_vi": "Friedrich Nietzsche, Zarathustra đã nói như thế",
+  "source_en": "Friedrich Nietzsche, Thus Spake Zarathustra",
+  "ly_do": "Cảm hứng, sáng tạo"
+ },
+ "two-of-wands": {
+  "vi": "“Tôi nên đi đường nào?” – “Còn tùy cô muốn đến đâu.”",
+  "en": "“Which way ought I to go from here?” “That depends a good deal on where you want to get to.”",
+  "source_vi": "Lewis Carroll, Alice ở xứ sở thần tiên",
+  "source_en": "Lewis Carroll, Alice’s Adventures in Wonderland",
+  "ly_do": "Kế hoạch, quyết định"
+ },
+ "three-of-wands": {
+  "vi": "Người không lo xa, ắt có buồn gần.",
+  "en": "If a man take no thought about what is distant, he will find sorrow near at hand.",
+  "source_vi": "Khổng Tử, Luận Ngữ, thiên 15",
+  "source_en": "Confucius, Analects (tr. Legge), Book 15",
+  "ly_do": "Tầm nhìn xa"
+ },
+ "four-of-wands": {
+  "vi": "Không nơi đâu bằng nhà mình.",
+  "en": "There is no place like home.",
+  "source_vi": "L. Frank Baum, Phù thủy xứ Oz",
+  "source_en": "L. Frank Baum, The Wonderful Wizard of Oz",
+  "ly_do": "Gia đình, sum vầy"
+ },
+ "five-of-wands": {
+  "vi": "Không đánh mà khuất phục được đối phương mới là giỏi nhất.",
+  "en": "Supreme excellence consists in breaking the enemy’s resistance without fighting.",
+  "source_vi": "Tôn Tử, Binh pháp",
+  "source_en": "Sun Tzu, The Art of War (tr. Giles)",
+  "ly_do": "Xung đột, cạnh tranh"
+ },
+ "six-of-wands": {
+  "vi": "Có người sinh ra đã vĩ đại, có người đạt được sự vĩ đại, có người được trao cho sự vĩ đại.",
+  "en": "Some are born great, some achieve greatness, and some have greatness thrust upon ’em.",
+  "source_vi": "William Shakespeare, Đêm thứ mười hai",
+  "source_en": "William Shakespeare, Twelfth Night",
+  "ly_do": "Chiến thắng, được công nhận"
+ },
+ "seven-of-wands": {
+  "vi": "Tôi không biết hết những gì đang tới, nhưng dù là gì, tôi cũng sẽ cười mà đón lấy.",
+  "en": "I know not all that may be coming, but be it what it will, I’ll go to it laughing.",
+  "source_vi": "Herman Melville, Moby-Dick",
+  "source_en": "Herman Melville, Moby-Dick",
+  "ly_do": "Đứng vững trước thách thức"
+ },
+ "eight-of-wands": {
+  "vi": "Việc đời có con nước lên; đón đúng lúc triều dâng, nó đưa ta đến vận may.",
+  "en": "There is a tide in the affairs of men, which, taken at the flood, leads on to fortune.",
+  "source_vi": "William Shakespeare, Julius Caesar",
+  "source_en": "William Shakespeare, Julius Caesar",
+  "ly_do": "Tốc độ, chớp thời cơ"
+ },
+ "nine-of-wands": {
+  "vi": "Tôi không sợ bão, vì tôi đang học cách lái con thuyền của mình.",
+  "en": "I’m not afraid of storms, for I’m learning how to sail my ship.",
+  "source_vi": "Louisa May Alcott, Những người phụ nữ bé nhỏ",
+  "source_en": "Louisa May Alcott, Little Women",
+  "ly_do": "Kiên trì, phục hồi"
+ },
+ "ten-of-wands": {
+  "vi": "Khó nhọc ngày nào, đủ cho ngày ấy.",
+  "en": "Sufficient unto the day is the evil thereof.",
+  "source_vi": "Kinh Thánh, Ma-thi-ơ 6:34",
+  "source_en": "The Bible (KJV), Matthew 6:34",
+  "ly_do": "Bớt gánh nặng"
+ },
+ "page-of-wands": {
+  "vi": "Rẽ phải ở ngã thứ hai, rồi cứ thẳng tiến đến sáng.",
+  "en": "Second to the right, and straight on till morning.",
+  "source_vi": "J. M. Barrie, Peter Pan",
+  "source_en": "J. M. Barrie, Peter and Wendy",
+  "ly_do": "Khám phá, phiêu lưu"
+ },
+ "knight-of-wands": {
+  "vi": "Khôn ngoan và chậm rãi thôi; kẻ chạy nhanh dễ vấp.",
+  "en": "Wisely and slow; they stumble that run fast.",
+  "source_vi": "William Shakespeare, Romeo và Juliet",
+  "source_en": "William Shakespeare, Romeo and Juliet",
+  "ly_do": "Nhắc sự bốc đồng"
+ },
+ "queen-of-wands": {
+  "vi": "Có một ngôi sao đã nhảy múa, và tôi ra đời dưới ngôi sao ấy.",
+  "en": "There was a star danced, and under that was I born.",
+  "source_vi": "William Shakespeare, Có gì đâu mà rộn",
+  "source_en": "William Shakespeare, Much Ado About Nothing",
+  "ly_do": "Rạng rỡ, sống động"
+ },
+ "king-of-wands": {
+  "vi": "Thân mình ngay chính thì không ra lệnh, việc vẫn chạy.",
+  "en": "When a prince’s personal conduct is correct, his government is effective without the issuing of orders.",
+  "source_vi": "Khổng Tử, Luận Ngữ, thiên 13",
+  "source_en": "Confucius, Analects (tr. Legge), Book 13",
+  "ly_do": "Lãnh đạo bằng danh dự"
+ },
+ "ace-of-swords": {
+  "vi": "Sự thật sẽ giải phóng các bạn.",
+  "en": "The truth shall make you free.",
+  "source_vi": "Kinh Thánh, Giăng 8:32",
+  "source_en": "The Bible (KJV), John 8:32",
+  "ly_do": "Đột phá, sáng tỏ"
+ },
+ "two-of-swords": {
+  "vi": "Tồn tại hay không tồn tại, đó là câu hỏi.",
+  "en": "To be, or not to be, that is the question.",
+  "source_vi": "William Shakespeare, Hamlet",
+  "source_en": "William Shakespeare, Hamlet",
+  "ly_do": "Lưỡng lự, bế tắc"
+ },
+ "three-of-swords": {
+  "vi": "Hãy cho nỗi buồn cất thành lời; nỗi đau không nói ra sẽ thì thầm vào trái tim trĩu nặng và làm nó vỡ tan.",
+  "en": "Give sorrow words; the grief that does not speak whispers the o’er-fraught heart, and bids it break.",
+  "source_vi": "William Shakespeare, Macbeth",
+  "source_en": "William Shakespeare, Macbeth",
+  "ly_do": "Đau buồn, rồi giải tỏa"
+ },
+ "four-of-swords": {
+  "vi": "Một nắm tay đầy trong thanh thản còn hơn hai nắm tay đầy mà nhọc nhằn.",
+  "en": "Better is an handful with quietness, than both the hands full with travail.",
+  "source_vi": "Kinh Thánh, Truyền Đạo 4:6",
+  "source_en": "The Bible (KJV), Ecclesiastes 4:6",
+  "ly_do": "Nghỉ ngơi"
+ },
+ "five-of-swords": {
+  "vi": "Chiến thắng sinh thù hận, vì người thua sống trong khổ đau.",
+  "en": "Victory breeds hatred, for the conquered is unhappy.",
+  "source_vi": "Kinh Pháp Cú, câu 201",
+  "source_en": "Dhammapada (tr. Müller), verse 201",
+  "ly_do": "Thắng bằng mọi giá"
+ },
+ "six-of-swords": {
+  "vi": "Dẫu nhiều thứ đã mất, vẫn còn nhiều thứ ở lại.",
+  "en": "Tho’ much is taken, much abides.",
+  "source_vi": "Alfred Tennyson, bài thơ Ulysses",
+  "source_en": "Alfred Tennyson, Ulysses",
+  "ly_do": "Ra đi, chuyển tiếp"
+ },
+ "seven-of-swords": {
+  "vi": "Ôi, ta dệt nên tấm lưới rối ren biết mấy, khi lần đầu tập dối lừa!",
+  "en": "O, what a tangled web we weave, when first we practise to deceive!",
+  "source_vi": "Walter Scott, trường ca Marmion",
+  "source_en": "Walter Scott, Marmion",
+  "ly_do": "Lừa dối, lén lút"
+ },
+ "eight-of-swords": {
+  "vi": "Tâm trí là cõi riêng của nó; tự nó có thể biến địa ngục thành thiên đường, thiên đường thành địa ngục.",
+  "en": "The mind is its own place, and in itself can make a Heaven of Hell, a Hell of Heaven.",
+  "source_vi": "John Milton, Thiên đường đã mất",
+  "source_en": "John Milton, Paradise Lost",
+  "ly_do": "Tự giam mình trong suy nghĩ"
+ },
+ "nine-of-swords": {
+  "vi": "Ta khổ vì tưởng tượng nhiều hơn vì thực tế.",
+  "en": "We suffer more often in imagination than in reality.",
+  "source_vi": "Seneca, Những bức thư đạo đức, thư 13",
+  "source_en": "Seneca, Moral Letters to Lucilius, letter 13 (tr. Gummere)",
+  "ly_do": "Lo âu, ác mộng"
+ },
+ "ten-of-swords": {
+  "vi": "Nghĩ rằng ngày mai là một ngày mới, chưa có lỗi lầm nào, chẳng phải thật dễ chịu sao?",
+  "en": "Isn’t it nice to think that to-morrow is a new day with no mistakes in it yet?",
+  "source_vi": "L. M. Montgomery, Anne tóc đỏ dưới chái nhà xanh",
+  "source_en": "L. M. Montgomery, Anne of Green Gables",
+  "ly_do": "Kết thúc, rồi hồi phục"
+ },
+ "page-of-swords": {
+  "vi": "Càng lúc càng lạ, càng lạ hơn nữa!",
+  "en": "Curiouser and curiouser!",
+  "source_vi": "Lewis Carroll, Alice ở xứ sở thần tiên",
+  "source_en": "Lewis Carroll, Alice’s Adventures in Wonderland",
+  "ly_do": "Tò mò"
+ },
+ "knight-of-swords": {
+  "vi": "Muốn nhanh thì không đạt.",
+  "en": "Desire to have things done quickly prevents their being done thoroughly.",
+  "source_vi": "Khổng Tử, Luận Ngữ, thiên 13",
+  "source_en": "Confucius, Analects (tr. Legge), Book 13",
+  "ly_do": "Vội vàng"
+ },
+ "queen-of-swords": {
+  "vi": "Tôi không phải là chim, và không tấm lưới nào giăng bắt được tôi.",
+  "en": "I am no bird; and no net ensnares me.",
+  "source_vi": "Charlotte Brontë, Jane Eyre",
+  "source_en": "Charlotte Brontë, Jane Eyre",
+  "ly_do": "Độc lập, sắc sảo"
+ },
+ "king-of-swords": {
+  "vi": "Nếu không đúng thì đừng làm; nếu không thật thì đừng nói.",
+  "en": "If it is not right, do not do it: if it is not true, do not say it.",
+  "source_vi": "Marcus Aurelius, Suy tưởng, quyển 12",
+  "source_en": "Marcus Aurelius, Meditations (tr. Long), Book 12",
+  "ly_do": "Sự thật, chính trực"
+ },
+ "ace-of-pentacles": {
+  "vi": "Ngàn cánh rừng được tạo nên từ một hạt sồi.",
+  "en": "The creation of a thousand forests is in one acorn.",
+  "source_vi": "Ralph Waldo Emerson, Tiểu luận: Lịch sử",
+  "source_en": "Ralph Waldo Emerson, Essays: History",
+  "ly_do": "Hạt giống thịnh vượng"
+ },
+ "two-of-pentacles": {
+  "vi": "Phải chạy hết sức mới đứng yên được một chỗ.",
+  "en": "It takes all the running you can do, to keep in the same place.",
+  "source_vi": "Lewis Carroll, Alice ở xứ sở trong gương",
+  "source_en": "Lewis Carroll, Through the Looking-Glass",
+  "ly_do": "Xoay xở, giữ thăng bằng"
+ },
+ "three-of-pentacles": {
+  "vi": "Hai người hơn một, vì công sức chung cho thành quả tốt.",
+  "en": "Two are better than one; because they have a good reward for their labour.",
+  "source_vi": "Kinh Thánh, Truyền Đạo 4:9",
+  "source_en": "The Bible (KJV), Ecclesiastes 4:9",
+  "ly_do": "Hợp tác"
+ },
+ "four-of-pentacles": {
+  "vi": "Của cải bạn ở đâu, lòng bạn cũng ở đó.",
+  "en": "Where your treasure is, there will your heart be also.",
+  "source_vi": "Kinh Thánh, Ma-thi-ơ 6:21",
+  "source_en": "The Bible (KJV), Matthew 6:21",
+  "ly_do": "Nắm giữ, sở hữu"
+ },
+ "five-of-pentacles": {
+  "vi": "Nếu mùa đông đến, mùa xuân còn xa được sao?",
+  "en": "If Winter comes, can Spring be far behind?",
+  "source_vi": "Percy Bysshe Shelley, Bài ca gửi gió Tây",
+  "source_en": "Percy Bysshe Shelley, Ode to the West Wind",
+  "ly_do": "Thiếu thốn, rồi phục hồi"
+ },
+ "six-of-pentacles": {
+  "vi": "Chỉ khi cho đi chính mình, bạn mới thật sự cho.",
+  "en": "It is when you give of yourself that you truly give.",
+  "source_vi": "Kahlil Gibran, Nhà tiên tri",
+  "source_en": "Kahlil Gibran, The Prophet",
+  "ly_do": "Sẻ chia"
+ },
+ "seven-of-pentacles": {
+  "vi": "Cây to một ôm lớn lên từ một mầm nhỏ xíu.",
+  "en": "The tree which fills the arms grew from the tiniest sprout.",
+  "source_vi": "Lão Tử, Đạo Đức Kinh, chương 64",
+  "source_en": "Lao Tzu, Tao Te Ching (tr. Legge), ch. 64",
+  "ly_do": "Kiên trì, chờ gặt hái"
+ },
+ "eight-of-pentacles": {
+  "vi": "Học mà thường xuyên luyện tập, chẳng vui lắm sao?",
+  "en": "Is it not pleasant to learn with a constant perseverance and application?",
+  "source_vi": "Khổng Tử, Luận Ngữ, thiên 1",
+  "source_en": "Confucius, Analects (tr. Legge), Book 1",
+  "ly_do": "Học nghề, rèn luyện"
+ },
+ "nine-of-pentacles": {
+  "vi": "Phải chăm lo khu vườn của mình.",
+  "en": "We must cultivate our garden.",
+  "source_vi": "Voltaire, Candide",
+  "source_en": "Voltaire, Candide",
+  "ly_do": "Tự cung tự cấp"
+ },
+ "ten-of-pentacles": {
+  "vi": "Người thiện để lại gia sản cho con cháu.",
+  "en": "A good man leaveth an inheritance to his children’s children.",
+  "source_vi": "Kinh Thánh, Châm Ngôn 13:22",
+  "source_en": "The Bible (KJV), Proverbs 13:22",
+  "ly_do": "Thừa kế, gia đình"
+ },
+ "page-of-pentacles": {
+  "vi": "Mọi việc lớn trong thiên hạ đều khởi từ việc nhỏ.",
+  "en": "All difficult things in the world are sure to arise from a previous state in which they were easy, and all great things from one in which they were small.",
+  "source_vi": "Lão Tử, Đạo Đức Kinh, chương 63",
+  "source_en": "Lao Tzu, Tao Te Ching (tr. Legge), ch. 63",
+  "ly_do": "Bước đầu của việc mới"
+ },
+ "knight-of-pentacles": {
+  "vi": "Chậm mà chắc sẽ thắng cuộc đua.",
+  "en": "Slow and steady wins the race.",
+  "source_vi": "Aesop, Rùa và Thỏ",
+  "source_en": "Aesop, The Hare and the Tortoise",
+  "ly_do": "Đều đặn, có phương pháp"
+ },
+ "queen-of-pentacles": {
+  "vi": "Đơn giản, đơn giản, đơn giản!",
+  "en": "Simplicity, simplicity, simplicity!",
+  "source_vi": "Henry David Thoreau, Walden",
+  "source_en": "Henry David Thoreau, Walden",
+  "ly_do": "Giản dị, thực tế"
+ },
+ "king-of-pentacles": {
+  "vi": "Người thợ mộc uốn gỗ; người khôn ngoan tự rèn mình.",
+  "en": "Carpenters bend a log of wood; wise people fashion themselves.",
+  "source_vi": "Kinh Pháp Cú, câu 80",
+  "source_en": "Dhammapada (tr. Müller), verse 80",
+  "ly_do": "Kỷ luật"
+ }
+}

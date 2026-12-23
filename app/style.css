@@ -495,6 +495,15 @@ h1, h2 { text-wrap: balance; }
   pointer-events: none;
 }
 .daily-face { animation: flip-in .4s ease-out; }
+.daily-reading { margin-bottom: 14px; padding: 16px; background: var(--panel); border: 1px solid var(--gold-dim); border-radius: 18px; }
+.daily-reading h2 { margin: 0 0 8px; font: 700 18px/1.2 var(--serif); color: var(--gold); }
+.daily-text { margin: 0; font-size: 16px; line-height: 1.65; }
+.daily-ask { margin: 14px 0 0; font-size: 15px; line-height: 1.55; }
+.daily-ask span { display: block; font-size: 13px; color: var(--muted); }
+.daily-ask em { font-style: normal; font-weight: 600; }
+.daily-quote { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--line); text-align: center; }
+.daily-quote blockquote { margin: 0; font: 700 16px/1.5 var(--serif); color: var(--gold); white-space: pre-line; }
+.daily-quote figcaption { margin-top: 6px; font-size: 13px; line-height: 1.4; color: var(--muted); }
 .daily-meaning { padding: 0 16px 16px; background: var(--panel); border: 1px solid var(--gold-dim); border-radius: 18px; }
 .daily-meaning .flash-side { border-top: 0; }
 
