@@ -1,6 +1,7 @@
 // Tạo câu hỏi trắc nghiệm 4 đáp án.
 // - Kiểu 'meaning' (xuôi): cho tên lá, chọn ý nghĩa đúng.
 // - Kiểu 'card' (ngược): cho ý nghĩa, chọn lá đúng; 3 lá sai lấy cùng bộ.
+// - Kiểu 'dir' (xuôi / ngược): cho lá đứng thẳng hoặc lộn ngược, chọn nghĩa đúng chiều đó.
 // - Kiểu 'story' (ghép chuyện 3 lá) ở cuối file.
 
 import { cardName } from './data.js';
@@ -30,6 +31,42 @@ export function makeReverseQuestion(card, pool) {
     ...others.slice(0, 3).map((c) => ({ text: cardName(c), card: c, correct: false })),
   ]);
   return { type: 'card', card, options, answer: cardName(card) };
+}
+
+// Lá có nghĩa hai chiều quá gần nhau (theo sách): không đặt hai chiều cạnh nhau trong đáp án.
+const SAME_BOTH_WAYS = ['eight-of-cups', 'nine-of-swords'];
+
+// Từ khóa để so trùng: "Sự cô đơn" và "cô đơn" là một.
+const wordKey = (w) => w.toLowerCase().replace(/^(sự|nỗi) /, '');
+const shareWord = (a, b) => a.some((w) => b.some((v) => wordKey(v) === wordKey(w)));
+const joinWords = (words) => words
+  .map((w, i) => (i ? w[0].toLowerCase() : w[0].toUpperCase()) + w.slice(1)).join(', ');
+
+// Từ khóa của một lá theo chiều, bỏ những từ có ở cả hai chiều (như "băn khoăn" ở Two of Swords).
+function dirWords(card, reversed) {
+  const up = card.meaning_short.split(', ');
+  const [mine, other] = reversed ? [card.keywords_reversed, up] : [up, card.keywords_reversed];
+  return mine.filter((w) => !shareWord([w], other));
+}
+
+// Câu "Xuôi / Ngược": đáp án sai gồm nghĩa chiều kia của chính lá này,
+// một nghĩa xuôi và một nghĩa ngược của hai lá khác cùng bộ (không trùng từ nào với đáp án đúng).
+export function makeDirectionQuestion(card, reversed, pool) {
+  const right = dirWords(card, reversed);
+  const wrong = [];
+  const used = new Set([card.id]);
+  const addOther = (rev) => {
+    const c = shuffle(pool).find((x) => !used.has(x.id) && !shareWord(dirWords(x, rev), right));
+    if (!c) return;
+    used.add(c.id);
+    wrong.push({ text: joinWords(dirWords(c, rev)), correct: false });
+  };
+  if (SAME_BOTH_WAYS.includes(card.id)) addOther(!reversed);
+  else wrong.push({ text: joinWords(dirWords(card, !reversed)), correct: false, otherWay: true });
+  addOther(true);
+  addOther(false);
+  const answer = joinWords(right);
+  return { type: 'dir', card, reversed, options: shuffle([{ text: answer, correct: true }, ...wrong]), answer };
 }
 
 // Câu tổ hợp: cho 2-3 lá (hoặc lá + nhiều lá một bộ), chọn ý nghĩa khi đi cạnh nhau.

@@ -1,7 +1,8 @@
 import { loadData, localize, cardName, cardImage, SUIT_ORDER } from './data.js';
 import { t, getLang, setLang, LANGS } from './i18n.js';
 import {
-  makeQuestion, makeReverseQuestion, makeComboQuestion, makeStoryQuestion, shuffle,
+  makeQuestion, makeReverseQuestion, makeComboQuestion, makeStoryQuestion,
+  makeDirectionQuestion, shuffle,
 } from './quiz.js';
 import { loadProgress, saveProgress } from './storage.js';
 import { review, pickCards, suitStats } from './srs.js';
@@ -19,15 +20,16 @@ const MATCH_SIZE = 4;
 
 // Ảnh minh họa trên nút chọn kiểu bài.
 const MODE_ART = {
-  mix: 'the-fool', meaning: 'the-star', card: 'the-magician', match: 'the-lovers',
+  mix: 'the-fool', meaning: 'the-star', card: 'the-magician', dir: 'the-hanged-man', match: 'the-lovers',
   story: 'the-world', flash: 'the-sun', combo: 'the-empress',
 };
 
 // Kiểu bài: 'meaning' cho lá chọn nghĩa, 'card' cho nghĩa chọn lá, 'flash' lật thẻ ghi nhớ.
 // 'match' nối 4 lá với 4 ý nghĩa. 'combo' ý nghĩa khi 2-3 lá đi cạnh nhau (chỉ có ở Ẩn chính).
 // 'story' ghép nghĩa 3 lá theo một cách trải bài.
+// 'dir' cho lá đứng thẳng hoặc lộn ngược, chọn nghĩa đúng chiều.
 // 'mix' trộn các kiểu câu trong một bài, kiểu Duolingo (mặc định).
-const MODES = ['mix', 'meaning', 'card', 'match', 'story', 'flash', 'combo'];
+const MODES = ['mix', 'meaning', 'card', 'dir', 'match', 'story', 'flash', 'combo'];
 // Lá đại diện cho mỗi cấp trên màn chính.
 const LEVEL_ART = {
   major: 'the-high-priestess', cups: 'ace-of-cups', wands: 'ace-of-wands',
@@ -36,6 +38,7 @@ const LEVEL_ART = {
 const COMBO_SUITS = ['major'];
 const MIX_MATCH = 2; // số vòng nối lá trong bài trộn
 const MIX_COMBO = 2; // số câu tổ hợp trong bài trộn (chỉ cấp có tổ hợp)
+const MIX_DIR = 2; // số câu xuôi / ngược trong bài trộn (ít nhất một câu chiều ngược)
 const MIX_STORY = 1; // số câu ghép chuyện trong bài trộn
 
 function currentMode() {
@@ -136,7 +139,8 @@ function renderHome() {
     const unlocked = isUnlocked(suit) && !noCombo;
     const done = state.progress.completed.includes(suit);
     const pool = state.cards.filter((c) => c.suit === suit);
-    const { learned, due } = suitStats(pool, state.progress.srs);
+    // Kiểu Xuôi / Ngược: đếm theo lịch ôn chiều ngược.
+    const { learned, due } = suitStats(pool, currentMode() === 'dir' ? state.progress.srsRev : state.progress.srs);
     let meta;
     if (noCombo) meta = t('noCombo');
     else if (!unlocked) meta = t('metaLocked', pool.length);
@@ -307,6 +311,10 @@ function startLesson(suit) {
   } else if (mode === 'combo') {
     lesson = shuffle(state.combos).slice(0, QUESTIONS_PER_LESSON)
       .map((item) => makeComboQuestion(item, state.combos));
+  } else if (mode === 'dir') {
+    const reversed = reversedQs(pool, QUESTIONS_PER_LESSON / 2);
+    lesson = shuffle([...reversed, ...pickCards(without(pool, reversed), state.progress.srs,
+      QUESTIONS_PER_LESSON - reversed.length, shuffle).map((c) => makeDirectionQuestion(c, false, pool))]);
   } else if (mode === 'match') {
     // Lấy cả bộ theo thứ tự lịch ôn rồi đi vòng; 4 lá liên tiếp luôn khác nhau.
     const order = pickCards(pool, state.progress.srs, pool.length, shuffle);
@@ -335,21 +343,29 @@ function startLesson(suit) {
   renderQuestion();
 }
 
+// Câu chiều ngược, lá lấy theo lịch ôn riêng của chiều ngược.
+const reversedQs = (pool, count) => pickCards(pool, state.progress.srsRev, count, shuffle)
+  .map((c) => makeDirectionQuestion(c, true, pool));
+const without = (pool, questions) => pool.filter((c) => !questions.some((q) => q.card === c));
+
 // Bài trộn: câu đầu luôn là "Chọn nghĩa" (dễ vào bài), sau đó xen kẽ ngẫu nhiên
-// chọn nghĩa / chọn lá, MIX_MATCH vòng nối lá, MIX_STORY câu ghép chuyện
+// chọn nghĩa / chọn lá, MIX_DIR câu xuôi / ngược, MIX_MATCH vòng nối lá, MIX_STORY câu ghép chuyện
 // và (nếu có) MIX_COMBO câu tổ hợp. Hai câu lớn (nối lá/tổ hợp/ghép chuyện) không đứng liền nhau khi xếp được.
 function makeMixLesson(suit, pool) {
   const combos = COMBO_SUITS.includes(suit) ? shuffle(state.combos).slice(0, MIX_COMBO) : [];
-  const nCards = QUESTIONS_PER_LESSON - combos.length;
-  const cards = pickCards(pool, state.progress.srs, nCards, shuffle);
+  const reversed = reversedQs(pool, 1 + Math.floor(Math.random() * MIX_DIR));
+  const nCards = QUESTIONS_PER_LESSON - combos.length - reversed.length;
+  const cards = pickCards(without(pool, reversed), state.progress.srs, nCards, shuffle);
   const single = (card) => (Math.random() < 0.5 ? makeQuestion(card) : makeReverseQuestion(card, pool));
   const leads = cards.slice();
   const matches = leads.splice(0, MIX_MATCH)
     .map((lead) => ({ type: 'match', cards: [lead, ...distinctMates(lead, pool, MATCH_SIZE - 1)] }));
   const stories = leads.splice(0, MIX_STORY).map((lead) => storyQ(lead, pool));
+  const dirs = [...reversed, ...leads.splice(0, MIX_DIR - reversed.length)
+    .map((c) => makeDirectionQuestion(c, false, pool))];
   const singles = leads.map(single);
   const first = makeQuestion(singles.shift().card);
-  const rest = [...singles, ...matches, ...stories,
+  const rest = [...singles, ...dirs, ...matches, ...stories,
     ...combos.map((item) => makeComboQuestion(item, state.combos))];
   const big = (q) => q.type === 'match' || q.type === 'combo' || q.type === 'story';
   let order = shuffle(rest);
@@ -657,6 +673,16 @@ function questionHead(q, counter) {
       el('h1', { class: 'card-meaning', text: q.card.meaning_short }),
     ];
   }
+  if (q.type === 'dir') {
+    return [
+      el('p', { class: 'prompt', text: t('askDir', counter, q.reversed) }),
+      el('div', { class: 'card-face with-img' }, [
+        cardImg(q.card, q.reversed ? 'medium reversed' : 'medium'),
+        el('span', { class: 'suit', text: `${t('suit')[q.card.suit]} · ${dirLabel(q.reversed)}` }),
+        el('h1', { class: 'card-name', text: cardName(q.card) }),
+      ]),
+    ];
+  }
   return [
     el('p', { class: 'prompt', text: t('askMeaning', counter) }),
     el('div', { class: 'card-face with-img' }, [
@@ -674,7 +700,8 @@ function answer(btn, opt, optionsBox) {
   const p = state.progress;
   // Câu tổ hợp không gắn với một lá nên không ghi vào lịch ôn.
   if (q.card) {
-    p.srs[q.card.id] = review(p.srs[q.card.id], opt.correct);
+    const srs = q.reversed ? p.srsRev : p.srs; // chiều ngược có lịch ôn riêng
+    srs[q.card.id] = review(srs[q.card.id], opt.correct);
     saveProgress(p);
   }
   // Ghép chuyện: lá nào bị đặt sai nghĩa trong lời giải đã chọn thì ghi "sai", còn lại ghi "đúng".
@@ -704,7 +731,7 @@ function answer(btn, opt, optionsBox) {
       : q.type === 'story'
         ? el('p', { class: 'answer', text: t('storyWrong', q.spread.positions
           .filter((_, i) => opt.parts[i] !== q.cards[i].meaning_short).join(', ')) })
-        : el('p', { class: 'answer', text: t('answer', q.answer) }),
+        : el('p', { class: 'answer', text: (opt.otherWay ? `${t('dirWrong', q.reversed)} ` : '') + t('answer', q.answer) }),
     q.type === 'combo' && q.item.source
       ? el('p', { class: 'combo-source', text: t('bySource', q.item.source) })
       : '',

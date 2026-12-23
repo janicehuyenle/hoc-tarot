@@ -1,6 +1,6 @@
 // Service worker: lưu sẵn toàn bộ game (kể cả 78 ảnh lá) để chơi offline.
 // Đổi VERSION mỗi khi sửa file trong SHELL hoặc dữ liệu, để máy người chơi tải bản mới.
-const VERSION = 'v12';
+const VERSION = 'v13';
 const CACHE = `hoc-tarot-${VERSION}`;
 
 const SHELL = [
