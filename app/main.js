@@ -95,10 +95,10 @@ function fanView(cards) {
   }));
 }
 
-// 5 lá cho màn chính, bốc ngẫu nhiên từ các cấp đã mở, giữ nguyên tới lần mở game sau.
+// 5 lá cho màn chính, bốc ngẫu nhiên từ bộ Ẩn chính, giữ nguyên tới lần mở game sau.
 let homeFan = null;
 function homeCards() {
-  homeFan ??= shuffle(state.cards.filter((c) => isUnlocked(c.suit))).slice(0, 5);
+  homeFan ??= shuffle(state.cards.filter((c) => c.suit === 'major')).slice(0, 5);
   return homeFan;
 }
 
@@ -130,10 +130,10 @@ function homeCat() {
     : suitStats(state.cards.filter((c) => isUnlocked(c.suit)), mode === 'dir' ? p.srsRev : p.srs).due;
   const lines = t('cat');
   const [pose, choices] = streak && !studied ? ['nhac', lines.streak(streak)]
-    : due ? ['nhac', lines.due(due)]
+    : due ? ['nhac', lines.due]
       : ['chao', studied ? lines.studied : lines.ready];
   const line = catLine(choices);
-  if (!greeted) line.prepend(`${lines.hello(new Date().getHours())} `);
+  if (!greeted) line.prepend(`${shuffle(lines.hello(new Date().getHours()))[0]} `);
   greeted = true;
   return catTalk(pose, line);
 }
@@ -261,7 +261,7 @@ function renderHome() {
     el('header', { class: 'home-top' }, [
       el('span', { class: 'streak', title: t('streakTitle'), text: t('streakDays', currentStreak(state.progress)) }),
       el('h1', { class: 'title', text: 'Tarocat' }),
-      el('span', { class: 'xp' }, [`${state.progress.xp} XP`, langSwitch()]),
+      el('span', { class: 'xp' }, [`${shortXp(state.progress.xp)} XP`, langSwitch()]),
     ]),
     fanView(homeCards()),
     homeCat(),
@@ -274,6 +274,12 @@ function renderHome() {
     ]),
     modeButton(),
   );
+}
+
+// Từ 1 triệu XP thì viết gọn: 1,2M (bản Anh 1.2M). Làm tròn xuống để không ghi nhiều hơn số thật có.
+function shortXp(xp) {
+  if (xp < 1e6) return String(xp);
+  return `${(Math.floor(xp / 1e5) / 10).toLocaleString(getLang(), { useGrouping: false })}M`;
 }
 
 // Nút đổi ngôn ngữ, ghi tên ngôn ngữ sẽ chuyển sang (EN hoặc VI): chạm để đổi ngôn ngữ, lưu ở progress.lang. Tiến độ dùng chung cho cả hai.

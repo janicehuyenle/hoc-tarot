@@ -49,11 +49,15 @@ const STR = {
     close: 'Đóng',
     // Lời của mèo Nyx (nữ thần Đêm): chỉ chào, khen, động viên, nhắc học; không nói thêm nghĩa lá bài.
     cat: {
-      hello: (h) => `Chào buổi ${h < 11 ? 'sáng' : h < 13 ? 'trưa' : h < 18 ? 'chiều' : 'tối'}, Nyx đây.`,
-      ready: ['Bộ bài đã xáo xong, mình bắt đầu nhé?', 'Mình giữ sẵn bộ bài cho bạn đây.', 'Hôm nay bạn muốn gặp lá nào?'],
-      due: (k) => [`Có ${k} lá đang chờ bạn ôn.`, `${k} lá cũ muốn gặp lại bạn đấy.`],
-      streak: (k) => [`Học một bài để giữ chuỗi ${k} ngày nhé.`, `Chuỗi ${k} ngày đang chờ bạn nối tiếp.`],
-      studied: ['Hôm nay bạn học rồi, giỏi lắm!', 'Hôm nay xong bài rồi. Học thêm chút nữa không?'],
+      // Mỗi lần mở app chọn một câu chào, nối với một câu ở ready, due, streak hoặc studied.
+      hello: (h) => h < 11 ? ['Meo! Chào buổi sáng!', 'Dậy rồi à? Nyx mừng quá!', 'Sáng rồi, Nyx vươn vai cái nào!']
+        : h < 13 ? ['Meo! Chào buổi trưa!', 'Trưa rồi, Nyx chờ bạn mãi!']
+          : h < 18 ? ['Meo! Chào buổi chiều!', 'A, bạn đây rồi! Nyx nhớ bạn ghê!']
+            : ['Meo! Chào buổi tối!', 'Trăng lên rồi, Nyx tỉnh như sáo!', 'A, bạn đây rồi! Nyx nhớ bạn ghê!'],
+      ready: ['Bộ bài xáo xong rồi, chơi thôi!', 'Hôm nay mình làm phép gì nào?', 'Đoán xem lá nào sẽ ra đầu tiên?'],
+      due: ['Mấy lá bài cũ nhớ bạn lắm đấy!', 'Có lá bài đang vẫy tay gọi bạn kìa!', 'Mình ôn bài cũ cho phép thêm mạnh nhé!'],
+      streak: (k) => [`Chuỗi ${k} ngày đang cháy rực, giữ lửa nhé!`, `Thêm một bài để chuỗi ${k} ngày dài thêm nào!`],
+      studied: ['Hôm nay bạn học rồi, đập tay cái nào!', 'Học xong rồi mà vẫn ghé, Nyx thích lắm!'],
       right: ['Cây gậy vừa nảy thêm một chồi.', 'Nyx biết là bạn nhớ mà.', 'Các vì sao gật đầu với bạn.', 'Meo! Chuẩn rồi.', 'Bạn đọc bài mát tay đấy.'],
       wrong: ['Không sao, lần sau bạn sẽ nhận ra ngay.', 'Nyx cũng từng nhầm chỗ này.', 'Hít một hơi, mình đi tiếp nhé.', 'Nhầm một lần, nhớ lâu hơn.'],
       finish: ['Nữ hoàng cho mình mượn vương miện để mừng bạn đấy.', 'Thêm một trang sách phép đã xong.', 'Hôm nay phép của bạn mạnh lên rồi.'],
@@ -177,11 +181,13 @@ const STR = {
     modeGroup: 'Lesson type',
     close: 'Close',
     cat: {
-      hello: (h) => `Good ${h < 12 ? 'morning' : h < 18 ? 'afternoon' : 'evening'}, Nyx here.`,
-      ready: ['The deck is shuffled. Shall we begin?', 'I’ve kept the deck ready for you.', 'Which card will you meet today?'],
-      due: (k) => [`${n(k, 'card')} waiting for your review.`, `${n(k, 'old card')} would love to see you again.`],
-      streak: (k) => [`One lesson keeps your ${k}-day streak alive.`, `Your ${k}-day streak is waiting for you.`],
-      studied: ['You’ve studied today. Well done!', 'Today’s lesson is done. Fancy another?'],
+      hello: (h) => h < 12 ? ['Meow! Good morning!', 'You’re up! Nyx is so happy!', 'Morning! Time for a big stretch!']
+        : h < 18 ? ['Meow! Good afternoon!', 'There you are! Nyx missed you!']
+          : ['Meow! Good evening!', 'The moon is up and so is Nyx!', 'There you are! Nyx missed you!'],
+      ready: ['The deck is shuffled. Let’s play!', 'What magic shall we make today?', 'Guess which card comes first?'],
+      due: ['Some old friends in the deck miss you!', 'A card is waving at you!', 'Let’s review and power up your magic!'],
+      streak: (k) => [`Your ${k}-day streak is blazing. Keep it lit!`, `One more lesson for your ${k}-day streak!`],
+      studied: ['You’ve studied today. High paw!', 'Done for today and still here? Nyx loves it!'],
       right: ['My staff just grew a new leaf.', 'Nyx knew you’d remember.', 'The stars nod at you.', 'Meow! Spot on.', 'You have a gift for this.'],
       wrong: ['No harm done. You’ll know it next time.', 'I’ve mixed that up before too.', 'Take a breath, and on we go.', 'Miss it once, remember it longer.'],
       finish: ['The Queen lent me her crown to celebrate you.', 'Another page of the spellbook is done.', 'Your magic grew stronger today.'],
