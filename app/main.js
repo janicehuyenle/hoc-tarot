@@ -2,7 +2,8 @@ import { loadData, localize, cardName, cardImage, SUIT_ORDER } from './data.js';
 import { t, getLang, setLang, LANGS } from './i18n.js';
 import {
   makeQuestion, makeReverseQuestion, makeComboQuestion, makeStoryQuestion,
-  makeDirectionQuestion, shuffle,
+  makeThemeStoryQuestion, nearTheme,
+  makeDirectionQuestion, meaningOf, sameWords, fitsNarrow, shuffle,
 } from './quiz.js';
 import { loadProgress, saveProgress } from './storage.js';
 import { review, pickCards, suitStats } from './srs.js';
@@ -39,7 +40,9 @@ const COMBO_SUITS = ['major'];
 const MIX_MATCH = 2; // số vòng nối lá trong bài trộn
 const MIX_COMBO = 2; // số câu tổ hợp trong bài trộn (chỉ cấp có tổ hợp)
 const MIX_DIR = 2; // số câu xuôi / ngược trong bài trộn (ít nhất một câu chiều ngược)
+const REV_PER_LESSON = 3; // số câu hỏi lá ngược trong bài Chọn nghĩa, Chọn lá (10 câu)
 const MIX_STORY = 1; // số câu ghép chuyện trong bài trộn
+const THEME_RATE = 0.5; // tỉ lệ câu ghép chuyện hỏi theo chủ đề (tình yêu, công việc), nếu lá có nghĩa chủ đề
 
 function currentMode() {
   return MODES.includes(state.progress.mode) ? state.progress.mode : MODES[0];
@@ -126,8 +129,49 @@ function distinctMates(lead, pool, n) {
   }).slice(0, n);
 }
 
-const storyQ = (lead, pool) =>
-  makeStoryQuestion(shuffle([lead, ...distinctMates(lead, pool, 2)]), shuffle(t('spreads'))[0]);
+// Chọn `count` lá nằm ngược trong một nhóm lá, ưu tiên lá cần ôn chiều ngược.
+// Bỏ qua lá mà nghĩa ngược trùng từ với nghĩa của lá khác trong nhóm. Trả mảng true/false theo thứ tự lá.
+function flipSome(cards, count) {
+  const flipped = new Set();
+  while (flipped.size < count) {
+    const can = cards.filter((c) => !flipped.has(c) && fitsNarrow(c)
+      && cards.every((o) => o === c || !sameWords(c, true, o, flipped.has(o))));
+    if (!can.length) break;
+    flipped.add(pickCards(can, state.progress.srsRev, 1, shuffle)[0]);
+  }
+  return cards.map((c) => flipped.has(c));
+}
+
+// Vòng nối lá: 1 hoặc 2 trong 4 lá nằm ngược (trung bình 1/3).
+const matchQ = (cards) => ({ type: 'match', cards, rev: flipSome(cards, Math.random() < 1 / 3 ? 2 : 1) });
+
+// Ghép chuyện: 1 trong 3 lá nằm ngược; câu theo chủ đề thì cả 3 lá xuôi (sách chỉ có nghĩa xuôi).
+function storyQ(lead, pool) {
+  const themed = Math.random() < THEME_RATE && themeStoryQ(lead, pool);
+  if (themed) return themed;
+  const cards = shuffle([lead, ...distinctMates(lead, pool, 2)]);
+  return makeStoryQuestion(cards, shuffle(t('spreads'))[0], flipSome(cards, 1), pool);
+}
+
+// Ghi kết quả của một lá vào lịch ôn đúng chiều (chiều ngược có lịch ôn riêng).
+function recordCard(card, reversed, correct) {
+  const srs = reversed ? state.progress.srsRev : state.progress.srs;
+  srs[card.id] = review(srs[card.id], correct);
+}
+
+// Ghép chuyện theo chủ đề; trả null nếu sách không có nghĩa chủ đề cho lá này (Kiếm, Tiền, Cốc từ Five).
+function themeStoryQ(lead, pool) {
+  const theme = shuffle(Object.keys(state.themes))[0];
+  const meanings = state.themes[theme];
+  if (!meanings[lead.id]) return null;
+  const themed = pool.filter((c) => meanings[c.id]);
+  const cards = [lead];
+  for (const c of shuffle(themed)) {
+    if (cards.length < 3 && !cards.some((x) => x === c || nearTheme(meanings[x.id], meanings[c.id]))) cards.push(c);
+  }
+  if (cards.length < 3) return null;
+  return makeThemeStoryQuestion(shuffle(cards), shuffle(t('themeSpreads')[theme])[0], theme, meanings, themed);
+}
 
 // ---------- Màn chính: chọn cấp độ ----------
 
@@ -318,14 +362,17 @@ function startLesson(suit) {
   } else if (mode === 'match') {
     // Lấy cả bộ theo thứ tự lịch ôn rồi đi vòng; 4 lá liên tiếp luôn khác nhau.
     const order = pickCards(pool, state.progress.srs, pool.length, shuffle);
-    lesson = Array.from({ length: MATCH_ROUNDS }, (_, r) => ({
-      type: 'match',
-      cards: Array.from({ length: MATCH_SIZE }, (_, i) => order[(r * MATCH_SIZE + i) % order.length]),
-    }));
+    lesson = Array.from({ length: MATCH_ROUNDS }, (_, r) => matchQ(
+      Array.from({ length: MATCH_SIZE }, (_, i) => order[(r * MATCH_SIZE + i) % order.length])));
+  } else if (mode === 'meaning' || mode === 'card') {
+    const make = mode === 'meaning'
+      ? (card, rev) => makeQuestion(card, rev, pool)
+      : (card, rev) => makeReverseQuestion(card, pool, rev);
+    const reversed = pickCards(pool, state.progress.srsRev, REV_PER_LESSON, shuffle).map((c) => make(c, true));
+    lesson = shuffle([...reversed, ...pickCards(without(pool, reversed), state.progress.srs,
+      QUESTIONS_PER_LESSON - reversed.length, shuffle).map((c) => make(c, false))]);
   } else {
     const make = {
-      meaning: makeQuestion,
-      card: (card) => makeReverseQuestion(card, pool),
       story: (card) => storyQ(card, pool),
       flash: (card) => ({ type: 'flash', card }),
     }[mode];
@@ -359,7 +406,7 @@ function makeMixLesson(suit, pool) {
   const single = (card) => (Math.random() < 0.5 ? makeQuestion(card) : makeReverseQuestion(card, pool));
   const leads = cards.slice();
   const matches = leads.splice(0, MIX_MATCH)
-    .map((lead) => ({ type: 'match', cards: [lead, ...distinctMates(lead, pool, MATCH_SIZE - 1)] }));
+    .map((lead) => matchQ([lead, ...distinctMates(lead, pool, MATCH_SIZE - 1)]));
   const stories = leads.splice(0, MIX_STORY).map((lead) => storyQ(lead, pool));
   const dirs = [...reversed, ...leads.splice(0, MIX_DIR - reversed.length)
     .map((c) => makeDirectionQuestion(c, false, pool))];
@@ -399,7 +446,7 @@ function renderQuestion() {
         opt.parts.map((m) => el('span', { text: m })))
       : opt.card
         ? el('button', { class: 'option card-option', type: 'button' }, [
-          cardImg(opt.card, 'pick'), el('span', { text: opt.text })])
+          cardImg(opt.card, q.reversed ? 'pick reversed' : 'pick'), el('span', { text: opt.text })])
         : el('button', { class: 'option', type: 'button', text: opt.text });
     btn.addEventListener('click', () => answer(btn, opt, options));
     options.append(btn);
@@ -418,10 +465,13 @@ function renderQuestion() {
 const MIN_IMG = 84;
 function fitImages(rows) {
   const overflow = () => app.offsetHeight - parseFloat(getComputedStyle(app).minHeight);
-  const over = overflow();
-  if (over <= 0) return;
-  for (const img of app.querySelectorAll('.card-img')) {
-    img.style.height = `${Math.max(MIN_IMG, img.offsetHeight - Math.ceil(over / rows))}px`;
+  // Ảnh nhỏ lại thì tên lá có thể xuống thêm dòng, nên thu vài lần cho tới khi vừa.
+  for (let i = 0; i < 4; i++) {
+    const over = overflow();
+    if (over <= 0) return;
+    for (const img of app.querySelectorAll('.card-img')) {
+      img.style.height = `${Math.max(MIN_IMG, img.offsetHeight - Math.ceil(over / rows))}px`;
+    }
   }
   // Vẫn còn dài (đáp án nhiều chữ): thu cả chữ và khoảng cách.
   if (overflow() > 0) app.querySelector('.options').classList.add('tight');
@@ -432,6 +482,9 @@ function fitImages(rows) {
 // mang cùng số và màu. Chạm lại ô đã nối để gỡ và chọn lại. Chỉ chấm khi bấm "Kiểm tra":
 // cặp đúng khóa lại, cặp sai được gỡ ra để nối lại; mỗi lần kiểm tra còn cặp sai mất 1 tim.
 
+// Nhãn nhỏ cạnh tên lá đang nằm ngược.
+const revTag = () => el('span', { class: 'rev-tag', text: t('revTag') });
+
 function renderMatch(q) {
   const total = state.lesson.length;
   const missed = new Set();
@@ -439,13 +492,15 @@ function renderMatch(q) {
   const pairs = Array(q.cards.length).fill(null); // số cặp -> { name, meaning }
   let picked = null;
 
+  const isRev = (card) => q.rev[q.cards.indexOf(card)];
   const makeTile = (side, card) => {
     const btn = el('button', {
       class: `tile ${side}`,
       type: 'button',
     }, side === 'name'
-      ? [cardImg(card, 'tile-img'), el('span', { text: cardName(card) })]
-      : el('span', { text: card.meaning_short }));
+      ? [cardImg(card, isRev(card) ? 'tile-img reversed' : 'tile-img'),
+        el('span', {}, [cardName(card), isRev(card) ? revTag() : ''])]
+      : el('span', { text: meaningOf(card, isRev(card)) }));
     const badge = el('span', { class: 'pair-badge' });
     btn.append(badge);
     const tile = { side, id: card.id, btn, badge, pair: -1, locked: false };
@@ -533,7 +588,7 @@ function renderMatch(q) {
     for (const c of q.cards) {
       if (seen.has(c.id)) continue;
       seen.add(c.id);
-      p.srs[c.id] = review(p.srs[c.id], !missed.has(c.id));
+      recordCard(c, isRev(c), !missed.has(c.id));
     }
     saveProgress(p);
     const perfect = state.hearts > 0 && missed.size === 0;
@@ -656,21 +711,21 @@ function questionHead(q, counter) {
   }
   if (q.type === 'story') {
     return [
-      el('p', { class: 'prompt', text: t('askStory', counter) }),
+      el('p', { class: 'prompt', text: q.theme ? t('askTheme', counter, q.theme) : t('askStory', counter) }),
       el('div', { class: 'card-face story-face' }, [
         el('p', { class: 'story-intro', text: q.spread.intro }),
         el('div', { class: 'story-cards' }, q.cards.map((c, i) => el('div', { class: 'story-card' }, [
           el('span', { class: 'story-pos', text: q.spread.positions[i] }),
-          cardImg(c, 'small'),
-          el('span', { class: 'story-name', text: cardName(c) }),
+          cardImg(c, q.rev?.[i] ? 'small reversed' : 'small'),
+          el('span', { class: 'story-name' }, [cardName(c), q.rev?.[i] ? revTag() : '']),
         ]))),
       ]),
     ];
   }
   if (q.type === 'card') {
     return [
-      el('p', { class: 'prompt', text: t('askCard', counter) }),
-      el('h1', { class: 'card-meaning', text: q.card.meaning_short }),
+      el('p', { class: 'prompt', text: t('askCard', counter, q.reversed) }),
+      el('h1', { class: 'card-meaning', text: meaningOf(q.card, q.reversed) }),
     ];
   }
   if (q.type === 'dir') {
@@ -684,10 +739,10 @@ function questionHead(q, counter) {
     ];
   }
   return [
-    el('p', { class: 'prompt', text: t('askMeaning', counter) }),
+    el('p', { class: 'prompt', text: t('askMeaning', counter, q.reversed) }),
     el('div', { class: 'card-face with-img' }, [
-      cardImg(q.card, 'medium'),
-      el('span', { class: 'suit', text: t('suit')[q.card.suit] }),
+      cardImg(q.card, q.reversed ? 'medium reversed' : 'medium'),
+      el('span', { class: 'suit', text: `${t('suit')[q.card.suit]} · ${dirLabel(q.reversed)}` }),
       el('h1', { class: 'card-name', text: cardName(q.card) }),
     ]),
   ];
@@ -700,13 +755,12 @@ function answer(btn, opt, optionsBox) {
   const p = state.progress;
   // Câu tổ hợp không gắn với một lá nên không ghi vào lịch ôn.
   if (q.card) {
-    const srs = q.reversed ? p.srsRev : p.srs; // chiều ngược có lịch ôn riêng
-    srs[q.card.id] = review(srs[q.card.id], opt.correct);
+    recordCard(q.card, q.reversed, opt.correct);
     saveProgress(p);
   }
   // Ghép chuyện: lá nào bị đặt sai nghĩa trong lời giải đã chọn thì ghi "sai", còn lại ghi "đúng".
   if (q.type === 'story') {
-    q.cards.forEach((c, i) => { p.srs[c.id] = review(p.srs[c.id], opt.parts[i] === c.meaning_short); });
+    q.cards.forEach((c, i) => recordCard(c, q.rev?.[i], opt.parts[i] === q.right[i]));
     saveProgress(p);
   }
   if (opt.correct) {
@@ -730,7 +784,7 @@ function answer(btn, opt, optionsBox) {
     opt.correct ? ''
       : q.type === 'story'
         ? el('p', { class: 'answer', text: t('storyWrong', q.spread.positions
-          .filter((_, i) => opt.parts[i] !== q.cards[i].meaning_short).join(', ')) })
+          .filter((_, i) => opt.parts[i] !== q.right[i]).join(', ')) })
         : el('p', { class: 'answer', text: (opt.otherWay ? `${t('dirWrong', q.reversed)} ` : '') + t('answer', q.answer) }),
     q.type === 'combo' && q.item.source
       ? el('p', { class: 'combo-source', text: t('bySource', q.item.source) })

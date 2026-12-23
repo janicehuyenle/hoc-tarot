@@ -10,14 +10,16 @@ async function loadJson(url) {
 
 // Đọc cả hai ngôn ngữ một lần; đổi ngôn ngữ thì gọi localize() lại, không tải thêm.
 export async function loadData() {
-  const [cards, cardsEn, questions, combos, combosEn] = await Promise.all([
+  const [cards, cardsEn, questions, combos, combosEn, themes] = await Promise.all([
     'data/cards.json', 'data/cards_en.json',
     'data/combo_questions.json', 'data/combos.json', 'data/combos_en.json',
+    'data/themes.json',
   ].map(loadJson));
-  return { cards, cardsEn, questions, combos, combosEn };
+  return { cards, cardsEn, questions, combos, combosEn, themes };
 }
 
-// Trả { cards, combos } theo ngôn ngữ đang chọn.
+// Trả { cards, combos, themes } theo ngôn ngữ đang chọn.
+// themes: { love | work: { <id lá>: { text, groups } } }, nghĩa xuôi theo chủ đề (40 lá, soạn tay từ data/theme_texts.json).
 // combos: câu hỏi tổ hợp (soạn tay, rút gọn từ data/combos.json) kèm đoạn gốc để giải thích.
 export function localize(raw) {
   const en = getLang() === 'en';
@@ -28,6 +30,8 @@ export function localize(raw) {
       const texts = en ? raw.combosEn.combos : raw.combos.map((c) => c.text);
       return { ...q, ...(en ? raw.combosEn.questions[i] : {}), source: matches ? texts[q.combo] : '' };
     }),
+    themes: Object.fromEntries(Object.entries(raw.themes).map(([theme, byCard]) => [theme,
+      Object.fromEntries(Object.entries(byCard).map(([id, m]) => [id, { text: en ? m.en : m.vi, groups: m.groups }]))])),
   };
 }
 

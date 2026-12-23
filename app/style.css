@@ -370,6 +370,7 @@ h1, h2 { text-wrap: balance; }
 
 /* ---------- Lá bài hôm nay ---------- */
 .card-img.reversed { transform: rotate(180deg); }
+.rev-tag { display: block; font-size: 12px; font-weight: 600; line-height: 1.3; color: var(--gold); }
 .card-back {
   display: grid;
   place-items: center;
@@ -437,6 +438,7 @@ h1, h2 { text-wrap: balance; }
 .card-face:has(~ .tight) .story-intro { display: none; }
 .options.tight { gap: 6px; }
 .options.tight .option { min-height: 0; padding: 7px 12px; font-size: 14px; line-height: 1.35; }
+.options.tight .card-option { padding: 0; }
 .card-face:has(~ .tight) .combo-part { font-size: 17px; }
 .story-options.tight .option { min-height: 0; gap: 6px; padding: 4px; font-size: 11.5px; line-height: 1.3; }
 
