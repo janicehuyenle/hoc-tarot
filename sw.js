@@ -1,6 +1,6 @@
 // Service worker: lưu sẵn toàn bộ game (kể cả 78 ảnh lá) để chơi offline.
 // Đổi VERSION mỗi khi sửa file trong SHELL hoặc dữ liệu, để máy người chơi tải bản mới.
-const VERSION = 'v15';
+const VERSION = 'v19';
 const CACHE = `hoc-tarot-${VERSION}`;
 
 const SHELL = [
@@ -24,6 +24,12 @@ const SHELL = [
   'app/fonts/playfair-display-700-latin.woff2',
   'app/fonts/playfair-display-700-vietnamese.woff2',
   'images/bg/nen.jpg',
+  'images/meo/chao.svg',
+  'images/meo/dung.svg',
+  'images/meo/sai.svg',
+  'images/meo/nhac.svg',
+  'images/meo/xong.svg',
+  'images/meo/het.svg',
   'app/icons/icon-192.png',
   'app/icons/icon-512.png',
   'app/icons/maskable-512.png',
@@ -39,7 +45,8 @@ const SHELL = [
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(SHELL);
+    // Bỏ qua bộ nhớ đệm của trình duyệt (GitHub Pages cho giữ 10 phút), để không lẫn file cũ với file mới.
+    await cache.addAll(SHELL.map((url) => new Request(url, { cache: 'reload' })));
     // Ảnh lá lấy theo id trong cards.json; thiếu ảnh nào thì bỏ qua, không làm hỏng cài đặt.
     const cards = await (await cache.match('data/cards.json')).json();
     await Promise.all(cards.map((c) => cache.add(`images/cards/${c.id}.jpg`).catch(() => {})));
@@ -75,7 +82,8 @@ self.addEventListener('fetch', (event) => {
 
   event.respondWith((async () => {
     try {
-      const res = await fetch(req);
+      // no-cache: luôn hỏi lại máy chủ, để main.js mới không chạy với file JS cũ còn trong bộ nhớ đệm.
+      const res = await fetch(req, { cache: 'no-cache' });
       if (res.ok) (await caches.open(CACHE)).put(req, res.clone());
       return res;
     } catch (err) {

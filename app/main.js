@@ -8,7 +8,7 @@ import {
 import { loadProgress, saveProgress } from './storage.js';
 import { review, pickCards, suitStats } from './srs.js';
 import { currentStreak, recordLesson } from './streak.js';
-import { dayKey } from './dates.js';
+import { dayKey, dayLabel } from './dates.js';
 
 const app = document.getElementById('app');
 
@@ -29,7 +29,7 @@ const MODE_ART = {
 // 'match' nối 4 lá với 4 ý nghĩa. 'combo' ý nghĩa khi 2-3 lá đi cạnh nhau (chỉ có ở Ẩn chính).
 // 'story' ghép nghĩa 3 lá theo một cách trải bài.
 // 'dir' cho lá đứng thẳng hoặc lộn ngược, chọn nghĩa đúng chiều.
-// 'mix' trộn các kiểu câu trong một bài, kiểu Duolingo (mặc định).
+// 'mix' (nút "Tổng hợp") trộn các kiểu câu trong một bài, kiểu Duolingo (mặc định).
 const MODES = ['mix', 'meaning', 'card', 'dir', 'match', 'story', 'flash', 'combo'];
 // Lá đại diện cho mỗi cấp trên màn chính.
 const LEVEL_ART = {
@@ -102,8 +102,54 @@ function homeCards() {
   return homeFan;
 }
 
+// ---------- Mèo pháp sư Nyx ----------
+// pose: chao | dung | sai | nhac | xong | het (images/meo/<pose>.svg, vẽ bằng scripts/tao_meo.py).
+function catTalk(pose, lines) {
+  return el('div', { class: 'cat-talk' }, [
+    el('img', { class: 'cat', src: `images/meo/${pose}.svg`, alt: 'Nyx', width: 240, height: 300 }),
+    el('div', { class: 'cat-say' }, lines),
+  ]);
+}
+
+// Chọn ngẫu nhiên một câu, không lặp lại câu vừa nói.
+let lastLine = '';
+function catLine(lines) {
+  const left = lines.filter((s) => s !== lastLine);
+  lastLine = left[Math.floor(Math.random() * left.length)] ?? lines[0];
+  return el('p', { class: 'cat-line', text: lastLine });
+}
+
+// Màn chính: nhắc giữ chuỗi ngày trước, rồi nhắc lá cần ôn; không có gì để nhắc thì chào. Lời chào theo giờ chỉ nói khi mới mở app.
+let greeted = false;
+function homeCat() {
+  const p = state.progress;
+  const mode = currentMode();
+  const streak = currentStreak(p);
+  const studied = p.lastDay === dayKey();
+  const due = mode === 'combo' ? 0
+    : suitStats(state.cards.filter((c) => isUnlocked(c.suit)), mode === 'dir' ? p.srsRev : p.srs).due;
+  const lines = t('cat');
+  const [pose, choices] = streak && !studied ? ['nhac', lines.streak(streak)]
+    : due ? ['nhac', lines.due(due)]
+      : ['chao', studied ? lines.studied : lines.ready];
+  const line = catLine(choices);
+  if (!greeted) line.prepend(`${lines.hello(new Date().getHours())} `);
+  greeted = true;
+  return catTalk(pose, line);
+}
+
+// Bảng phản hồi dưới màn hình. Chừa đúng chiều cao của bảng để kéo lên vẫn thấy hết câu hỏi.
+function showFeedback(good, pose, lines, extra = '') {
+  const fb = document.getElementById('feedback');
+  fb.className = `feedback show ${good ? 'good' : 'bad'}`;
+  fb.replaceChildren(catTalk(pose, lines), extra,
+    el('button', { class: 'next', type: 'button', text: t('next'), onclick: next }));
+  app.style.setProperty('--feedback', `${fb.offsetHeight}px`);
+}
+
 const ICON = {
   lock: 'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3',
+  down: 'M6 9l6 6 6-6',
   star: 'M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z',
 };
 function icon(name) {
@@ -218,12 +264,15 @@ function renderHome() {
       el('span', { class: 'xp' }, [`${state.progress.xp} XP`, langSwitch()]),
     ]),
     fanView(homeCards()),
+    homeCat(),
     dailyButton(),
-    modeSwitch(),
-    el('p', { class: 'mode-hint', text: t('modeHint')[currentMode()] }),
-    el('h2', { class: 'levels-title', text: t('chooseSuit') }),
-    list,
-    el('p', { class: 'home-note', text: t('unlockNote') }),
+    el('section', { class: 'levels-box' }, [
+      el('h2', { class: 'levels-title', text: t('chooseSuit') }),
+      list,
+      // Đã mở hết các bộ thì khỏi nhắc cách mở.
+      SUIT_ORDER.every(isUnlocked) ? '' : el('p', { class: 'home-note', text: t('unlockNote') }),
+    ]),
+    modeButton(),
   );
 }
 
@@ -244,33 +293,72 @@ function applyLang() {
   Object.assign(state, localize(rawData));
 }
 
-// Chọn kiểu bài; lựa chọn được lưu lại cho lần sau.
-function modeSwitch() {
+const modeImg = (m) => cardImg(state.cards.find((c) => c.id === MODE_ART[m]), 'mode-img');
+
+// Màn chính chỉ có một dòng ghi kiểu bài đang chọn; chạm thì mở bảng 8 kiểu.
+function modeButton() {
   const current = currentMode();
-  return el('div', { class: 'modes', role: 'radiogroup', 'aria-label': t('modeGroup') },
-    MODES.map((m) => el('button', {
-      class: m === current ? 'mode active' : 'mode',
-      type: 'button',
-      role: 'radio',
-      'aria-checked': String(m === current),
-      onclick: () => {
-        state.progress.mode = m;
-        saveProgress(state.progress);
-        renderHome();
-      },
-    }, [cardImg(state.cards.find((c) => c.id === MODE_ART[m]), 'mode-img'), el('span', { text: t('modeLabel')[m] })])));
+  return el('button', { class: 'mode-btn', type: 'button', 'aria-haspopup': 'dialog', onclick: openModes }, [
+    modeImg(current),
+    el('span', { class: 'mode-btn-text' }, [`${t('modeGroup')}: `, el('strong', { text: t('modeLabel')[current] })]),
+    icon('down'),
+  ]);
+}
+
+// Bảng chọn kiểu bài trượt lên từ cạnh dưới. Chọn xong thì tự đóng; lựa chọn được lưu lại cho lần sau.
+function openModes() {
+  const current = currentMode();
+  const sheet = el('dialog', { class: 'sheet', 'aria-label': t('modeGroup') }, [
+    el('header', { class: 'sheet-top' }, [
+      el('h2', { text: t('modeGroup') }),
+      el('button', { class: 'close', type: 'button', 'aria-label': t('close'), text: '✕', onclick: () => sheet.close() }),
+    ]),
+    el('div', { class: 'modes', role: 'radiogroup', 'aria-label': t('modeGroup') },
+      MODES.map((m) => el('button', {
+        class: m === current ? 'mode active' : 'mode',
+        type: 'button',
+        role: 'radio',
+        'aria-checked': String(m === current),
+        onclick: () => {
+          state.progress.mode = m;
+          saveProgress(state.progress);
+          sheet.close();
+          renderHome();
+          app.querySelector('.mode-btn').focus({ preventScroll: true });
+        },
+      }, [modeImg(m), el('span', {}, [
+        el('span', { class: 'mode-name', text: t('modeLabel')[m] }),
+        el('span', { class: 'mode-hint', text: t('modeHint')[m] }),
+      ])]))),
+  ]);
+  // Chạm ra ngoài bảng (nền mờ) thì đóng.
+  sheet.addEventListener('click', (event) => { if (event.target === sheet) sheet.close(); });
+  sheet.addEventListener('close', () => sheet.remove());
+  app.append(sheet);
+  sheet.showModal();
+  sheet.querySelector('.mode.active').focus({ preventScroll: true });
 }
 
 // ---------- Lá bài hôm nay ----------
-// Bốc một lần mỗi ngày, lưu ở progress.daily = { day, id, reversed }. Không tính XP, streak hay lịch ôn.
+// Bốc một lần mỗi ngày, lưu ở progress.draws[ngày] = { id, reversed }. Không tính XP, streak hay lịch ôn.
 
-function todaysDraw() {
-  const d = state.progress.daily;
-  const card = d?.day === dayKey() && state.cards.find((c) => c.id === d.id);
-  return card ? { card, reversed: d.reversed } : null;
+function drawOf(day) {
+  const d = state.progress.draws[day];
+  const card = d && state.cards.find((c) => c.id === d.id);
+  return card ? { day, card, reversed: d.reversed } : null;
+}
+
+const todaysDraw = () => drawOf(dayKey());
+
+// Các lá đã bốc trước hôm nay, mới nhất trước.
+function pastDraws() {
+  const today = dayKey();
+  return Object.keys(state.progress.draws).filter((day) => day < today).sort().reverse().map(drawOf).filter(Boolean);
 }
 
 const dirLabel = (reversed) => t(reversed ? 'reversed' : 'upright');
+
+const drawText = ({ card, reversed }) => `${cardName(card)} · ${dirLabel(reversed)}`;
 
 function dailyImg({ card, reversed }, size) {
   return cardImg(card, reversed ? `${size} reversed` : size);
@@ -282,9 +370,7 @@ function dailyButton() {
     draw ? dailyImg(draw, 'daily-thumb') : el('span', { class: 'card-back daily-thumb' }, icon('star')),
     el('span', {}, [
       el('span', { class: 'daily-btn-title', text: t('daily') }),
-      el('span', { class: 'daily-btn-sub', text: draw
-        ? `${cardName(draw.card)} · ${dirLabel(draw.reversed)}`
-        : t('dailySub') }),
+      el('span', { class: 'daily-btn-sub', text: draw ? drawText(draw) : t('dailySub') }),
     ]),
   ]);
 }
@@ -296,9 +382,45 @@ function renderDaily() {
     el('header', { class: 'top' }, [
       el('button', { class: 'close', type: 'button', 'aria-label': t('backHome'), text: '✕', onclick: renderHome }),
       el('h1', { class: 'daily-title', text: t('daily') }),
+      el('button', { class: 'journal-btn', type: 'button', text: t('journal'), onclick: () => renderJournal() }),
     ]),
-    ...(draw ? dailyResult(draw) : dailyDeck()),
+    ...(draw ? [...dailyResult(draw, t('dailyEnergy')), el('p', { class: 'home-note', text: t('dailyTomorrow') })] : dailyDeck()),
   );
+}
+
+// Nhật ký: các lá của những ngày trước; chạm một ngày để xem lại nghĩa.
+function renderJournal(scroll = 0) {
+  const draws = pastDraws();
+  app.replaceChildren(
+    el('header', { class: 'top' }, [
+      el('button', { class: 'close', type: 'button', 'aria-label': t('back'), text: '✕', onclick: renderDaily }),
+      el('h1', { class: 'daily-title', text: t('journalTitle') }),
+    ]),
+    draws.length
+      ? el('ul', { class: 'journal' }, draws.map((draw) => el('li', {}, [
+        el('button', { class: 'daily-btn', type: 'button', onclick: () => renderPastDay(draw) }, [
+          dailyImg(draw, 'daily-thumb'),
+          el('span', {}, [
+            el('span', { class: 'daily-btn-title', text: dayLabel(draw.day, getLang()) }),
+            el('span', { class: 'daily-btn-sub', text: drawText(draw) }),
+          ]),
+        ]),
+      ])))
+      : el('p', { class: 'prompt', text: t('journalEmpty') }),
+  );
+  scrollTo(0, scroll);
+}
+
+function renderPastDay(draw) {
+  const scroll = scrollY; // để quay lại đúng chỗ đang xem trong nhật ký
+  app.replaceChildren(
+    el('header', { class: 'top' }, [
+      el('button', { class: 'close', type: 'button', 'aria-label': t('back'), text: '✕', onclick: () => renderJournal(scroll) }),
+      el('h1', { class: 'daily-title', text: dayLabel(draw.day, getLang()) }),
+    ]),
+    ...dailyResult(draw, t('journalEnergy')),
+  );
+  scrollTo(0, 0);
 }
 
 // Cả bộ 78 lá đã xáo, úp thành vòng tròn; chạm vào đâu thì rút lá ở đó.
@@ -318,7 +440,7 @@ function dailyDeck() {
     }
     deck.disabled = true;
     backs[i].classList.add('drawn');
-    state.progress.daily = { day: dayKey(), id: cards[i].id, reversed: Math.random() < 0.5 };
+    state.progress.draws[dayKey()] = { id: cards[i].id, reversed: Math.random() < 0.5 };
     saveProgress(state.progress);
     // Chờ lá trượt ra khỏi bộ bài; nếu đã thoát màn này thì thôi.
     setTimeout(() => { if (deck.isConnected) renderDaily(); }, 500);
@@ -330,7 +452,7 @@ function dailyDeck() {
   ];
 }
 
-function dailyResult(draw) {
+function dailyResult(draw, label) {
   const { card, reversed } = draw;
   return [
     el('div', { class: 'card-face daily-face' }, [
@@ -339,8 +461,7 @@ function dailyResult(draw) {
       el('h2', { class: 'card-name', text: cardName(card) }),
     ]),
     el('div', { class: 'daily-meaning' },
-      flashSide(t('dailyEnergy'), card, reversed ? 'reversed' : 'upright')),
-    el('p', { class: 'home-note', text: t('dailyTomorrow') }),
+      flashSide(label, card, reversed ? 'reversed' : 'upright')),
   ];
 }
 
@@ -596,15 +717,14 @@ function renderMatch(q) {
       state.score++;
       state.xpGained += XP_PER_CORRECT;
     }
-    const fb = document.getElementById('feedback');
-    fb.className = `feedback show ${state.hearts > 0 ? 'good' : 'bad'}`;
+    const alive = state.hearts > 0;
     checkBtn.parentNode.remove();
-    fb.replaceChildren(
+    showFeedback(alive, alive ? 'dung' : 'sai', [
       el('p', { class: 'verdict', text: state.hearts <= 0
         ? t('noHearts')
         : perfect ? t('perfect', XP_PER_CORRECT) : t(state.mode === 'mix' ? 'questionDone' : 'roundDone', XP_PER_CORRECT) }),
-      el('button', { class: 'next', type: 'button', text: t('next'), onclick: next }),
-    );
+      catLine(alive ? t('cat').right : t('cat').wrong),
+    ]);
   }
 
   app.replaceChildren(
@@ -777,20 +897,17 @@ function answer(btn, opt, optionsBox) {
   });
   if (!opt.correct) btn.classList.add('wrong');
 
-  const fb = document.getElementById('feedback');
-  fb.className = `feedback show ${opt.correct ? 'good' : 'bad'}`;
-  fb.replaceChildren(
+  showFeedback(opt.correct, opt.correct ? 'dung' : 'sai', [
     el('p', { class: 'verdict', text: opt.correct ? t('correct', XP_PER_CORRECT) : t('wrong') }),
+    catLine(opt.correct ? t('cat').right : t('cat').wrong),
     opt.correct ? ''
       : q.type === 'story'
         ? el('p', { class: 'answer', text: t('storyWrong', q.spread.positions
           .filter((_, i) => opt.parts[i] !== q.right[i]).join(', ')) })
         : el('p', { class: 'answer', text: (opt.otherWay ? `${t('dirWrong', q.reversed)} ` : '') + t('answer', q.answer) }),
-    q.type === 'combo' && q.item.source
-      ? el('p', { class: 'combo-source', text: t('bySource', q.item.source) })
-      : '',
-    el('button', { class: 'next', type: 'button', text: t('next'), onclick: next }),
-  );
+  ], q.type === 'combo' && q.item.source
+    ? el('p', { class: 'combo-source', text: t('bySource', q.item.source) })
+    : '');
 }
 
 function next() {
@@ -840,6 +957,7 @@ function finishLesson() {
       firstPass && nextSuit
         ? el('p', { class: 'unlock', text: t('unlocked', nextSuit) })
         : '',
+      catTalk('xong', catLine(t('cat').finish)),
       el('button', { class: 'next', type: 'button', text: t('backHome'), onclick: renderHome }),
       el('button', { class: 'secondary', type: 'button', text: t('again'), onclick: () => startLesson(state.suit) }),
     ]),
@@ -855,6 +973,7 @@ function renderOutOfHearts() {
       el('p', { class: 'score', text: state.mode === 'match'
         ? t('failMatch', state.score)
         : t('failQuiz', state.score) }),
+      catTalk('het', catLine(t('cat').hearts)),
       el('button', { class: 'next', type: 'button', text: t('retry'), onclick: () => startLesson(state.suit) }),
       el('button', { class: 'secondary', type: 'button', text: t('backHome'), onclick: renderHome }),
     ]),
