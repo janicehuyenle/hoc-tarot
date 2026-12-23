@@ -600,7 +600,8 @@ function renderQuestion() {
     options,
     el('footer', { class: 'feedback', id: 'feedback' }),
   );
-  fitImages(q.type === 'card' ? 2 : 1);
+  // Chọn lá: 2 hàng ảnh trên điện thoại, 1 hàng trên iPad nằm ngang.
+  fitImages(new Set([...app.querySelectorAll('.pick')].map((img) => img.offsetTop)).size || 1);
 }
 
 // Câu hỏi dài hơn màn hình thì thu nhỏ ảnh lá cho vừa, khỏi phải kéo. rows: số hàng ảnh xếp chồng.
@@ -1000,6 +1001,9 @@ function renderOutOfHearts() {
     ]),
   );
 }
+
+// Manifest cho xoay ngang để dùng trên iPad; điện thoại thì giữ màn dọc (chỉ có tác dụng ở nơi trình duyệt cho khóa).
+if (Math.min(screen.width, screen.height) < 600) screen.orientation?.lock?.('portrait')?.catch(() => {});
 
 let rawData = null; // dữ liệu gốc cả hai ngôn ngữ, xem localize()
 setLang(state.progress.lang);

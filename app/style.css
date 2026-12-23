@@ -518,3 +518,137 @@ h1, h2 { text-wrap: balance; }
   .flash-back, .daily-face, .tile.mismatch { animation: none; }
   .feedback, .progress-bar, .deck-card { transition: none; }
 }
+
+/* ---------- iPad và màn hình rộng ---------- */
+/* Điện thoại xoay ngang thấp hơn 600px nên không vào đây; iPad chia đôi màn hình hẹp thì dùng giao diện điện thoại. */
+@media (min-width: 700px) and (min-height: 600px) {
+  #app { max-width: 760px; gap: 18px; padding: calc(30px + var(--safe-top)) 40px calc(32px + var(--safe-bottom)); }
+  body::after { inset: calc(12px + var(--safe-top)) 12px calc(12px + var(--safe-bottom)); }
+
+  .card-img.big { height: min(560px, calc(54 * var(--vh))); }
+  .card-img.medium { height: clamp(200px, 100 * var(--vh) - 600px, 440px); }
+  .card-img.small { height: min(230px, calc(22 * var(--vh))); }
+  .card-img.pick { height: min(350px, calc(31 * var(--vh))); }
+  .fan { height: clamp(200px, calc(30 * var(--vh)), 320px); }
+
+  .cat { width: 84px; height: 105px; }
+  .feedback .cat, .result .cat { width: 92px; height: 115px; }
+  .cat-line { font-size: 17px; }
+
+  .home-top { font-size: 18px; }
+  .home-top .title { font-size: 42px; }
+  .lang { padding: 7px 10px; font-size: 14px; }
+  #app:has(.levels) { gap: 22px; }
+  #app:has(.levels) .fan { max-height: 400px; }
+  .levels-title { font-size: 25px; }
+  .levels { gap: 16px; }
+  .level-card { max-width: 116px; }
+  .level-name { font-size: 17px; }
+  .level-meta, .home-note { font-size: 15px; }
+  .mode-btn { font-size: 18px; min-height: 68px; }
+  .mode-img { width: 54px; height: 54px; }
+  .daily-btn { padding: 12px 18px 12px 14px; }
+  .daily-thumb { width: 40px; }
+  .daily-btn-title { font-size: 22px; }
+  .daily-btn-sub { font-size: 16px; }
+
+  .sheet { max-width: 700px; margin: auto; padding: 8px 20px 20px; border-bottom: 1px solid var(--gold-dim); border-radius: 22px; }
+  .modes { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .mode { padding: 10px 12px; }
+  .mode-name { font-size: 17px; }
+  .mode-hint { font-size: 14px; }
+
+  .hearts { font-size: 26px; }
+  .prompt { font-size: 18px; }
+  .suit { font-size: 16px; }
+  .card-name { font-size: 31px; }
+  .card-meaning { font-size: 27px; }
+  .options { gap: 12px; }
+  .option { min-height: 66px; padding: 15px 22px; font-size: 18px; }
+  .option.card-option { font-size: 17px; }
+  .card-options { gap: 20px; }
+  .feedback > * { max-width: 680px; }
+  .verdict { font-size: 24px; }
+  .answer { font-size: 17px; }
+  .next, .secondary { min-height: 58px; font-size: 18px; }
+
+  .match { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .match-col { gap: 14px; }
+  .tile { --tile: clamp(80px, (100 * var(--vh) - 310px) / 4, 200px); min-height: var(--tile); padding: 12px; font-size: 17px; }
+  .tile.name { gap: 14px; padding: 9px 12px; }
+  .tile-img { height: calc(var(--tile) - 22px); }
+  .rev-tag { font-size: 15px; }
+  .match-note { font-size: 16px; }
+
+  .combo-imgs:has(> :nth-child(3)) .card-img.small { height: min(210px, calc(20 * var(--vh))); }
+  .combo-stack .card-img + .card-img { margin-left: calc(-11 * var(--vh)); }
+  .combo-part { font-size: 25px; }
+  .combo-context, .combo-source { font-size: 17px; }
+
+  .story-intro { font-size: 18px; }
+  .story-pos { font-size: 19px; }
+  .story-name { font-size: 16px; }
+  .story-cards .card-img { height: clamp(120px, 100 * var(--vh) - 640px, 300px); }
+  .story-options .option { align-items: center; padding: 12px 10px; font-size: 16px; }
+
+  .flip-hint { font-size: 16px; }
+  /* Khoảng hở phía trên cố định (không căn giữa), để câu hỏi không nhảy khi bảng phản hồi hiện lên. */
+  #app > .card-face:has(+ .options), #app > .card-meaning { margin-top: calc(3 * var(--vh)); }
+  #app > .card-face + .options { margin-top: calc(1.5 * var(--vh)); }
+  #app > :is(.flash-front, .deck) { margin-block: auto; }
+  .combo-imgs { gap: 22px; }
+  .combo-imgs .card-img.small { height: min(330px, calc(28 * var(--vh))); }
+  /* Lật thẻ: nghĩa xuôi và ngược đứng cạnh nhau. */
+  .flash-back { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; align-items: start; padding: 24px; }
+  .flash-head { grid-column: 1 / -1; }
+  .flash-side h2, .daily-reading h2 { font-size: 22px; }
+  .keywords li { font-size: 16px; }
+  .flash-meaning { font-size: 17px; }
+
+  .result { width: 100%; max-width: 560px; margin: auto; }
+  .result h1 { font-size: 40px; }
+  .score { font-size: 20px; }
+
+  /* Lá bài hôm nay: lá đứng yên bên trái, chữ bên phải. */
+  .deck { align-self: center; width: min(100%, 100 * var(--vh) - 240px, 660px); }
+  .deck-hint { font-size: 22px; }
+  .daily-title { font-size: 28px; }
+  .journal-btn { font-size: 16px; }
+  .journal { grid-template-columns: 1fr 1fr; gap: 14px; }
+  #app:has(> .daily-reading) { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); grid-template-rows: auto; align-content: start; gap: 18px 28px; }
+  #app:has(> .daily-reading) > * { grid-column: 2; }
+  #app:has(> .daily-reading) > .top { grid-column: 1 / -1; }
+  #app > .daily-face { grid-column: 1; grid-row: 2 / span 3; align-self: start; position: sticky; top: calc(30px + var(--safe-top)); }
+  #app > .daily-face .card-img { width: 100%; max-width: 300px; height: auto; }
+  .daily-reading { margin: 0; padding: 22px; }
+  .daily-text { font-size: 18px; }
+  .daily-ask { font-size: 18px; }
+  .daily-ask span, .daily-quote figcaption { font-size: 15px; }
+  .daily-quote blockquote { font-size: 20px; }
+  .daily-meaning { padding: 0 22px 22px; }
+}
+
+/* iPad nằm ngang: hai cột. */
+@media (min-width: 960px) and (min-height: 600px) and (orientation: landscape) {
+  #app { max-width: 1120px; }
+  .card-img.medium { height: clamp(200px, 100 * var(--vh) - 330px, 480px); }
+  .card-img.pick { height: min(370px, calc(48 * var(--vh))); }
+  .card-options { grid-template-columns: repeat(4, 1fr); }
+
+  #app:has(.levels) { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto auto; justify-content: normal; gap: 20px 44px; }
+  .home-top { grid-column: 1 / -1; }
+  #app:has(.levels) .fan { grid-column: 1; grid-row: 2 / span 2; align-self: center; width: 100%; height: min(290px, 24vw, calc(50 * var(--vh))); }
+  #app:has(.levels) > .cat-talk { grid-column: 1; grid-row: 4; }
+  #app:has(.levels) > .levels-box { grid-column: 2; grid-row: 2; align-self: center; }
+  #app:has(.levels) > .daily-btn { grid-column: 2; grid-row: 3; }
+  #app:has(.levels) > .mode-btn { grid-column: 2; grid-row: 4; }
+  .levels { gap: 10px; }
+
+  /* Câu hỏi: lá bên trái, đáp án bên phải. Ghép chuyện giữ trên dưới vì lời giải phải thẳng cột với lá. */
+  #app:has(> .card-face:not(.story-face) + .options) { display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: 18px 44px; }
+  #app:has(> .card-face:not(.story-face) + .options) > :is(.top, .prompt) { grid-column: 1 / -1; }
+  #app > .card-face:not(.story-face) + .options { align-self: center; margin-top: 0; }
+  .story-cards .card-img { height: clamp(110px, 100 * var(--vh) - 560px, 300px); }
+  .story-options .option { min-height: 54px; padding: 8px 10px; }
+  .result .fan { height: clamp(110px, 100 * var(--vh) - 545px, 320px); }
+}
