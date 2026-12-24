@@ -17,7 +17,7 @@ const STR = {
     suit: SUIT_VI,
     modeLabel: {
       mix: 'Tổng hợp', meaning: 'Chọn nghĩa', card: 'Chọn lá', dir: 'Xuôi / Ngược', match: 'Nối lá',
-      story: 'Ghép chuyện', flash: 'Lật thẻ', combo: 'Tổ hợp',
+      story: 'Ghép chuyện', flash: 'Học nghĩa', combo: 'Tổ hợp',
     },
     modeHint: {
       mix: 'Mỗi bài gồm nhiều dạng: chọn nghĩa, chọn lá, xuôi / ngược, nối lá, ghép chuyện (và tổ hợp ở Ẩn chính).',
@@ -26,7 +26,7 @@ const STR = {
       dir: 'Lá đứng thẳng hay lộn ngược? Chọn nghĩa đúng với chiều của lá.',
       match: 'Nối 4 lá (có lá ngược) với 4 ý nghĩa rồi bấm Kiểm tra. Còn cặp sai thì mất 1 tim.',
       story: 'Rút 3 lá, có thể có lá ngược, rồi chọn lời giải ghép đúng nghĩa từng lá.',
-      flash: 'Lật thẻ xem từ khóa và nghĩa, rồi tự đánh giá. Không mất tim, không mở bộ mới.',
+      flash: 'Lật từng lá của cả bộ để đọc tranh, nghĩa xuôi, nghĩa ngược. Không mất tim, không mở bộ mới.',
       combo: 'Chọn ý nghĩa khi 2-3 lá đi cạnh nhau. Chỉ có ở Ẩn chính, không mở bộ mới.',
     },
     hearts: (k) => `${k} tim`,
@@ -46,6 +46,7 @@ const STR = {
     unlockNote: 'Xong một bài của bộ này để mở bộ tiếp theo.',
     modeGroup: 'Dạng bài tập',
     close: 'Đóng',
+    nyxTalk: 'Nghe Nyx nói',
     // Lời của mèo Nyx (nữ thần Đêm): chỉ chào, khen, động viên, nhắc học; không nói thêm nghĩa lá bài.
     cat: {
       // Mỗi lần mở app chọn một câu chào, nối với một câu ở ready, due, streak hoặc studied.
@@ -118,7 +119,8 @@ const STR = {
     askCard: (c, reversed) => `${c}: lá nào mang ý nghĩa này (chiều ${reversed ? 'ngược' : 'xuôi'})?`,
     askMeaning: (c, reversed) => `${c}: lá bài này mang ý nghĩa gì (chiều ${reversed ? 'ngược' : 'xuôi'})?`,
     askDir: (c, reversed) => `${c}: lá bài này mang ý nghĩa gì ở chiều ${reversed ? 'ngược' : 'xuôi'}?`,
-    askFlash: (i, total) => `Thẻ ${i}/${total}: nhớ lại từ khóa và ý nghĩa của lá này.`,
+    askFlash: (i, total) => `Lá ${i}/${total}: nhìn tranh, thử nhớ ý nghĩa rồi lật thẻ.`,
+    studyResume: (i, total) => `Học tiếp từ lá ${i}/${total}.`,
     flip: 'Lật thẻ',
     flipHint: 'Chạm để lật thẻ',
     forgot: 'Chưa nhớ',
@@ -167,7 +169,7 @@ const STR = {
     suit: SUIT_EN,
     modeLabel: {
       mix: 'Mix', meaning: 'Meanings', card: 'Cards', dir: 'Up / Reversed', match: 'Match',
-      story: 'Story', flash: 'Flashcards', combo: 'Combos',
+      story: 'Story', flash: 'Learn', combo: 'Combos',
     },
     modeHint: {
       mix: 'A bit of everything: meanings, cards, reversals, matching, story (plus combos in the Major Arcana).',
@@ -176,7 +178,7 @@ const STR = {
       dir: 'Is the card upright or reversed? Pick the meaning that fits.',
       match: 'Match 4 cards (some reversed) to 4 meanings, then tap Check. Any wrong pair costs 1 heart.',
       story: 'Draw 3 cards, some may be reversed, then pick the reading that fits them all.',
-      flash: 'Flip a card, then rate yourself. No hearts lost, no new suit unlocked.',
+      flash: 'Flip every card: picture, upright and reversed meanings. No hearts lost, no new suit.',
       combo: 'What do 2-3 cards mean side by side? Major Arcana only, no new suit unlocked.',
     },
     hearts: (k) => n(k, 'heart'),
@@ -195,6 +197,7 @@ const STR = {
     unlockNote: 'Finish one lesson in a suit to unlock the next.',
     modeGroup: 'Exercise type',
     close: 'Close',
+    nyxTalk: 'Hear from Nyx',
     cat: {
       hello: (h) => h < 12 ? ['Meow! Good morning!', 'You’re up! Nyx is so happy!', 'Morning! Time for a big stretch!']
         : h < 18 ? ['Meow! Good afternoon!', 'There you are! Nyx missed you!']
@@ -261,7 +264,8 @@ const STR = {
     askCard: (c, reversed) => `${c}: which card has this ${reversed ? 'reversed' : 'upright'} meaning?`,
     askMeaning: (c, reversed) => `${c}: what does this card mean ${reversed ? 'reversed' : 'upright'}?`,
     askDir: (c, reversed) => `${c}: what does this card mean ${reversed ? 'reversed' : 'upright'}?`,
-    askFlash: (i, total) => `Card ${i}/${total}: recall its keywords and meaning.`,
+    askFlash: (i, total) => `Card ${i}/${total}: look, recall its meaning, then flip.`,
+    studyResume: (i, total) => `Continue from card ${i}/${total}.`,
     flip: 'Flip card',
     flipHint: 'Tap to flip',
     forgot: 'Not yet',

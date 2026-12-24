@@ -25,30 +25,31 @@ const MODE_ART = {
   story: 'the-world', flash: 'the-sun', combo: 'the-empress',
 };
 
-// Kiểu bài: 'meaning' cho lá chọn nghĩa, 'card' cho nghĩa chọn lá, 'flash' lật thẻ ghi nhớ.
+// Kiểu bài: 'meaning' cho lá chọn nghĩa, 'card' cho nghĩa chọn lá, 'flash' (nút "Học nghĩa") lật thẻ đọc hết các lá của bộ.
 // 'match' nối 4 lá với 4 ý nghĩa. 'combo' ý nghĩa khi 2-3 lá đi cạnh nhau (chỉ có ở Ẩn chính).
 // 'story' ghép nghĩa 3 lá theo một cách trải bài.
 // 'dir' cho lá đứng thẳng hoặc lộn ngược, chọn nghĩa đúng chiều.
 // 'mix' (nút "Tổng hợp") trộn các kiểu câu trong một bài, kiểu Duolingo (mặc định).
-const MODES = ['mix', 'meaning', 'card', 'dir', 'match', 'story', 'flash', 'combo'];
+const MODES = ['flash', 'mix', 'meaning', 'card', 'dir', 'match', 'story', 'combo'];
+const DEFAULT_MODE = 'mix';
 // Lá đại diện cho mỗi cấp trên màn chính.
 const LEVEL_ART = {
   major: 'the-high-priestess', cups: 'ace-of-cups', wands: 'ace-of-wands',
   swords: 'ace-of-swords', pentacles: 'ace-of-pentacles',
 };
 const ALL = 'all'; // "Trọn bộ": trộn lá của mọi bộ đã mở, không phải một cấp trong SUIT_ORDER
-const ALL_ART = 'wheel-of-fortune';
 const COMBO_SUITS = ['major'];
 const MIX_MATCH = 2; // số vòng nối lá trong bài trộn
 const MIX_COMBO = 2; // số câu tổ hợp trong bài trộn (chỉ cấp có tổ hợp)
 const MIX_DIR = 2; // số câu xuôi / ngược trong bài trộn (ít nhất một câu chiều ngược)
 const REV_PER_LESSON = 3; // số câu hỏi lá ngược trong bài Chọn nghĩa, Chọn lá (10 câu)
 const MIX_STORY = 1; // số câu ghép chuyện trong bài trộn
+const NYX_TALK_MS = 6500; // lời nhắn của Nyx ở màn chính hiện bao lâu rồi tự ẩn
 const LIBRARY_HINT_RATE = 0.25; // tỉ lệ Nyx nhắc chạm quạt bài để mở Thư viện
 const THEME_RATE = 0.5; // tỉ lệ câu ghép chuyện hỏi theo chủ đề (tình yêu, công việc), nếu lá có nghĩa chủ đề
 
 function currentMode() {
-  return MODES.includes(state.progress.mode) ? state.progress.mode : MODES[0];
+  return MODES.includes(state.progress.mode) ? state.progress.mode : DEFAULT_MODE;
 }
 
 const state = {
@@ -112,6 +113,7 @@ function homeCards() {
 }
 
 // ---------- Mèo pháp sư Nyx ----------
+// Dùng ở bảng phản hồi và màn kết quả; màn chính dùng homeCat.
 // pose: chao | dung | sai | nhac | xong | het (images/meo/<pose>.svg, vẽ bằng scripts/tao_meo.py).
 function catTalk(pose, lines) {
   return el('div', { class: 'cat-talk' }, [
@@ -128,22 +130,52 @@ function catLine(lines) {
   return el('p', { class: 'cat-line', text: lastLine });
 }
 
-// Màn chính: nhắc giữ chuỗi ngày trước, rồi thỉnh thoảng nhắc có Thư viện, rồi nhắc lá cần ôn; không có gì để nhắc thì chào. Lời chào theo giờ chỉ nói khi mới mở app.
+// Màn chính: Nyx bám trên mép khung Lá bài hôm nay. Lời nhắn nổi trên quạt bài rồi tự ẩn, không chiếm chỗ riêng;
+// chạm lời nhắn thì ẩn ngay, chạm Nyx thì nghe câu khác. Nyx tự nói khi mới mở app, khi sang ngày mới và sau bài học đầu tiên trong ngày.
 let greeted = false;
+let lastTalk = '';
 function homeCat() {
   const p = state.progress;
   const streak = currentStreak(p);
   const studied = p.lastDay === dayKey();
   const { due } = suitStats(unlockedCards(), p.srs);
   const lines = t('cat');
-  const [pose, choices] = streak && !studied ? ['nhac', lines.streak(streak)]
-    : Math.random() < LIBRARY_HINT_RATE ? ['nhac', lines.library]
-    : due ? ['nhac', lines.due]
-      : ['chao', studied ? lines.studied : lines.ready];
-  const line = catLine(choices);
-  if (!greeted) line.prepend(`${shuffle(lines.hello(new Date().getHours()))[0]} `);
-  greeted = true;
-  return catTalk(pose, line);
+  const img = el('img', { src: 'images/meo/bam.svg', alt: '', width: 316, height: 336 });
+  const say = el('div', { class: 'cat-say nyx-say', role: 'status' });
+  let timer;
+  const hide = () => {
+    clearTimeout(timer);
+    say.classList.remove('show');
+    img.src = 'images/meo/bam.svg';
+    // Lời nhắn đầu tiên ẩn rồi thì quạt bài mới gợi ý Thư viện, để hai thứ không đè nhau.
+    if (!greeted) document.querySelector('.fan-btn')?.classList.add('hint');
+    greeted = true;
+  };
+  const speak = (line) => {
+    clearTimeout(timer);
+    say.replaceChildren(line);
+    say.classList.add('show');
+    img.src = 'images/meo/bam-noi.svg';
+    timer = setTimeout(hide, NYX_TALK_MS);
+  };
+  say.addEventListener('click', hide);
+
+  const now = `${dayKey()} ${studied}`;
+  if (now !== lastTalk) {
+    lastTalk = now;
+    // Nhắc giữ chuỗi ngày trước, rồi thỉnh thoảng nhắc có Thư viện, rồi nhắc lá cần ôn. Lời chào theo giờ chỉ nói khi mới mở app.
+    const line = catLine(streak && !studied ? lines.streak(streak)
+      : Math.random() < LIBRARY_HINT_RATE ? lines.library
+        : due ? lines.due
+          : studied ? lines.studied : lines.ready);
+    if (!greeted) line.prepend(`${shuffle(lines.hello(new Date().getHours()))[0]} `);
+    speak(line);
+  }
+  const all = [...lines.library, ...(due ? lines.due : []), ...(studied ? lines.studied : lines.ready), ...(streak && !studied ? lines.streak(streak) : [])];
+  return [
+    el('button', { class: 'nyx', type: 'button', 'aria-label': t('nyxTalk'), onclick: () => speak(catLine(all)) }, img),
+    say,
+  ];
 }
 
 // Bảng phản hồi dưới màn hình. Chừa đúng chiều cao của bảng để kéo lên vẫn thấy hết câu hỏi.
@@ -157,6 +189,7 @@ function showFeedback(good, pose, lines, extra = '') {
 
 const ICON = {
   lock: 'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3',
+  night: 'M13.5 4.5a7.5 7.5 0 1 0 6 11.5a6.3 6.3 0 0 1-6-11.5zM19 4.2l.7 2.1 2.1.7-2.1.7-.7 2.1-.7-2.1-2.1-.7 2.1-.7z',
   star: 'M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z',
 };
 function icon(name) {
@@ -294,8 +327,7 @@ function renderHome() {
       el('span', { class: 'xp' }, [`${shortXp(state.progress.xp)} XP`, langSwitch()]),
     ]),
     libraryFan(),
-    homeCat(),
-    dailyButton(),
+    el('div', { class: 'today-box' }, [dailyButton(), ...homeCat()]),
     el('section', { class: 'levels-box' }, [
       el('h2', { class: 'levels-title', text: t('chooseSuit') }),
       list,
@@ -305,12 +337,17 @@ function renderHome() {
   );
 }
 
-// Nút Trọn bộ dưới 5 bộ bài, chỉ hiện khi đã mở từ 2 bộ.
+// Nút Trọn bộ dưới 5 bộ bài, chỉ hiện khi đã mở từ 2 bộ. Quạt nhỏ có một lá của mỗi bộ đã mở.
 function allButton() {
   const pool = unlockedCards();
   const { learned, due } = suitStats(pool, state.progress.srs);
+  const suits = SUIT_ORDER.filter(isUnlocked);
   return el('button', { class: 'daily-btn all-btn', type: 'button', 'aria-haspopup': 'dialog', onclick: () => openModes(ALL) }, [
-    cardImg(state.cards.find((c) => c.id === ALL_ART), 'daily-thumb'),
+    el('span', { class: 'all-fan', 'aria-hidden': 'true' }, suits.map((suit, i) => {
+      const img = cardImg(state.cards.find((c) => c.id === LEVEL_ART[suit]), 'all-card');
+      img.style.setProperty('--i', i - (suits.length - 1) / 2);
+      return img;
+    })),
     el('span', {}, [
       el('span', { class: 'daily-btn-title', text: t('allCards') }),
       el('span', { class: 'daily-btn-sub', text: t('allMeta', pool.length, state.cards.length, learned, due) }),
@@ -347,7 +384,8 @@ const modeImg = (m) => cardImg(state.cards.find((c) => c.id === MODE_ART[m]), 'm
 // Tổ hợp chỉ có ở Ẩn chính nên bộ khác không hiện dạng này. Dạng chọn lần trước được tô sáng.
 function openModes(suit) {
   const modes = MODES.filter((m) => m !== 'combo' || COMBO_SUITS.includes(suit));
-  const last = modes.includes(currentMode()) ? currentMode() : modes[0];
+  const last = modes.includes(currentMode()) ? currentMode() : DEFAULT_MODE;
+  const hint = (m) => (m === 'flash' && studyOf(suit).index ? t('studyResume', studyOf(suit).index + 1, lessonPool(suit).length) : t('modeHint')[m]);
   const title = `${suit === ALL ? t('allCards') : t('suit')[suit]} · ${t('modeGroup')}`;
   const sheet = el('dialog', { class: 'sheet', 'aria-label': title }, [
     el('header', { class: 'sheet-top' }, [
@@ -366,7 +404,7 @@ function openModes(suit) {
         },
       }, [modeImg(m), el('span', {}, [
         el('span', { class: 'mode-name', text: t('modeLabel')[m] }),
-        el('span', { class: 'mode-hint', text: t('modeHint')[m] }),
+        el('span', { class: 'mode-hint', text: hint(m) }),
       ])]))),
   ]);
   // Chạm ra ngoài bảng (nền mờ) thì đóng.
@@ -402,14 +440,17 @@ function dailyImg({ card, reversed }, size) {
   return cardImg(card, reversed ? `${size} reversed` : size);
 }
 
+// Khung trên màn chính: lá bài cài nghiêng như trong túi vải, góc phải là trăng sao. Chưa rút thì là lá úp.
 function dailyButton() {
   const draw = todaysDraw();
-  return el('button', { class: 'daily-btn', type: 'button', onclick: () => renderDaily() }, [
-    draw ? dailyImg(draw, 'daily-thumb') : el('span', { class: 'card-back daily-thumb' }, icon('star')),
-    el('span', {}, [
+  return el('button', { class: 'daily-btn today', type: 'button', onclick: () => renderDaily() }, [
+    draw ? dailyImg(draw, 'today-card') : el('span', { class: 'card-back today-card' }, icon('star')),
+    el('span', { class: 'today-text' }, [
       el('span', { class: 'daily-btn-title', text: t('daily') }),
-      el('span', { class: 'daily-btn-sub', text: draw ? drawText(draw) : t('dailySub') }),
+      draw ? el('span', { class: 'today-name' }, [draw.card.name_en, el('span', { text: ` · ${dirLabel(draw.reversed)}` })])
+        : el('span', { class: 'daily-btn-sub', text: t('dailySub') }),
     ]),
+    icon('night'),
   ]);
 }
 
@@ -522,10 +563,10 @@ function dailyReading(label, { quote, ...sides }, dir) {
 // Xem tự do cả 78 lá, kể cả bộ đang khóa. Không tính XP, streak hay lịch ôn.
 // Phần đọc tranh ở data/pictures.json, nghĩa xuôi và ngược lấy từ cards.json.
 
-// Quạt 5 lá ở màn chính là nút mở Thư viện. Mới mở app thì quạt gợn nhẹ và hiện chữ "Thư viện" vài giây (điện thoại không có hover);
+// Quạt 5 lá ở màn chính là nút mở Thư viện. Mới mở app, sau khi lời nhắn của Nyx ẩn (homeCat), thì quạt gợn nhẹ và hiện chữ "Thư viện" vài giây (điện thoại không có hover);
 // dùng chuột thì rê vào là quạt xòe ra và hiện chữ.
 function libraryFan() {
-  const fan = el('button', { class: greeted ? 'fan fan-btn' : 'fan fan-btn hint', type: 'button', 'aria-label': t('libraryOpen', state.cards.length), onclick: () => renderLibrary() });
+  const fan = el('button', { class: 'fan fan-btn', type: 'button', 'aria-label': t('libraryOpen', state.cards.length), onclick: () => renderLibrary() });
   fan.append(...fanView(homeCards()).children, el('span', { class: 'fan-label', text: t('library') }));
   return fan;
 }
@@ -562,17 +603,35 @@ function renderLibrary(from = null) {
 function renderLibraryCard(card) {
   const total = state.cards.length;
   const index = state.cards.indexOf(card);
-  const pic = state.pictures[card.id];
   const go = (step) => renderLibraryCard(state.cards[(index + step + total) % total]);
+  const page = cardPage(card);
+  swipe(page, go);
 
-  const img = cardImg(card, 'big');
+  app.replaceChildren(
+    el('header', { class: 'top' }, [
+      el('button', { class: 'close', type: 'button', 'aria-label': t('back'), text: '✕', onclick: () => renderLibrary(card) }),
+      el('span', { class: 'lib-count', text: t('libraryCount', index + 1, total) }),
+    ]),
+    page,
+    el('nav', { class: 'lib-nav' }, [
+      el('button', { class: 'secondary', type: 'button', text: `‹ ${t('prevCard')}`, onclick: () => go(-1) }),
+      el('button', { class: 'secondary', type: 'button', text: `${t('nextCard')} ›`, onclick: () => go(1) }),
+    ]),
+  );
+  scrollTo(0, 0);
+}
+
+// Trang đọc một lá, dùng chung cho Thư viện và Học nghĩa: tranh, câu chuyện trong tranh, chiều xuôi, chiều ngược.
+function cardPage(card, size = 'big') {
+  const pic = state.pictures[card.id];
+  const img = cardImg(card, size);
   const turn = el('button', { class: 'flip-hint', type: 'button', text: t('turnCard'), onclick: () => {
     turn.textContent = t(img.classList.toggle('reversed') ? 'turnBack' : 'turnCard');
   } });
   const reversed = flashSide(t('reversed'), card, 'reversed');
   reversed.querySelector('h2').after(el('p', { class: 'lib-turned', text: pic.reversed }));
 
-  const page = el('article', { class: 'lib-page' }, [
+  return el('article', { class: 'lib-page' }, [
     el('div', { class: 'card-face lib-face' }, [
       img,
       el('span', { class: 'suit', text: t('suit')[card.suit] }),
@@ -591,20 +650,6 @@ function renderLibraryCard(card) {
       el('div', { class: 'daily-meaning' }, reversed),
     ]),
   ]);
-  swipe(page, go);
-
-  app.replaceChildren(
-    el('header', { class: 'top' }, [
-      el('button', { class: 'close', type: 'button', 'aria-label': t('back'), text: '✕', onclick: () => renderLibrary(card) }),
-      el('span', { class: 'lib-count', text: t('libraryCount', index + 1, total) }),
-    ]),
-    page,
-    el('nav', { class: 'lib-nav' }, [
-      el('button', { class: 'secondary', type: 'button', text: `‹ ${t('prevCard')}`, onclick: () => go(-1) }),
-      el('button', { class: 'secondary', type: 'button', text: `${t('nextCard')} ›`, onclick: () => go(1) }),
-    ]),
-  );
-  scrollTo(0, 0);
 }
 
 // Vuốt ngang: sang trái là lá sau (+1), sang phải là lá trước (-1).
@@ -626,8 +671,16 @@ function swipe(node, go) {
 
 // ---------- Bài học ----------
 
+const lessonPool = (suit) => (suit === ALL ? unlockedCards() : state.cards.filter((c) => c.suit === suit));
+
+// Chỗ đang học dở của Học nghĩa ở mỗi bộ: { index, score }.
+function studyOf(suit) {
+  const saved = state.progress.study[suit];
+  return saved && saved.index < lessonPool(suit).length ? saved : { index: 0, score: 0 };
+}
+
 function startLesson(suit) {
-  const pool = suit === ALL ? unlockedCards() : state.cards.filter((c) => c.suit === suit);
+  const pool = lessonPool(suit);
   const mode = currentMode();
   let lesson;
   if (mode === 'mix') {
@@ -655,19 +708,17 @@ function startLesson(suit) {
     const reversed = pickLesson(pool, state.progress.srsRev, REV_PER_LESSON).map((c) => make(c, true));
     lesson = shuffle([...reversed, ...pickLesson(without(pool, reversed), state.progress.srs,
       QUESTIONS_PER_LESSON - reversed.length).map((c) => make(c, false))]);
+  } else if (mode === 'flash') {
+    // Học nghĩa: đủ mọi lá của bộ, theo thứ tự trong bộ như Thư viện.
+    lesson = pool.map((card) => ({ type: 'flash', card }));
   } else {
-    const make = {
-      story: (card) => storyQ(card, pool),
-      flash: (card) => ({ type: 'flash', card }),
-    }[mode];
-    lesson = pickLesson(pool, state.progress.srs, QUESTIONS_PER_LESSON).map(make);
+    lesson = pickLesson(pool, state.progress.srs, QUESTIONS_PER_LESSON).map((card) => storyQ(card, pool));
   }
   Object.assign(state, {
     suit,
     mode,
     lesson,
-    index: 0,
-    score: 0,
+    ...(mode === 'flash' ? studyOf(suit) : { index: 0, score: 0 }),
     hearts: MAX_HEARTS,
     xpGained: 0,
   });
@@ -903,7 +954,8 @@ function renderMatch(q) {
   paint();
 }
 
-// ---------- Flashcard ----------
+// ---------- Học nghĩa (flashcard) ----------
+// Mặt trước là lá bài, lật ra là trang đọc như trong Thư viện. Học dở thì lần sau vào tiếp đúng lá đó.
 
 function keywordList(words) {
   return el('ul', { class: 'keywords' }, words.map((w) => el('li', { text: w })));
@@ -931,17 +983,10 @@ function renderFlash(q) {
   const footer = el('footer', { class: 'feedback flash-rate', id: 'feedback' });
 
   const flip = () => {
-    face.replaceWith(el('div', { class: 'card-face flash-back' }, [
-      el('div', { class: 'flash-head' }, [
-        cardImg(card, 'small'),
-        el('div', {}, [
-          el('span', { class: 'suit', text: t('suit')[card.suit] }),
-          el('h1', { class: 'card-name', text: cardName(card) }),
-        ]),
-      ]),
-      flashSide(t('upright'), card, 'upright'),
-      flashSide(t('reversed'), card, 'reversed'),
-    ]));
+    const page = cardPage(card, 'medium');
+    page.classList.add('flash-back');
+    face.replaceWith(page);
+    scrollTo(0, 0);
     footer.className = 'feedback flash-rate show';
     footer.replaceChildren(el('div', { class: 'rate-buttons' }, [
       el('button', { class: 'secondary', type: 'button', text: t('forgot'), onclick: () => rateFlash(false) }),
@@ -962,8 +1007,9 @@ function rateFlash(remembered) {
   const q = state.lesson[state.index];
   const p = state.progress;
   p.srs[q.card.id] = review(p.srs[q.card.id], remembered);
-  saveProgress(p);
   if (remembered) state.score++;
+  p.study[state.suit] = { index: state.index + 1, score: state.score };
+  saveProgress(p);
   next();
 }
 
@@ -1084,6 +1130,11 @@ function next() {
 }
 
 function quitLesson() {
+  // Học nghĩa nhớ chỗ đang học nên thoát lúc nào cũng được.
+  if (state.mode === 'flash') {
+    scrollTo(0, 0);
+    return renderHome();
+  }
   if (confirm(t('quitConfirm'))) renderHome();
 }
 
@@ -1099,11 +1150,12 @@ function lessonCards() {
 function finishLesson() {
   const p = state.progress;
   const isFlash = state.mode === 'flash';
+  if (isFlash) delete p.study[state.suit];
   // Trọn bộ không phải một cấp nên cũng không mở cấp.
   const unlocks = !isFlash && state.mode !== 'combo' && state.suit !== ALL;
   state.xpGained += XP_LESSON_BONUS;
   p.xp += state.xpGained;
-  // Lật thẻ là tự đánh giá nên không mở cấp mới.
+  // Học nghĩa là tự đánh giá nên không mở cấp mới.
   const firstPass = unlocks && !p.completed.includes(state.suit);
   if (firstPass) p.completed.push(state.suit);
   const streakUp = recordLesson(p);

@@ -1,10 +1,11 @@
 // Lưu tiến độ trên máy (localStorage): tổng XP, các cấp độ đã qua,
 // streak ngày, lịch ôn của từng lá (srs), lịch ôn riêng cho chiều ngược (srsRev), kiểu bài đang chọn (mode),
-// các lá đã bốc theo ngày (draws: { 'YYYY-MM-DD': { id, reversed } }), ngôn ngữ (lang: 'vi' | 'en').
+// các lá đã bốc theo ngày (draws: { 'YYYY-MM-DD': { id, reversed } }), ngôn ngữ (lang: 'vi' | 'en'),
+// chỗ đang học dở của Học nghĩa theo bộ (study: { major: { index, score } }).
 
 const KEY = 'tarot-progress-v1';
 
-const DEFAULT = () => ({ xp: 0, completed: [], streak: 0, lastDay: null, srs: {}, srsRev: {}, mode: 'mix', draws: {}, lang: 'vi' });
+const DEFAULT = () => ({ xp: 0, completed: [], streak: 0, lastDay: null, srs: {}, srsRev: {}, mode: 'mix', draws: {}, study: {}, lang: 'vi' });
 
 export function loadProgress() {
   try {
