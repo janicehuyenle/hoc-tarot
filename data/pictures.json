@@ -1,0 +1,3442 @@
+{
+ "the-fool": {
+  "vi": {
+   "story": "Một chàng trai trẻ lên đường vào buổi sáng đẹp trời, mặt ngẩng lên trời, bước chân đã tới sát mép vực. Chú chó nhỏ nhảy cẫng bên cạnh. Chàng chưa biết phía trước có gì, và cũng chẳng bận tâm.",
+   "clues": [
+    {
+     "see": "Mép vực dưới chân",
+     "mean": "Bước vào điều chưa biết: một khởi đầu, cũng là một rủi ro"
+    },
+    {
+     "see": "Bông hồng trắng trên tay",
+     "mean": "Sự ngây thơ, trong trắng"
+    },
+    {
+     "see": "Tay nải bé xíu chưa mở",
+     "mean": "Tinh thần tự do; có sẵn hành trang mà chưa biết dùng"
+    },
+    {
+     "see": "Chú chó trắng",
+     "mean": "Người bạn vừa đi cùng, vừa cảnh báo"
+    }
+   ],
+   "reversed": "Khi lộn ngược, chàng trai như đang rơi khỏi vách đá: tự do hóa thành liều lĩnh, khờ dại.",
+   "hook": "Mắt nhìn trời, chân sát vực: bắt đầu bằng niềm tin."
+  },
+  "en": {
+   "story": "A young man sets out on a bright morning, face lifted to the sky, one step from the edge of a cliff. A little dog leaps beside him. He does not know what lies ahead, and does not mind.",
+   "clues": [
+    {
+     "see": "The cliff edge",
+     "mean": "A step into the unknown: a beginning, and a risk"
+    },
+    {
+     "see": "The white rose",
+     "mean": "Innocence and purity"
+    },
+    {
+     "see": "The small unopened bundle",
+     "mean": "A free spirit, with gifts not yet unpacked"
+    },
+    {
+     "see": "The white dog",
+     "mean": "A companion who also gives warning"
+    }
+   ],
+   "reversed": "Turned over, he seems to fall from the cliff: freedom becomes recklessness and folly.",
+   "hook": "Eyes on the sky, feet at the edge: beginning on trust."
+  }
+ },
+ "the-magician": {
+  "vi": {
+   "story": "Pháp sư đứng sau chiếc bàn bày đủ cốc, kiếm, gậy và đồng tiền. Một tay giơ đũa lên trời, một tay chỉ xuống đất, chàng kéo nguồn lực từ trên cao xuống để làm nên việc thật.",
+   "clues": [
+    {
+     "see": "Tay chỉ trời, tay chỉ đất",
+     "mean": "Biến ý tưởng thành hành động"
+    },
+    {
+     "see": "Bốn món đồ trên bàn",
+     "mean": "Đủ mọi công cụ trong tay: kỹ năng, tháo vát"
+    },
+    {
+     "see": "Dấu vô cực trên đầu",
+     "mean": "Nguồn sức mạnh không cạn"
+    },
+    {
+     "see": "Áo trong trắng, áo choàng đỏ",
+     "mean": "Ý định trong sáng đi cùng kinh nghiệm và khát vọng"
+    }
+   ],
+   "reversed": "Lộn ngược, bàn đồ nghề như đổ hết: tài năng chưa dùng đến, hoặc dùng để thao túng người khác.",
+   "hook": "Trên bàn có đủ cả, chỉ còn thiếu bắt tay vào làm."
+  },
+  "en": {
+   "story": "The Magician stands at a table set with cup, sword, wand and pentacle. One hand lifts a wand to the sky, the other points to the ground, drawing power down to make something real.",
+   "clues": [
+    {
+     "see": "One hand up, one hand down",
+     "mean": "Turning ideas into action"
+    },
+    {
+     "see": "Four tools on the table",
+     "mean": "Every tool at hand: skill and resourcefulness"
+    },
+    {
+     "see": "The infinity sign",
+     "mean": "Power that does not run dry"
+    },
+    {
+     "see": "White robe, red cloak",
+     "mean": "Pure intent joined with experience and desire"
+    }
+   ],
+   "reversed": "Turned over, the tools seem to spill: talent left unused, or used to manipulate.",
+   "hook": "Everything is on the table; all that remains is to act."
+  }
+ },
+ "the-high-priestess": {
+  "vi": {
+   "story": "Nàng ngồi lặng giữa hai cây cột đen và trắng, sau lưng là tấm màn thêu quả lựu. Cuộn sách trên tay bị áo choàng che một nửa. Nàng biết, nhưng nàng không nói.",
+   "clues": [
+    {
+     "see": "Tấm màn phía sau",
+     "mean": "Điều bí ẩn, thế giới tiềm thức bị che khuất"
+    },
+    {
+     "see": "Trăng lưỡi liềm dưới chân",
+     "mean": "Trực giác"
+    },
+    {
+     "see": "Cuộn sách bị che một nửa",
+     "mean": "Tri thức chỉ mở ra cho người biết lắng nghe"
+    },
+    {
+     "see": "Hai cột đen và trắng",
+     "mean": "Ngồi giữa bóng tối và ánh sáng, giữ sự cân bằng"
+    }
+   ],
+   "reversed": "Lộn ngược, cuộn sách như càng khuất sau áo: có chuyện bị giấu kín, và bạn cần nghe lại tiếng nói bên trong.",
+   "hook": "Màn còn khép, trăng dưới chân: hãy hỏi trực giác."
+  },
+  "en": {
+   "story": "She sits in silence between a black pillar and a white one, before a veil of pomegranates. The scroll in her lap is half hidden by her cloak. She knows, but does not tell.",
+   "clues": [
+    {
+     "see": "The veil behind her",
+     "mean": "Mystery, the hidden subconscious"
+    },
+    {
+     "see": "The crescent moon at her feet",
+     "mean": "Intuition"
+    },
+    {
+     "see": "The half-hidden scroll",
+     "mean": "Wisdom that opens only to those who listen"
+    },
+    {
+     "see": "Black and white pillars",
+     "mean": "Seated between dark and light, keeping the balance"
+    }
+   ],
+   "reversed": "Turned over, the scroll slips further from sight: something is concealed, and the inner voice needs hearing.",
+   "hook": "A closed veil, a moon at her feet: ask your intuition."
+  }
+ },
+ "the-empress": {
+  "vi": {
+   "story": "Hoàng Hậu tựa mình trên chiếc ghế êm giữa thiên nhiên. Trước mặt là lúa chín vàng, sau lưng là rừng cây và dòng suối. Không cần làm gì vội, mọi thứ quanh nàng cứ thế sinh sôi.",
+   "clues": [
+    {
+     "see": "Đồng lúa chín",
+     "mean": "Sung túc, mùa thu hoạch"
+    },
+    {
+     "see": "Áo in hình quả lựu",
+     "mean": "Sự sinh nở"
+    },
+    {
+     "see": "Khiên hình trái tim có dấu sao Kim",
+     "mean": "Tình yêu, vẻ đẹp, nữ tính"
+    },
+    {
+     "see": "Rừng cây và dòng nước",
+     "mean": "Gắn bó với tự nhiên, được nuôi dưỡng"
+    }
+   ],
+   "reversed": "Lộn ngược, dòng suối như ngừng nuôi cánh đồng: sáng tạo bị cản trở, hoặc phải dựa vào người khác.",
+   "hook": "Lúa chín quanh người mẹ: nuôi dưỡng thì sẽ có mùa."
+  },
+  "en": {
+   "story": "The Empress rests on soft cushions in the open air. Golden grain ripens before her, a wood and a stream lie behind. She does not hurry, and everything around her grows.",
+   "clues": [
+    {
+     "see": "Ripe grain",
+     "mean": "Abundance and harvest"
+    },
+    {
+     "see": "The pomegranate gown",
+     "mean": "Fertility"
+    },
+    {
+     "see": "Heart-shaped shield with the sign of Venus",
+     "mean": "Love, beauty and femininity"
+    },
+    {
+     "see": "Trees and flowing water",
+     "mean": "Closeness to nature, being nourished"
+    }
+   ],
+   "reversed": "Turned over, the stream no longer feeds the field: creativity is blocked, or you lean too much on others.",
+   "hook": "Ripe grain around a mother: what is nurtured will bear."
+  }
+ },
+ "the-emperor": {
+  "vi": {
+   "story": "Vị vua râu bạc ngồi thẳng trên ngai đá, dưới áo choàng đỏ vẫn mặc giáp sắt. Sau lưng ông là núi trơ trụi. Ông giữ trật tự cho vương quốc và không lơi mắt phút nào.",
+   "clues": [
+    {
+     "see": "Ngai đá vuông vức",
+     "mean": "Kết cấu, nền tảng vững chắc"
+    },
+    {
+     "see": "Đầu cừu đực trên ngai",
+     "mean": "Quyết đoán, khả năng lãnh đạo"
+    },
+    {
+     "see": "Áo giáp dưới áo choàng",
+     "mean": "Quyền lực luôn sẵn sàng bảo vệ"
+    },
+    {
+     "see": "Râu dài bạc trắng",
+     "mean": "Kinh nghiệm và uy quyền"
+    }
+   ],
+   "reversed": "Lộn ngược, ngai đá nặng đè xuống: quyền lực hóa thành thống trị, cứng nhắc, không nhân nhượng.",
+   "hook": "Ngai đá, giáp sắt: trật tự làm nên vững chắc."
+  },
+  "en": {
+   "story": "A white-bearded king sits upright on a stone throne, still in armour beneath his red robe. Bare mountains rise behind him. He keeps his realm in order and never looks away.",
+   "clues": [
+    {
+     "see": "The square stone throne",
+     "mean": "Structure and solid foundation"
+    },
+    {
+     "see": "Rams’ heads on the throne",
+     "mean": "Decisiveness and leadership"
+    },
+    {
+     "see": "Armour under the robe",
+     "mean": "Authority always ready to defend"
+    },
+    {
+     "see": "The long white beard",
+     "mean": "Experience and authority"
+    }
+   ],
+   "reversed": "Turned over, the heavy throne presses down: authority becomes domination, rigid and unyielding.",
+   "hook": "Stone throne, iron armour: order makes things stand."
+  }
+ },
+ "the-hierophant": {
+  "vi": {
+   "story": "Trong nhà thờ trang nghiêm, vị giáo chủ giơ tay ban phước. Hai tín đồ quỳ trước mặt, lắng nghe điều đã được truyền qua nhiều đời. Giữa họ là hai chiếc chìa khóa bắt chéo.",
+   "clues": [
+    {
+     "see": "Hai tín đồ quỳ",
+     "mean": "Gia nhập một nhóm, học từ người đi trước"
+    },
+    {
+     "see": "Bàn tay ban phước",
+     "mean": "Niềm tin, đức tin được trao truyền"
+    },
+    {
+     "see": "Hai chìa khóa bắt chéo",
+     "mean": "Lời dạy mở cánh cửa vào điều bí ẩn"
+    },
+    {
+     "see": "Hai cây cột nhà thờ",
+     "mean": "Tôn giáo, truyền thống lâu đời"
+    }
+   ],
+   "reversed": "Lộn ngược, vương miện ba tầng rơi xuống: bạn thấy khuôn phép chật chội và muốn thử thách nó.",
+   "hook": "Có người dạy, có người quỳ học: truyền thống."
+  },
+  "en": {
+   "story": "In a solemn temple, the Hierophant raises a hand in blessing. Two followers kneel before him to receive what generations have passed on. Two crossed keys lie between them.",
+   "clues": [
+    {
+     "see": "The two kneeling followers",
+     "mean": "Joining a group, learning from those before"
+    },
+    {
+     "see": "The blessing hand",
+     "mean": "Belief and faith handed on"
+    },
+    {
+     "see": "The crossed keys",
+     "mean": "Teachings that unlock the mysteries"
+    },
+    {
+     "see": "The temple pillars",
+     "mean": "Religion and long tradition"
+    }
+   ],
+   "reversed": "Turned over, the triple crown tumbles: the rules feel tight, and you want to challenge them.",
+   "hook": "One teaches, two kneel to learn: tradition."
+  }
+ },
+ "the-lovers": {
+  "vi": {
+   "story": "Trong khu vườn dưới nắng, một người nam và một người nữ đứng trần, không giấu nhau điều gì. Thiên thần dang tay che chở cho họ. Sau lưng nàng là cây táo có con rắn quấn quanh: yêu cũng là phải chọn.",
+   "clues": [
+    {
+     "see": "Thiên thần dang tay",
+     "mean": "Sự hòa hợp được chở che"
+    },
+    {
+     "see": "Hai người khỏa thân",
+     "mean": "Thành thật, cùng chung giá trị"
+    },
+    {
+     "see": "Cây táo và con rắn",
+     "mean": "Cám dỗ, sự lựa chọn"
+    },
+    {
+     "see": "Chàng nhìn nàng, nàng nhìn thiên thần",
+     "mean": "Tình yêu nối thể xác, cảm xúc và tinh thần"
+    }
+   ],
+   "reversed": "Lộn ngược, thiên thần không còn ở trên che chở: hai người lệch nhịp, giá trị không còn chung.",
+   "hook": "Hai người, một thiên thần, một con rắn: yêu và chọn."
+  },
+  "en": {
+   "story": "In a sunlit garden a man and a woman stand bare, hiding nothing from each other. An angel spreads his hands above them. Behind her a serpent winds around the fruit tree: to love is also to choose.",
+   "clues": [
+    {
+     "see": "The angel’s open hands",
+     "mean": "Harmony under protection"
+    },
+    {
+     "see": "The two bare figures",
+     "mean": "Honesty and shared values"
+    },
+    {
+     "see": "Fruit tree and serpent",
+     "mean": "Temptation and choice"
+    },
+    {
+     "see": "He looks at her, she at the angel",
+     "mean": "Love linking body, heart and spirit"
+    }
+   ],
+   "reversed": "Turned over, the angel no longer shelters them: the two fall out of balance and out of shared values.",
+   "hook": "Two people, an angel, a serpent: love and choice."
+  }
+ },
+ "the-chariot": {
+  "vi": {
+   "story": "Người chiến binh đội vương miện sao đứng trong cỗ xe, thành phố đã ở sau lưng. Phía trước là hai nhân sư, một đen một trắng. Chàng không cầm dây cương, chỉ dùng ý chí để giữ chúng đi cùng một hướng.",
+   "clues": [
+    {
+     "see": "Hai nhân sư đen và trắng",
+     "mean": "Hai lực trái ngược cần được kiểm soát"
+    },
+    {
+     "see": "Không có dây cương",
+     "mean": "Điều khiển bằng sức mạnh ý chí"
+    },
+    {
+     "see": "Vương miện sao, vòng nguyệt quế",
+     "mean": "Chiến thắng"
+    },
+    {
+     "see": "Áo giáp và hình vuông trên ngực",
+     "mean": "Kiên định, vững vàng"
+    }
+   ],
+   "reversed": "Lộn ngược, cỗ xe lật: mất kiểm soát, mất hướng, dễ nổi nóng.",
+   "hook": "Không dây cương mà xe vẫn thẳng: ý chí."
+  },
+  "en": {
+   "story": "A star-crowned warrior stands in his chariot, the city behind him. Two sphinxes wait in front, one black, one white. He holds no reins; will alone keeps them on one course.",
+   "clues": [
+    {
+     "see": "Black and white sphinxes",
+     "mean": "Opposing forces that must be controlled"
+    },
+    {
+     "see": "No reins",
+     "mean": "Steering by willpower"
+    },
+    {
+     "see": "Star crown and laurel",
+     "mean": "Victory"
+    },
+    {
+     "see": "Armour with a square on the chest",
+     "mean": "Determination, standing firm"
+    }
+   ],
+   "reversed": "Turned over, the chariot is upset: control and direction are lost, and tempers flare.",
+   "hook": "No reins, yet a straight course: willpower."
+  }
+ },
+ "strength": {
+  "vi": {
+   "story": "Một người phụ nữ áo trắng cúi xuống, dịu dàng đặt tay lên hàm con sư tử. Nàng không có vũ khí. Con thú dữ thè lưỡi, ngoan ngoãn như một chú mèo lớn.",
+   "clues": [
+    {
+     "see": "Đôi tay dịu dàng",
+     "mean": "Kiên nhẫn, đồng cảm"
+    },
+    {
+     "see": "Con sư tử",
+     "mean": "Bản năng, cơn giận, đam mê bên trong mình"
+    },
+    {
+     "see": "Dấu vô cực trên đầu",
+     "mean": "Sức mạnh nội tâm không cạn"
+    },
+    {
+     "see": "Vòng hoa và áo trắng",
+     "mean": "Can đảm mà vẫn mềm mại, trong sáng"
+    }
+   ],
+   "reversed": "Lộn ngược, con sư tử ở trên người: bản năng lấn át, ta yếu đuối và thiếu tự chủ.",
+   "hook": "Thuần sư tử bằng tay không: sức mạnh là dịu dàng."
+  },
+  "en": {
+   "story": "A woman in white bends down and lays gentle hands on a lion’s jaws. She has no weapon. The fierce beast puts out its tongue, tame as a great cat.",
+   "clues": [
+    {
+     "see": "The gentle hands",
+     "mean": "Patience and compassion"
+    },
+    {
+     "see": "The lion",
+     "mean": "Instinct, anger and passion within"
+    },
+    {
+     "see": "The infinity sign",
+     "mean": "Inner strength without end"
+    },
+    {
+     "see": "Garland and white gown",
+     "mean": "Courage that stays soft and pure"
+    }
+   ],
+   "reversed": "Turned over, the lion is on top: instinct takes over, leaving weakness and little self-control.",
+   "hook": "A lion tamed with bare hands: strength is gentle."
+  }
+ },
+ "the-hermit": {
+  "vi": {
+   "story": "Ông lão khoác áo choàng xám đứng một mình trên đỉnh núi tuyết giữa đêm. Tay chống gậy, tay giơ chiếc đèn có ngôi sao bên trong. Đèn chỉ soi vài bước chân, nhưng thế là đủ để đi tiếp.",
+   "clues": [
+    {
+     "see": "Ngọn đèn có ngôi sao",
+     "mean": "Ánh sáng bên trong dẫn đường"
+    },
+    {
+     "see": "Đứng một mình trên đỉnh",
+     "mean": "Cô đơn có chủ ý, để hiểu mình"
+    },
+    {
+     "see": "Áo choàng xám kín người",
+     "mean": "Quay vào trong, xem xét nội tâm"
+    },
+    {
+     "see": "Cây gậy dài",
+     "mean": "Kinh nghiệm để dựa vào khi tìm đường"
+    }
+   ],
+   "reversed": "Lộn ngược, ngọn đèn chúc xuống: sự tĩnh lặng hóa thành cô lập, rút lui khỏi mọi người.",
+   "hook": "Một người, một ngọn đèn: câu trả lời ở bên trong."
+  },
+  "en": {
+   "story": "An old man in a grey cloak stands alone on a snowy peak at night. He leans on a staff and lifts a lantern with a star inside. It lights only a few steps, and that is enough.",
+   "clues": [
+    {
+     "see": "The star in the lantern",
+     "mean": "An inner light that guides"
+    },
+    {
+     "see": "Alone on the peak",
+     "mean": "Chosen solitude, to know oneself"
+    },
+    {
+     "see": "The grey hooded cloak",
+     "mean": "Turning inward, introspection"
+    },
+    {
+     "see": "The long staff",
+     "mean": "Experience to lean on while searching"
+    }
+   ],
+   "reversed": "Turned over, the lantern hangs downward: quiet becomes isolation and withdrawal.",
+   "hook": "One man, one lamp: the answer lies within."
+  }
+ },
+ "wheel-of-fortune": {
+  "vi": {
+   "story": "Bánh xe lớn quay giữa mây trời. Có kẻ đang đi lên, có kẻ đang trượt xuống, con nhân sư ngồi yên trên đỉnh. Bốn góc là bốn sinh vật có cánh vẫn bình thản đọc sách.",
+   "clues": [
+    {
+     "see": "Bánh xe quay",
+     "mean": "Chu kỳ cuộc sống, bước ngoặt"
+    },
+    {
+     "see": "Con rắn đi xuống, thần Anubis đi lên",
+     "mean": "Lúc xuống lúc lên, may rủi luân phiên"
+    },
+    {
+     "see": "Nhân sư ngồi trên đỉnh",
+     "mean": "Giữ bình tĩnh giữa mọi đổi thay"
+    },
+    {
+     "see": "Bốn sinh vật đọc sách ở bốn góc",
+     "mean": "Quy luật ổn định đằng sau số phận"
+    }
+   ],
+   "reversed": "Lộn ngược, bánh xe quay trật: may mắn trượt qua trong gang tấc, mọi thứ ngoài tầm kiểm soát.",
+   "hook": "Bánh xe không đứng yên: lúc nào cũng có bước ngoặt."
+  },
+  "en": {
+   "story": "A great wheel turns among the clouds. One creature rises, another slides down, and a sphinx sits still on top. In the four corners winged beings calmly read their books.",
+   "clues": [
+    {
+     "see": "The turning wheel",
+     "mean": "Life’s cycles and turning points"
+    },
+    {
+     "see": "Serpent descending, Anubis rising",
+     "mean": "Fortune falls and rises by turns"
+    },
+    {
+     "see": "The sphinx on top",
+     "mean": "Calm in the midst of change"
+    },
+    {
+     "see": "Four readers in the corners",
+     "mean": "The steady law behind fate"
+    }
+   ],
+   "reversed": "Turned over, the wheel slips: luck misses by an inch, and events run out of control.",
+   "hook": "The wheel never rests: a turning point always comes."
+  }
+ },
+ "justice": {
+  "vi": {
+   "story": "Vị quan tòa áo đỏ ngồi giữa hai cột đá, nhìn thẳng vào bạn. Tay phải dựng thanh kiếm, tay trái giữ chiếc cân. Mọi việc đều được cân lên trước khi thanh kiếm hạ xuống.",
+   "clues": [
+    {
+     "see": "Chiếc cân",
+     "mean": "Công bằng, cân nhắc hai phía"
+    },
+    {
+     "see": "Thanh kiếm hai lưỡi dựng thẳng",
+     "mean": "Sự thật rõ ràng, thẳng thắn"
+    },
+    {
+     "see": "Mũi giày trắng ló ra",
+     "mean": "Mỗi bước đi đều có hệ quả"
+    },
+    {
+     "see": "Hai cây cột",
+     "mean": "Quy luật, khuôn phép"
+    }
+   ],
+   "reversed": "Lộn ngược, chiếc cân đổ lệch: thiên vị, thiếu minh bạch, không trung thực.",
+   "hook": "Cân trước, kiếm sau: gieo gì gặt nấy."
+  },
+  "en": {
+   "story": "A judge in red sits between two stone pillars, looking straight at you. The right hand holds a sword upright, the left a pair of scales. Everything is weighed before the sword comes down.",
+   "clues": [
+    {
+     "see": "The scales",
+     "mean": "Fairness, weighing both sides"
+    },
+    {
+     "see": "The upright two-edged sword",
+     "mean": "Clear truth and frankness"
+    },
+    {
+     "see": "The white shoe peeping out",
+     "mean": "Every step has its consequence"
+    },
+    {
+     "see": "The two pillars",
+     "mean": "Law and order"
+    }
+   ],
+   "reversed": "Turned over, the scales tip: bias, secrecy and dishonesty.",
+   "hook": "Scales first, sword after: you reap what you sow."
+  }
+ },
+ "the-hanged-man": {
+  "vi": {
+   "story": "Một người bị treo ngược bằng một chân trên thân cây còn tươi lá. Lạ thay, mặt chàng bình thản, quanh đầu có vầng sáng. Dường như chàng tự nguyện dừng lại, để nhìn thế giới theo cách khác.",
+   "clues": [
+    {
+     "see": "Treo ngược một chân",
+     "mean": "Tạm dừng, bị hạn chế"
+    },
+    {
+     "see": "Khuôn mặt bình thản",
+     "mean": "Tự nguyện buông lỏng, hy sinh"
+    },
+    {
+     "see": "Vầng sáng quanh đầu",
+     "mean": "Chờ đợi mang lại sự sáng tỏ"
+    },
+    {
+     "see": "Thân cây còn sống",
+     "mean": "Trong lúc dừng, sự sống vẫn tiếp tục"
+    }
+   ],
+   "reversed": "Lộn ngược, chàng đứng thẳng mà chân vẫn bị buộc: do dự, trì hoãn, khổ mà không đi đến đâu.",
+   "hook": "Treo ngược mà mặt vẫn sáng: dừng lại để thấy khác đi."
+  },
+  "en": {
+   "story": "A man hangs by one foot from a living tree. Strangely, his face is calm and a halo shines around his head. He seems to have chosen to stop, to see the world another way.",
+   "clues": [
+    {
+     "see": "Hung by one foot",
+     "mean": "Suspension and restriction"
+    },
+    {
+     "see": "The peaceful face",
+     "mean": "Willing surrender and sacrifice"
+    },
+    {
+     "see": "The halo",
+     "mean": "Waiting brings insight"
+    },
+    {
+     "see": "The living tree",
+     "mean": "Life goes on during the pause"
+    }
+   ],
+   "reversed": "Turned over, he stands upright but is still tied: indecision and delay, suffering that leads nowhere.",
+   "hook": "Upside down yet shining: pause, and see anew."
+  }
+ },
+ "death": {
+  "vi": {
+   "story": "Bộ xương mặc giáp đen cưỡi ngựa trắng đi qua. Vua đã ngã, giám mục chắp tay, cô gái quay mặt, chỉ có em bé ngước nhìn không sợ. Đằng xa, mặt trời đang ở giữa hai tòa tháp.",
+   "clues": [
+    {
+     "see": "Bộ xương mặc giáp",
+     "mean": "Kết thúc không ai tránh được"
+    },
+    {
+     "see": "Mặt trời giữa hai tháp",
+     "mean": "Khởi đầu mới sau kết thúc"
+    },
+    {
+     "see": "Cờ đen có hoa hồng trắng",
+     "mean": "Biến đổi, gột sạch cái cũ"
+    },
+    {
+     "see": "Vua và em bé dưới chân ngựa",
+     "mean": "Thay đổi đến với tất cả mọi người"
+    }
+   ],
+   "reversed": "Lộn ngược, con ngựa không bước tiếp được: kháng cự thay đổi nên mắc kẹt tại chỗ.",
+   "hook": "Kỵ sĩ đi qua, mặt trời ở phía sau: hết để bắt đầu."
+  },
+  "en": {
+   "story": "A skeleton in black armour rides by on a white horse. The king has fallen, the bishop pleads, the maiden turns away; only the child looks up unafraid. Far off, the sun shines between two towers.",
+   "clues": [
+    {
+     "see": "The armoured skeleton",
+     "mean": "An ending no one can escape"
+    },
+    {
+     "see": "Sun between the towers",
+     "mean": "A new beginning after the end"
+    },
+    {
+     "see": "Black flag with a white rose",
+     "mean": "Transformation, the old washed clean"
+    },
+    {
+     "see": "King and child before the horse",
+     "mean": "Change comes to everyone"
+    }
+   ],
+   "reversed": "Turned over, the horse cannot go on: resisting change keeps you stuck.",
+   "hook": "The rider passes, the sun waits beyond: an end that begins."
+  }
+ },
+ "temperance": {
+  "vi": {
+   "story": "Thiên thần đứng một chân trên bờ, một chân dưới nước, chậm rãi rót nước qua lại giữa hai chiếc cốc mà không rơi giọt nào. Con đường nhỏ sau lưng dẫn về phía ánh sáng trên núi.",
+   "clues": [
+    {
+     "see": "Rót nước giữa hai cốc",
+     "mean": "Pha trộn vừa phải, điều độ"
+    },
+    {
+     "see": "Một chân trên đất, một chân dưới nước",
+     "mean": "Cân bằng giữa thực tế và cảm xúc"
+    },
+    {
+     "see": "Con đường dẫn tới ánh sáng",
+     "mean": "Đi có mục đích"
+    },
+    {
+     "see": "Dáng đứng thong thả",
+     "mean": "Kiên nhẫn"
+    }
+   ],
+   "reversed": "Lộn ngược, nước đổ ra ngoài: mất cân bằng, thái quá, không nhìn xa.",
+   "hook": "Rót chậm thì không đổ: cân bằng cần kiên nhẫn."
+  },
+  "en": {
+   "story": "An angel stands with one foot on land and one in water, slowly pouring between two cups without spilling a drop. A small path behind leads to a light over the mountains.",
+   "clues": [
+    {
+     "see": "Pouring between two cups",
+     "mean": "Blending in measure, moderation"
+    },
+    {
+     "see": "One foot on land, one in water",
+     "mean": "Balance between reality and feeling"
+    },
+    {
+     "see": "The path to the light",
+     "mean": "Walking with purpose"
+    },
+    {
+     "see": "The unhurried stance",
+     "mean": "Patience"
+    }
+   ],
+   "reversed": "Turned over, the water spills: imbalance, excess and short sight.",
+   "hook": "Pour slowly and nothing spills: balance takes patience."
+  }
+ },
+ "the-devil": {
+  "vi": {
+   "story": "Con quỷ có sừng và cánh dơi ngồi trên bệ đá trong bóng tối. Dưới chân là một nam một nữ bị xích cổ. Nhìn kỹ thì vòng xích rất rộng: họ có thể tháo ra bất cứ lúc nào.",
+   "clues": [
+    {
+     "see": "Vòng xích rộng quanh cổ",
+     "mean": "Lệ thuộc do chính mình chấp nhận"
+    },
+    {
+     "see": "Hai người mọc sừng và đuôi",
+     "mean": "Càng ở lâu với cám dỗ càng giống nó"
+    },
+    {
+     "see": "Ngọn đuốc chúc xuống",
+     "mean": "Dục vọng thiêu đốt"
+    },
+    {
+     "see": "Nền đen không lối ra",
+     "mean": "Chìm trong vật chất, không thấy ánh sáng"
+    }
+   ],
+   "reversed": "Lộn ngược, vòng xích rộng tuột khỏi cổ: tách rời, lấy lại tự do và sức mạnh.",
+   "hook": "Xích rộng mà không tháo: cám dỗ giữ ta, hay ta giữ nó?"
+  },
+  "en": {
+   "story": "A horned, bat-winged devil squats on a block in the dark. Below, a man and a woman are chained by the neck. Look closely: the chains are loose, and they could lift them off at any time.",
+   "clues": [
+    {
+     "see": "The loose chains",
+     "mean": "Bondage we agree to"
+    },
+    {
+     "see": "The pair growing horns and tails",
+     "mean": "The longer with temptation, the more like it"
+    },
+    {
+     "see": "The torch held down",
+     "mean": "Desire that burns"
+    },
+    {
+     "see": "The black background",
+     "mean": "Lost in material things, no light in sight"
+    }
+   ],
+   "reversed": "Turned over, the loose chains slip off: detachment, freedom and power reclaimed.",
+   "hook": "Loose chains, still worn: does temptation hold us, or we it?"
+  }
+ },
+ "the-tower": {
+  "vi": {
+   "story": "Đêm tối, tia sét đánh bật chiếc vương miện khỏi đỉnh tháp. Lửa bùng lên từ cửa sổ, hai người rơi xuống. Tòa tháp cao mà xây trên mỏm đá chênh vênh, chỉ một khoảnh khắc là sụp.",
+   "clues": [
+    {
+     "see": "Tia sét",
+     "mean": "Biến cố bất ngờ, sự thật lộ ra"
+    },
+    {
+     "see": "Vương miện bật khỏi đỉnh",
+     "mean": "Điều tưởng vững chắc bị lật đổ"
+    },
+    {
+     "see": "Hai người rơi",
+     "mean": "Tai họa, mất chỗ dựa"
+    },
+    {
+     "see": "Tháp trên mỏm đá",
+     "mean": "Nền móng sai thì sớm muộn cũng đổ"
+    }
+   ],
+   "reversed": "Lộn ngược, người như đang bay lên thay vì rơi: tai họa tránh được, nhưng nỗi sợ thay đổi vẫn còn.",
+   "hook": "Một tia sét, một sự thật: cái không vững phải đổ."
+  },
+  "en": {
+   "story": "In the black of night, lightning knocks the crown from a tower. Flames burst from the windows and two people fall. It was tall but built on a narrow crag, and one moment brings it down.",
+   "clues": [
+    {
+     "see": "The lightning",
+     "mean": "Sudden change, truth revealed"
+    },
+    {
+     "see": "The crown blown off",
+     "mean": "What seemed secure is overthrown"
+    },
+    {
+     "see": "Two falling figures",
+     "mean": "Disaster, footing lost"
+    },
+    {
+     "see": "A tower on a crag",
+     "mean": "A false foundation falls in time"
+    }
+   ],
+   "reversed": "Turned over, they seem to rise, not fall: disaster is avoided, but the fear of change remains.",
+   "hook": "One bolt, one truth: what is unsound must fall."
+  }
+ },
+ "the-star": {
+  "vi": {
+   "story": "Sau cơn bão, đêm trong veo. Một người phụ nữ quỳ bên hồ, một bình rót xuống nước, một bình tưới lên đất. Trên đầu nàng là ngôi sao lớn cùng bảy ngôi sao nhỏ.",
+   "clues": [
+    {
+     "see": "Ngôi sao lớn tám cánh",
+     "mean": "Niềm hy vọng dẫn đường"
+    },
+    {
+     "see": "Hai bình nước tuôn chảy",
+     "mean": "Đổi mới, chữa lành"
+    },
+    {
+     "see": "Thân mình không che đậy",
+     "mean": "Bình yên, không cần phòng vệ"
+    },
+    {
+     "see": "Chú chim đậu trên cây",
+     "mean": "Cảm hứng sắp cất tiếng"
+    }
+   ],
+   "reversed": "Lộn ngược, ngôi sao chìm xuống dưới, bình cạn nước: mất niềm tin, chán nản.",
+   "hook": "Trời quang, sao sáng, nước chảy: hy vọng trở lại."
+  },
+  "en": {
+   "story": "After the storm, a clear night. A woman kneels by a pool, pouring one jug into the water and one onto the land. Above her shine a great star and seven small ones.",
+   "clues": [
+    {
+     "see": "The great eight-pointed star",
+     "mean": "Hope that guides"
+    },
+    {
+     "see": "Two flowing jugs",
+     "mean": "Renewal and healing"
+    },
+    {
+     "see": "The unclothed figure",
+     "mean": "Serenity, nothing to defend"
+    },
+    {
+     "see": "The bird in the tree",
+     "mean": "Inspiration about to sing"
+    }
+   ],
+   "reversed": "Turned over, the star sinks and the jugs run dry: lost faith and discouragement.",
+   "hook": "Clear sky, bright star, running water: hope returns."
+  }
+ },
+ "the-moon": {
+  "vi": {
+   "story": "Trăng nheo mắt nhìn xuống con đường mờ. Chó và sói cùng tru lên, con tôm bò ra khỏi hồ. Đường chạy giữa hai tòa tháp rồi mất hút trong núi. Dưới ánh trăng, cái gì cũng giống một thứ khác.",
+   "clues": [
+    {
+     "see": "Ánh trăng mờ",
+     "mean": "Ảo tưởng, nhìn không rõ"
+    },
+    {
+     "see": "Con tôm bò lên từ hồ",
+     "mean": "Nỗi sợ trồi lên từ tiềm thức"
+    },
+    {
+     "see": "Chó và sói cùng tru",
+     "mean": "Phần thuần và phần hoang dã trong ta đều bất an"
+    },
+    {
+     "see": "Con đường hun hút",
+     "mean": "Phải đi qua lo lắng mới tới nơi"
+    }
+   ],
+   "reversed": "Lộn ngược, trăng lặn xuống: nỗi sợ dần buông, dù đầu óc vẫn còn bối rối.",
+   "hook": "Trăng sáng mà đường vẫn mờ: đừng vội tin nỗi sợ."
+  },
+  "en": {
+   "story": "The moon looks down on a dim path. A dog and a wolf howl, and a crayfish crawls from the pool. The road runs between two towers and fades into the hills. By moonlight, everything looks like something else.",
+   "clues": [
+    {
+     "see": "Dim moonlight",
+     "mean": "Illusion, seeing unclearly"
+    },
+    {
+     "see": "The crayfish leaving the pool",
+     "mean": "Fear rising from the subconscious"
+    },
+    {
+     "see": "Dog and wolf howling",
+     "mean": "The tame and the wild in us, both uneasy"
+    },
+    {
+     "see": "The long winding path",
+     "mean": "The way leads through anxiety"
+    }
+   ],
+   "reversed": "Turned over, the moon goes down: fear loosens, though confusion may linger.",
+   "hook": "Moonlit, yet unclear: do not trust fear too quickly."
+  }
+ },
+ "the-sun": {
+  "vi": {
+   "story": "Mặt trời rực rỡ chiếu xuống bức tường đầy hoa hướng dương. Em bé cưỡi ngựa trắng, không yên, không cương, hai tay dang rộng, tay phất lá cờ đỏ. Chẳng có gì phải giấu, chẳng có gì phải sợ.",
+   "clues": [
+    {
+     "see": "Mặt trời lớn",
+     "mean": "Ấm áp, sinh khí, thành công"
+    },
+    {
+     "see": "Em bé dang tay",
+     "mean": "Niềm vui hồn nhiên"
+    },
+    {
+     "see": "Hoa hướng dương",
+     "mean": "Luôn quay về mặt tích cực"
+    },
+    {
+     "see": "Ngựa không yên cương",
+     "mean": "Tự do và tin tưởng trọn vẹn"
+    }
+   ],
+   "reversed": "Lộn ngược, mặt trời nằm thấp: nắng vẫn còn nhưng tạm bị che, vui và thành công chưa trọn.",
+   "hook": "Em bé, ngựa trắng, nắng vàng: vui không cần lý do."
+  },
+  "en": {
+   "story": "A blazing sun pours over a wall of sunflowers. A child rides a white horse, no saddle, no reins, arms flung wide with a red banner. Nothing to hide and nothing to fear.",
+   "clues": [
+    {
+     "see": "The great sun",
+     "mean": "Warmth, vitality and success"
+    },
+    {
+     "see": "The child with open arms",
+     "mean": "Simple joy"
+    },
+    {
+     "see": "The sunflowers",
+     "mean": "Always turning to the bright side"
+    },
+    {
+     "see": "The horse without saddle or reins",
+     "mean": "Freedom and complete trust"
+    }
+   ],
+   "reversed": "Turned over, the sun hangs low: still there but dimmed for now, with joy and success incomplete.",
+   "hook": "A child, a white horse, golden light: joy needs no reason."
+  }
+ },
+ "judgement": {
+  "vi": {
+   "story": "Thiên thần thổi kèn giữa tầng mây. Dưới kia, nắp quan tài bật mở, người lớn và trẻ nhỏ đứng dậy, giơ tay đón âm thanh ấy. Họ nghe thấy tiếng gọi và sống lại lần nữa.",
+   "clues": [
+    {
+     "see": "Chiếc kèn",
+     "mean": "Tiếng gọi thầm kín bên trong"
+    },
+    {
+     "see": "Người đứng dậy từ quan tài",
+     "mean": "Tái sinh"
+    },
+    {
+     "see": "Đôi tay giơ lên",
+     "mean": "Đón nhận phán quyết và được xá tội"
+    },
+    {
+     "see": "Lá cờ chữ thập",
+     "mean": "Ngã rẽ, lúc phải xét lại đời mình"
+    }
+   ],
+   "reversed": "Lộn ngược, tiếng kèn không tới tai: thiếu tự tin, chưa cân nhắc kỹ để trả lời tiếng gọi.",
+   "hook": "Kèn vang, nắp mở: đứng dậy lần nữa."
+  },
+  "en": {
+   "story": "An angel sounds a trumpet from the clouds. Below, coffins open, and men, women and children rise with lifted arms. They hear the call and live again.",
+   "clues": [
+    {
+     "see": "The trumpet",
+     "mean": "The inner calling"
+    },
+    {
+     "see": "Figures rising from coffins",
+     "mean": "Rebirth"
+    },
+    {
+     "see": "Lifted arms",
+     "mean": "Accepting judgement, receiving absolution"
+    },
+    {
+     "see": "The cross on the banner",
+     "mean": "A crossroads, a time to review one’s life"
+    }
+   ],
+   "reversed": "Turned over, the trumpet goes unheard: self-doubt and too little reflection to answer.",
+   "hook": "The trumpet sounds, the lid opens: rise again."
+  }
+ },
+ "the-world": {
+  "vi": {
+   "story": "Người vũ công nhảy múa giữa vòng nguyệt quế lớn, hai tay cầm hai cây đũa. Bốn sinh vật ở bốn góc lặng lẽ chứng kiến. Chuyến đi bắt đầu từ The Fool nay đã trọn một vòng.",
+   "clues": [
+    {
+     "see": "Vòng nguyệt quế khép kín",
+     "mean": "Hoàn thành, thành tựu"
+    },
+    {
+     "see": "Người đang múa",
+     "mean": "Niềm vui khi tới đích"
+    },
+    {
+     "see": "Bốn sinh vật ở bốn góc",
+     "mean": "Mọi phần hợp lại làm một"
+    },
+    {
+     "see": "Hai cây đũa",
+     "mean": "Cân bằng, và năng lượng cho chuyến đi kế tiếp"
+    }
+   ],
+   "reversed": "Lộn ngược, vòng hoa như chưa khép: còn một bước nữa mới xong.",
+   "hook": "Vòng khép lại, người vẫn múa: trọn vẹn."
+  },
+  "en": {
+   "story": "A dancer moves inside a great laurel wreath, a wand in each hand. Four beings watch quietly from the corners. The journey The Fool began has come full circle.",
+   "clues": [
+    {
+     "see": "The closed wreath",
+     "mean": "Completion and accomplishment"
+    },
+    {
+     "see": "The dancing figure",
+     "mean": "The joy of arrival"
+    },
+    {
+     "see": "The four corner beings",
+     "mean": "All parts brought together"
+    },
+    {
+     "see": "The two wands",
+     "mean": "Balance, and energy for the next journey"
+    }
+   ],
+   "reversed": "Turned over, the circle feels unclosed: one more step before it is done.",
+   "hook": "The circle closes, the dancer dances on: complete."
+  }
+ },
+ "ace-of-cups": {
+  "vi": {
+   "story": "Một bàn tay hiện ra từ mây, nâng chiếc cốc vàng đầy tràn. Nước tuôn thành từng dòng xuống hồ sen. Chim bồ câu bay xuống, thả vào cốc một chiếc bánh thánh. Món quà được đưa ra, chỉ chờ bạn nhận.",
+   "clues": [
+    {
+     "see": "Nước tràn khỏi cốc",
+     "mean": "Cảm xúc mãnh liệt, không giữ lại được"
+    },
+    {
+     "see": "Chim bồ câu",
+     "mean": "Tình yêu từ trên cao ban xuống"
+    },
+    {
+     "see": "Bàn tay từ mây",
+     "mean": "Một món quà, một khởi đầu của trái tim"
+    },
+    {
+     "see": "Hoa trên mặt hồ",
+     "mean": "Tâm hồn và sức sáng tạo nở ra"
+    }
+   ],
+   "reversed": "Lộn ngược, cốc úp xuống: miệng cốc bị bịt lại, cảm xúc bị kìm nén.",
+   "hook": "Cốc đầy thì tràn: tình yêu bắt đầu."
+  },
+  "en": {
+   "story": "A hand comes from a cloud bearing a golden cup that overflows. Streams fall into a lily pond, and a dove descends with a wafer. The gift is offered; it only waits to be taken.",
+   "clues": [
+    {
+     "see": "The overflowing water",
+     "mean": "Intense emotion that cannot be held in"
+    },
+    {
+     "see": "The dove",
+     "mean": "Love sent from above"
+    },
+    {
+     "see": "The hand from the cloud",
+     "mean": "A gift, a beginning for the heart"
+    },
+    {
+     "see": "Flowers on the pond",
+     "mean": "Soul and creativity in bloom"
+    }
+   ],
+   "reversed": "Turned over, the cup lies face down: its mouth is sealed, and feelings are held back.",
+   "hook": "A full cup overflows: love begins."
+  }
+ },
+ "two-of-cups": {
+  "vi": {
+   "story": "Một chàng trai và một cô gái đứng đối diện, trao cốc cho nhau như trong lễ cưới. Giữa họ dựng lên cây trượng có hai con rắn quấn, trên cùng là đầu sư tử có cánh.",
+   "clues": [
+    {
+     "see": "Hai người trao cốc",
+     "mean": "Tình cảm có qua có lại, sự hợp tác"
+    },
+    {
+     "see": "Hai con rắn quấn quanh trượng",
+     "mean": "Hai bên khác nhau mà cân bằng"
+    },
+    {
+     "see": "Đầu sư tử có cánh",
+     "mean": "Sức hút, đam mê"
+    }
+   ],
+   "reversed": "Lộn ngược, nước đổ khỏi hai cốc: mất cân bằng, tan vỡ, không còn hòa hợp.",
+   "hook": "Hai cốc ngang nhau: yêu là trao và nhận."
+  },
+  "en": {
+   "story": "A young man and woman face each other and exchange cups, as if at a wedding. Between them rises a staff with two twined snakes, topped by a winged lion’s head.",
+   "clues": [
+    {
+     "see": "The exchanged cups",
+     "mean": "Feeling given and returned, partnership"
+    },
+    {
+     "see": "Two snakes on one staff",
+     "mean": "Two different sides in balance"
+    },
+    {
+     "see": "The winged lion",
+     "mean": "Attraction and passion"
+    }
+   ],
+   "reversed": "Turned over, both cups spill: imbalance, a break, harmony gone.",
+   "hook": "Two cups held level: love gives and receives."
+  }
+ },
+ "three-of-cups": {
+  "vi": {
+   "story": "Ba cô gái nắm vòng tròn nhảy múa, cùng nâng cốc thật cao. Dưới chân họ là hoa quả và bí ngô của mùa vừa gặt. Có chuyện vui, và có bạn để kể.",
+   "clues": [
+    {
+     "see": "Ba cốc cùng nâng",
+     "mean": "Ăn mừng"
+    },
+    {
+     "see": "Vòng tròn nhảy múa",
+     "mean": "Tình bạn, cộng đồng"
+    },
+    {
+     "see": "Hoa quả dưới chân",
+     "mean": "Thành quả, sức sáng tạo dồi dào"
+    }
+   ],
+   "reversed": "Lộn ngược, vòng ba người rối lại: cuộc vui thành chuyện tình tay ba.",
+   "hook": "Ba người, ba cốc: niềm vui nhân lên."
+  },
+  "en": {
+   "story": "Three women dance in a ring and raise their cups high. Fruit and pumpkins from the harvest lie at their feet. There is good news, and friends to share it.",
+   "clues": [
+    {
+     "see": "Three raised cups",
+     "mean": "Celebration"
+    },
+    {
+     "see": "The dancing circle",
+     "mean": "Friendship and community"
+    },
+    {
+     "see": "Fruit at their feet",
+     "mean": "Results and rich creativity"
+    }
+   ],
+   "reversed": "Turned over, the ring of three tangles: the party turns into a love triangle.",
+   "hook": "Three friends, three cups: joy multiplied."
+  }
+ },
+ "four-of-cups": {
+  "vi": {
+   "story": "Chàng trai ngồi khoanh tay dưới gốc cây, mắt nhìn xuống. Trước mặt đã có ba chiếc cốc. Từ đám mây nhỏ, một bàn tay đưa ra chiếc cốc thứ tư, mà chàng không hề hay biết.",
+   "clues": [
+    {
+     "see": "Khoanh tay, nhìn xuống",
+     "mean": "Thờ ơ, thu mình"
+    },
+    {
+     "see": "Ngồi yên dưới gốc cây",
+     "mean": "Thiền định, chiêm nghiệm"
+    },
+    {
+     "see": "Chiếc cốc từ đám mây",
+     "mean": "Cơ hội mới đang chờ được nhìn thấy"
+    },
+    {
+     "see": "Ba cốc trước mặt",
+     "mean": "Những gì đã có, cần đánh giá lại"
+    }
+   ],
+   "reversed": "Lộn ngược, chiếc cốc được mời rơi mất: chán nản, khép kín nên bỏ lỡ cơ hội.",
+   "hook": "Cốc thứ tư ở ngay bên cạnh: ngẩng lên mà nhìn."
+  },
+  "en": {
+   "story": "A young man sits under a tree with folded arms and lowered eyes. Three cups stand before him. From a small cloud a hand offers a fourth, and he does not notice.",
+   "clues": [
+    {
+     "see": "Folded arms, lowered eyes",
+     "mean": "Apathy, drawing in"
+    },
+    {
+     "see": "Sitting still beneath a tree",
+     "mean": "Meditation and contemplation"
+    },
+    {
+     "see": "The cup from the cloud",
+     "mean": "A new chance waiting to be seen"
+    },
+    {
+     "see": "The three cups",
+     "mean": "What you already have, due for review"
+    }
+   ],
+   "reversed": "Turned over, the offered cup drops: bored and closed off, you miss the chance.",
+   "hook": "The fourth cup is right beside you: look up."
+  }
+ },
+ "five-of-cups": {
+  "vi": {
+   "story": "Người khoác áo choàng đen cúi đầu nhìn ba chiếc cốc đổ. Sau lưng vẫn còn hai cốc đứng nguyên, đằng xa có cây cầu dẫn về nhà. Nhưng lúc này, người ấy chưa thể quay lại.",
+   "clues": [
+    {
+     "see": "Ba cốc đổ",
+     "mean": "Mất mát, thất vọng"
+    },
+    {
+     "see": "Áo choàng đen, đầu cúi",
+     "mean": "Tiếc nuối, đau buồn vì mất người thân"
+    },
+    {
+     "see": "Hai cốc còn đứng phía sau",
+     "mean": "Điều vẫn còn mà chưa nhìn thấy"
+    },
+    {
+     "see": "Cây cầu",
+     "mean": "Lối đi qua nỗi buồn"
+    }
+   ],
+   "reversed": "Lộn ngược là lúc người ấy quay lại thấy hai chiếc cốc: chấp nhận, tha thứ, vượt qua.",
+   "hook": "Ba cốc đổ, hai cốc còn: đừng chỉ nhìn cái mất."
+  },
+  "en": {
+   "story": "A figure in a black cloak bows over three spilled cups. Two still stand behind, and in the distance a bridge leads home. But for now, the mourner cannot turn around.",
+   "clues": [
+    {
+     "see": "Three spilled cups",
+     "mean": "Loss and disappointment"
+    },
+    {
+     "see": "Black cloak, bowed head",
+     "mean": "Regret and bereavement"
+    },
+    {
+     "see": "Two cups still standing",
+     "mean": "What remains, not yet seen"
+    },
+    {
+     "see": "The bridge",
+     "mean": "A way across the grief"
+    }
+   ],
+   "reversed": "Turned over, the mourner turns and sees the two cups: acceptance, forgiveness, moving on.",
+   "hook": "Three spilled, two standing: do not see only the loss."
+  }
+ },
+ "six-of-cups": {
+  "vi": {
+   "story": "Trong sân một ngôi nhà cổ, cậu bé cúi xuống trao cho cô bé chiếc cốc cắm đầy hoa trắng. Khung cảnh yên như một ký ức cũ, lúc còn nhỏ và chưa phải lo gì.",
+   "clues": [
+    {
+     "see": "Hai đứa trẻ",
+     "mean": "Ký ức tuổi thơ"
+    },
+    {
+     "see": "Cốc cắm hoa trắng",
+     "mean": "Lòng tốt vô tư, trong sáng"
+    },
+    {
+     "see": "Ngôi nhà cổ",
+     "mean": "Nỗi nhớ, nơi để trở về"
+    },
+    {
+     "see": "Cử chỉ trao tặng",
+     "mean": "Gặp lại người cũ, sum họp"
+    }
+   ],
+   "reversed": "Lộn ngược, ta cứ ở mãi trong khoảng sân cũ: mắc kẹt với quá khứ, ngây thơ, không thực tế.",
+   "hook": "Hoa trong cốc cũ: ký ức vẫn thơm."
+  },
+  "en": {
+   "story": "In the yard of an old house, a boy bends to give a little girl a cup of white flowers. The scene is as still as an old memory, from a time without worries.",
+   "clues": [
+    {
+     "see": "The two children",
+     "mean": "Childhood memories"
+    },
+    {
+     "see": "Cups of white flowers",
+     "mean": "Innocent kindness"
+    },
+    {
+     "see": "The old house",
+     "mean": "Nostalgia, a place to return to"
+    },
+    {
+     "see": "The act of giving",
+     "mean": "Reunion with someone from the past"
+    }
+   ],
+   "reversed": "Turned over, we never leave that yard: stuck in the past, naive and unrealistic.",
+   "hook": "Flowers in old cups: memory keeps its scent."
+  }
+ },
+ "seven-of-cups": {
+  "vi": {
+   "story": "Một bóng người sững lại trước bảy chiếc cốc bay trong mây. Cốc thì có lâu đài, cốc có châu báu, cốc có con rồng, con rắn, cốc lại có người trùm khăn sáng rực. Cái nào cũng lấp lánh, mà cái nào cũng ở trên mây.",
+   "clues": [
+    {
+     "see": "Bảy cốc ở trên mây",
+     "mean": "Ảo tưởng, mơ mộng"
+    },
+    {
+     "see": "Lâu đài, châu báu, vòng nguyệt quế",
+     "mean": "Nhiều lựa chọn hấp dẫn"
+    },
+    {
+     "see": "Con rắn và con rồng",
+     "mean": "Cái giá, mối nguy giấu trong lời mời"
+    },
+    {
+     "see": "Bóng người đen, chưa chạm vào cốc nào",
+     "mean": "Trí tưởng tượng nhiều, hành động chưa có"
+    }
+   ],
+   "reversed": "Lộn ngược, những chiếc cốc rơi khỏi mây: bị cám dỗ, bị đánh lạc hướng bởi điều không thật.",
+   "hook": "Bảy cốc trên mây: đẹp, nhưng đã thật chưa?"
+  },
+  "en": {
+   "story": "A shadowy figure stands before seven cups in the clouds. One holds a castle, others jewels, a dragon, a snake, a glowing veiled form. All of them glitter, and all of them float on mist.",
+   "clues": [
+    {
+     "see": "Cups in the clouds",
+     "mean": "Illusion and wishful thinking"
+    },
+    {
+     "see": "Castle, jewels, wreath",
+     "mean": "Many tempting choices"
+    },
+    {
+     "see": "Snake and dragon",
+     "mean": "The danger hidden in the offer"
+    },
+    {
+     "see": "A dark figure touching nothing",
+     "mean": "Much imagination, no action yet"
+    }
+   ],
+   "reversed": "Turned over, the cups drop from the clouds: tempted and misled by what is not real.",
+   "hook": "Seven cups on clouds: lovely, but are they real?"
+  }
+ },
+ "eight-of-cups": {
+  "vi": {
+   "story": "Đêm, trăng nhìn xuống. Một người áo đỏ chống gậy đi lên núi, bỏ lại sau lưng tám chiếc cốc xếp ngay ngắn. Cốc không vỡ, không đổ, chỉ là giữa chúng có một khoảng trống.",
+   "clues": [
+    {
+     "see": "Người quay lưng",
+     "mean": "Rời đi"
+    },
+    {
+     "see": "Khoảng trống giữa các cốc",
+     "mean": "Có đủ mà vẫn thiếu: thất vọng"
+    },
+    {
+     "see": "Đường núi trong đêm",
+     "mean": "Một mình đi tìm điều sâu hơn"
+    }
+   ],
+   "reversed": "Lộn ngược, người ấy đi mà không biết đi đâu: tuyệt vọng, buông bỏ mọi thứ.",
+   "hook": "Tám cốc còn nguyên mà vẫn đi: vì lòng chưa đủ."
+  },
+  "en": {
+   "story": "Night, with the moon looking down. A figure in red walks into the hills with a staff, leaving eight neatly stacked cups. They are not broken or spilled; there is just a gap among them.",
+   "clues": [
+    {
+     "see": "The turned back",
+     "mean": "Walking away"
+    },
+    {
+     "see": "The gap in the cups",
+     "mean": "Much is there, something is missing: disappointment"
+    },
+    {
+     "see": "The mountain path by night",
+     "mean": "Going alone to seek something deeper"
+    }
+   ],
+   "reversed": "Turned over, the walker has nowhere to go: hopelessness, giving everything up.",
+   "hook": "Eight cups intact, yet he goes: the heart wants more."
+  }
+ },
+ "nine-of-cups": {
+  "vi": {
+   "story": "Người đàn ông tròn trịa khoanh tay ngồi trên ghế, miệng cười mãn nguyện. Sau lưng, chín chiếc cốc vàng xếp thành hàng trên cao như cúp trưng bày. Điều ước đã thành.",
+   "clues": [
+    {
+     "see": "Chín cốc xếp hàng trên cao",
+     "mean": "Mong ước được thực hiện"
+    },
+    {
+     "see": "Nụ cười, tay khoanh",
+     "mean": "Hài lòng với mình"
+    },
+    {
+     "see": "Dáng ngồi thoải mái",
+     "mean": "Đủ đầy, dễ chịu"
+    }
+   ],
+   "reversed": "Lộn ngược, dãy cốc rơi xuống: có rồi vẫn thấy thiếu, tham lam, bất mãn.",
+   "hook": "Khoanh tay cười trước chín cốc: ước gì được nấy."
+  },
+  "en": {
+   "story": "A well-fed man sits on a bench with folded arms and a contented smile. Behind him nine golden cups stand in a row like trophies. The wish has come true.",
+   "clues": [
+    {
+     "see": "Nine cups in a high row",
+     "mean": "Wishes fulfilled"
+    },
+    {
+     "see": "The smile and folded arms",
+     "mean": "Satisfaction"
+    },
+    {
+     "see": "The easy seat",
+     "mean": "Comfort and plenty"
+    }
+   ],
+   "reversed": "Turned over, the row of cups falls: having it, yet wanting more, greedy and dissatisfied.",
+   "hook": "Arms folded, nine cups behind: the wish card."
+  }
+ },
+ "ten-of-cups": {
+  "vi": {
+   "story": "Cầu vồng với mười chiếc cốc bắc ngang trời. Đôi vợ chồng khoác vai nhau giơ tay đón lấy, hai đứa trẻ nắm tay nhảy múa. Xa xa là ngôi nhà nhỏ bên dòng sông.",
+   "clues": [
+    {
+     "see": "Cầu vồng mười cốc",
+     "mean": "Hạnh phúc sau những ngày mưa"
+    },
+    {
+     "see": "Đôi vợ chồng khoác vai",
+     "mean": "Hôn nhân, sự gắn kết"
+    },
+    {
+     "see": "Hai đứa trẻ nhảy múa",
+     "mean": "Gia đình hòa thuận"
+    },
+    {
+     "see": "Ngôi nhà bên sông",
+     "mean": "Nơi bình yên để thuộc về"
+    }
+   ],
+   "reversed": "Lộn ngược, cầu vồng nằm dưới đất: mái nhà rạn nứt, mỗi người mất hướng.",
+   "hook": "Cầu vồng trên mái nhà: hạnh phúc là cùng nhau."
+  },
+  "en": {
+   "story": "A rainbow of ten cups spans the sky. A couple, arms around each other, reach up to greet it while two children dance. A little house stands by the river.",
+   "clues": [
+    {
+     "see": "The rainbow of ten cups",
+     "mean": "Happiness after the rain"
+    },
+    {
+     "see": "The embracing couple",
+     "mean": "Marriage and alignment"
+    },
+    {
+     "see": "The dancing children",
+     "mean": "A harmonious family"
+    },
+    {
+     "see": "The house by the river",
+     "mean": "A peaceful place to belong"
+    }
+   ],
+   "reversed": "Turned over, the rainbow lies on the ground: a home cracks and each loses direction.",
+   "hook": "A rainbow over home: happiness is together."
+  }
+ },
+ "page-of-cups": {
+  "vi": {
+   "story": "Chàng trai áo hoa đứng bên biển, tay cầm chiếc cốc. Bỗng một con cá nhô đầu lên khỏi cốc nhìn chàng. Chàng không hoảng, chỉ mỉm cười như đang nghe nó nói.",
+   "clues": [
+    {
+     "see": "Con cá trong cốc",
+     "mean": "Thông điệp bất ngờ, sự trùng hợp lạ kỳ"
+    },
+    {
+     "see": "Áo in đầy hoa",
+     "mean": "Tâm hồn đang nở, khởi đầu sáng tạo"
+    },
+    {
+     "see": "Sóng biển sau lưng",
+     "mean": "Cảm xúc ở ngay gần bên"
+    }
+   ],
+   "reversed": "Lộn ngược, con cá rơi khỏi cốc: ý tưởng tắc lại, tình cảm còn non nớt.",
+   "hook": "Cá nói chuyện trong cốc: hãy nghe điều bất ngờ."
+  },
+  "en": {
+   "story": "A youth in a flowered tunic stands by the sea with a cup. Suddenly a fish pops up and looks at him. He is not alarmed; he smiles as if listening.",
+   "clues": [
+    {
+     "see": "The fish in the cup",
+     "mean": "A surprise message, a strange coincidence"
+    },
+    {
+     "see": "The flowered tunic",
+     "mean": "A blossoming soul, creative beginnings"
+    },
+    {
+     "see": "The waves behind",
+     "mean": "Emotion close at hand"
+    }
+   ],
+   "reversed": "Turned over, the fish drops out: ideas are blocked and feelings immature.",
+   "hook": "A fish speaks from a cup: listen to the unexpected."
+  }
+ },
+ "knight-of-cups": {
+  "vi": {
+   "story": "Hiệp sĩ cưỡi ngựa bước chậm bên dòng sông, tay nâng chiếc cốc như mang lời cầu hôn. Mũ và gót chân chàng đều có cánh. Chàng đến không phải để đánh nhau, mà để ngỏ lời.",
+   "clues": [
+    {
+     "see": "Chiếc cốc đưa ra trước",
+     "mean": "Lời ngỏ của tình cảm"
+    },
+    {
+     "see": "Ngựa đi thong thả",
+     "mean": "Quyến rũ, dịu dàng, không vội"
+    },
+    {
+     "see": "Đôi cánh trên mũ và gót",
+     "mean": "Trí tưởng tượng bay bổng"
+    }
+   ],
+   "reversed": "Lộn ngược, chiếc cốc đổ: lời hứa thơ mộng mà không thực tế, dễ ganh tị, ủ rũ.",
+   "hook": "Cưỡi ngựa mang cốc tới: chàng bạch mã hoàng tử."
+  },
+  "en": {
+   "story": "A knight rides slowly by a river, holding out a cup as if bringing a proposal. There are wings on his helmet and heels. He comes not to fight but to offer his heart.",
+   "clues": [
+    {
+     "see": "The cup held forward",
+     "mean": "An offer of romance"
+    },
+    {
+     "see": "The slow-stepping horse",
+     "mean": "Charm, gentle and unhurried"
+    },
+    {
+     "see": "Wings on helmet and heels",
+     "mean": "A soaring imagination"
+    }
+   ],
+   "reversed": "Turned over, the cup spills: dreamy promises, unrealistic, jealous and moody.",
+   "hook": "A rider bringing a cup: the knight in shining armour."
+  }
+ },
+ "queen-of-cups": {
+  "vi": {
+   "story": "Nữ hoàng ngồi bên mép nước, mắt không rời chiếc cốc cầu kỳ trên tay. Đây là chiếc cốc duy nhất trong bộ có nắp đậy. Sóng vỗ quanh chân ngai, còn nàng vẫn yên.",
+   "clues": [
+    {
+     "see": "Chiếc cốc có nắp",
+     "mean": "Cảm xúc sâu, được giữ gìn cẩn thận"
+    },
+    {
+     "see": "Ánh mắt nhìn vào cốc",
+     "mean": "Lắng nghe trực giác"
+    },
+    {
+     "see": "Nước quanh ngai",
+     "mean": "Ở giữa cảm xúc mà vẫn bình tĩnh"
+    },
+    {
+     "see": "Các tiên nhỏ chạm trên ngai",
+     "mean": "Lòng từ bi, dịu dàng"
+    }
+   ],
+   "reversed": "Lộn ngược, nước dâng ngập ngai: bất an, chìm trong cảm xúc của người khác.",
+   "hook": "Cốc đậy nắp, mắt chăm chú: cảm nhận sâu, giữ lòng yên."
+  },
+  "en": {
+   "story": "The Queen sits at the water’s edge, eyes fixed on an ornate cup, the only one in the suit with a lid. Waves lap at her throne, and she stays still.",
+   "clues": [
+    {
+     "see": "The covered cup",
+     "mean": "Deep feelings, safely kept"
+    },
+    {
+     "see": "Her gaze into the cup",
+     "mean": "Listening to intuition"
+    },
+    {
+     "see": "Water around the throne",
+     "mean": "Amid emotion, yet calm"
+    },
+    {
+     "see": "The cherubs on the throne",
+     "mean": "Compassion and tenderness"
+    }
+   ],
+   "reversed": "Turned over, the water floods the throne: insecure, drowning in others’ feelings.",
+   "hook": "A lidded cup, a steady gaze: feel deeply, stay calm."
+  }
+ },
+ "king-of-cups": {
+  "vi": {
+   "story": "Ngai đá của nhà vua nổi giữa biển động. Một bên là cá nhảy khỏi sóng, một bên là con thuyền nghiêng ngả. Ông vẫn ngồi vững, tay cầm cốc, tay cầm quyền trượng, chân không chạm nước.",
+   "clues": [
+    {
+     "see": "Ngai nổi trên biển động",
+     "mean": "Cảm xúc dâng cao mà vẫn làm chủ"
+    },
+    {
+     "see": "Cốc một tay, quyền trượng một tay",
+     "mean": "Cân bằng giữa tình cảm và lý trí"
+    },
+    {
+     "see": "Mặt dây chuyền hình cá",
+     "mean": "Cảm xúc được đón nhận, không bị đè nén"
+    }
+   ],
+   "reversed": "Lộn ngược, biển trùm lên ngai: ủ rũ, dùng cảm xúc để điều khiển người khác.",
+   "hook": "Biển động, vua ngồi yên: có cảm xúc, không bị cuốn đi."
+  },
+  "en": {
+   "story": "The King’s stone throne floats on a rough sea. A fish leaps on one side, a ship tosses on the other. He sits steady with cup and sceptre, his feet clear of the water.",
+   "clues": [
+    {
+     "see": "A throne on a rough sea",
+     "mean": "Emotions run high, yet are mastered"
+    },
+    {
+     "see": "Cup in one hand, sceptre in the other",
+     "mean": "Heart and head in balance"
+    },
+    {
+     "see": "The fish pendant",
+     "mean": "Feelings accepted, not suppressed"
+    }
+   ],
+   "reversed": "Turned over, the sea covers the throne: gloomy, or using emotion to manipulate.",
+   "hook": "Rough sea, still king: feeling without being swept away."
+  }
+ },
+ "ace-of-wands": {
+  "vi": {
+   "story": "Một bàn tay vươn ra từ mây, nắm chắc cây gậy còn đang nảy lộc. Vài chiếc lá bay ra trong gió. Trên ngọn đồi xa có tòa lâu đài, như một lời hứa.",
+   "clues": [
+    {
+     "see": "Gậy nảy lộc non",
+     "mean": "Tiềm năng, khởi đầu đầy sức sống"
+    },
+    {
+     "see": "Bàn tay nắm chắc",
+     "mean": "Sức mạnh, cảm hứng để bắt tay vào làm"
+    },
+    {
+     "see": "Lâu đài phía xa",
+     "mean": "Điều có thể tạo nên"
+    }
+   ],
+   "reversed": "Lộn ngược, cây gậy chúc xuống, lộc non không lớn: trì trệ, thiếu động lực.",
+   "hook": "Gậy khô mà nảy lộc: ý tưởng vừa bén lửa."
+  },
+  "en": {
+   "story": "A hand reaches from a cloud, gripping a staff that is still sprouting. Leaves drift off on the air. A castle stands on a far hill like a promise.",
+   "clues": [
+    {
+     "see": "The sprouting staff",
+     "mean": "Potential, a living beginning"
+    },
+    {
+     "see": "The firm grip",
+     "mean": "Power and the inspiration to act"
+    },
+    {
+     "see": "The distant castle",
+     "mean": "What could be created"
+    }
+   ],
+   "reversed": "Turned over, the staff points down and the shoots stall: stagnation and no motivation.",
+   "hook": "A staff in leaf: the spark has caught."
+  }
+ },
+ "two-of-wands": {
+  "vi": {
+   "story": "Người đàn ông đứng trên tường thành, tay cầm quả địa cầu nhỏ, mắt nhìn ra biển và núi xa. Một cây gậy đã gắn chặt vào tường, cây kia nằm trong tay ông. Ở lại hay lên đường?",
+   "clues": [
+    {
+     "see": "Quả địa cầu trên tay",
+     "mean": "Kế hoạch tương lai, cả thế giới để khám phá"
+    },
+    {
+     "see": "Một gậy cố định, một gậy cầm tay",
+     "mean": "Quyết định giữa an toàn và lên đường"
+    },
+    {
+     "see": "Đứng trên tường cao nhìn xa",
+     "mean": "Đã có bước tiến, giờ nhìn tiếp"
+    }
+   ],
+   "reversed": "Lộn ngược, quả địa cầu tuột khỏi tay: sợ điều chưa biết, thiếu kế hoạch.",
+   "hook": "Địa cầu trong tay, chân còn trên tường: hãy quyết định."
+  },
+  "en": {
+   "story": "A man stands on his castle wall with a small globe in hand, gazing at sea and mountains. One staff is fixed to the wall, the other is in his grip. Stay, or set out?",
+   "clues": [
+    {
+     "see": "The globe in his hand",
+     "mean": "Future plans, a world to discover"
+    },
+    {
+     "see": "One staff fixed, one held",
+     "mean": "Deciding between safety and setting out"
+    },
+    {
+     "see": "Looking out from the wall",
+     "mean": "Progress made, now looking further"
+    }
+   ],
+   "reversed": "Turned over, the globe slips away: fear of the unknown and no plan.",
+   "hook": "The world in hand, feet still on the wall: decide."
+  }
+ },
+ "three-of-wands": {
+  "vi": {
+   "story": "Người đàn ông đứng trên vách cao, quay lưng về phía ta, dõi theo những con thuyền nhỏ trên biển vàng. Ba cây gậy đã cắm chắc xuống đất. Thuyền đã ra khơi, giờ là lúc trông xa.",
+   "clues": [
+    {
+     "see": "Những con thuyền ra khơi",
+     "mean": "Mở rộng, làm ăn đi xa"
+    },
+    {
+     "see": "Đứng trên cao nhìn xa",
+     "mean": "Tầm nhìn xa"
+    },
+    {
+     "see": "Ba cây gậy cắm chắc",
+     "mean": "Đã chuẩn bị kỹ"
+    }
+   ],
+   "reversed": "Lộn ngược, thuyền không về bến: chậm trễ, vướng mắc vì chưa nhìn đủ xa.",
+   "hook": "Thuyền đã đi, mắt nhìn theo: chuẩn bị xong thì mở rộng."
+  },
+  "en": {
+   "story": "A man stands on a height with his back to us, watching small ships on a golden sea. Three staffs are planted firmly. The ships have sailed; now he looks far ahead.",
+   "clues": [
+    {
+     "see": "The ships at sea",
+     "mean": "Expansion and enterprise"
+    },
+    {
+     "see": "The high viewpoint",
+     "mean": "Foresight"
+    },
+    {
+     "see": "Three planted staffs",
+     "mean": "Sound preparation"
+    }
+   ],
+   "reversed": "Turned over, the ships do not come in: delays and obstacles from lack of foresight.",
+   "hook": "Ships gone out, eyes following: prepare, then expand."
+  }
+ },
+ "four-of-wands": {
+  "vi": {
+   "story": "Bốn cây gậy dựng thành cổng, kết hoa và trái cây. Hai người giơ cao bó hoa bước ra đón khách, sau lưng là lâu đài và người đang vui. Đây là ngày hội ở nhà.",
+   "clues": [
+    {
+     "see": "Vòng hoa trên bốn gậy",
+     "mean": "Lễ kỷ niệm, hôn nhân"
+    },
+    {
+     "see": "Hai người giơ hoa",
+     "mean": "Hòa hợp, chào đón"
+    },
+    {
+     "see": "Lâu đài và mọi người",
+     "mean": "Gia đình, cộng đồng"
+    }
+   ],
+   "reversed": "Lộn ngược, chiếc cổng hoa đổ: trong nhà khắc khẩu, hoặc đang giữa lúc chuyển đổi.",
+   "hook": "Bốn cột, một vòng hoa: về nhà ăn mừng."
+  },
+  "en": {
+   "story": "Four staffs form a gateway hung with flowers and fruit. Two figures lift bouquets in welcome, with a castle and merry company behind. It is a feast day at home.",
+   "clues": [
+    {
+     "see": "The garland on four staffs",
+     "mean": "Celebration and marriage"
+    },
+    {
+     "see": "Two figures raising flowers",
+     "mean": "Harmony and welcome"
+    },
+    {
+     "see": "Castle and company",
+     "mean": "Home and community"
+    }
+   ],
+   "reversed": "Turned over, the flowered gate falls: quarrels at home, or a time of transition.",
+   "hook": "Four posts, one garland: come home and celebrate."
+  }
+ },
+ "five-of-wands": {
+  "vi": {
+   "story": "Năm chàng trai vung gậy loạn xạ, mỗi người mặc một màu áo, chẳng ai chịu ai. Nhưng nhìn kỹ thì không ai bị thương: họ đang tranh nhau nhiều hơn là đánh nhau.",
+   "clues": [
+    {
+     "see": "Năm cây gậy chéo nhau",
+     "mean": "Xung đột, bất đồng"
+    },
+    {
+     "see": "Mỗi người một màu áo",
+     "mean": "Mỗi người một ý"
+    },
+    {
+     "see": "Không ai bị thương",
+     "mean": "Cạnh tranh, cọ xát hơn là thù hằn"
+    }
+   ],
+   "reversed": "Lộn ngược, những cây gậy buông xuống: tránh xung đột, quay lại tập trung vào mục tiêu.",
+   "hook": "Năm gậy, năm hướng: ai cũng muốn mình đúng."
+  },
+  "en": {
+   "story": "Five young men swing their staffs in a muddle, each in different clothes, none giving way. Look closely and nobody is hurt: it is more contest than battle.",
+   "clues": [
+    {
+     "see": "Five crossing staffs",
+     "mean": "Conflict and disagreement"
+    },
+    {
+     "see": "Each in different colours",
+     "mean": "Each with a different view"
+    },
+    {
+     "see": "No one wounded",
+     "mean": "Competition rather than hatred"
+    }
+   ],
+   "reversed": "Turned over, the staffs drop: conflict is avoided and focus returns to the goal.",
+   "hook": "Five staffs, five directions: everyone wants to be right."
+  }
+ },
+ "six-of-wands": {
+  "vi": {
+   "story": "Người chiến thắng cưỡi ngựa trắng đi giữa đám đông, đầu đội vòng nguyệt quế. Cây gậy của chàng cũng treo một vòng nữa. Mọi người giơ gậy đi theo hoan hô.",
+   "clues": [
+    {
+     "see": "Hai vòng nguyệt quế",
+     "mean": "Chiến thắng"
+    },
+    {
+     "see": "Đám đông đi theo",
+     "mean": "Được nhiều người biết đến"
+    },
+    {
+     "see": "Lưng thẳng trên ngựa trắng",
+     "mean": "Tự tin, tiến lên"
+    }
+   ],
+   "reversed": "Lộn ngược, người trên ngựa ngã xuống: mất uy tín, mất tự tin, hoặc vì độc đoán mà mất lòng.",
+   "hook": "Ngựa trắng, vòng nguyệt quế, đám đông: thắng và được công nhận."
+  },
+  "en": {
+   "story": "The victor rides a white horse through the crowd, crowned with laurel. Another wreath hangs from his staff, and people walk beside him with staffs raised.",
+   "clues": [
+    {
+     "see": "The two laurel wreaths",
+     "mean": "Victory"
+    },
+    {
+     "see": "The crowd alongside",
+     "mean": "Public recognition"
+    },
+    {
+     "see": "Upright on a white horse",
+     "mean": "Self-confidence and progress"
+    }
+   ],
+   "reversed": "Turned over, the rider falls: lost standing, lost confidence, or arrogance that loses friends.",
+   "hook": "White horse, laurel, crowd: victory acknowledged."
+  }
+ },
+ "seven-of-wands": {
+  "vi": {
+   "story": "Một mình trên mỏm đất cao, chàng trai cầm gậy chống lại sáu cây gậy đang chĩa lên từ dưới. Chàng đi hai chiếc giày khác nhau, như vừa vội chạy ra. Nhưng chàng không lùi.",
+   "clues": [
+    {
+     "see": "Sáu gậy từ dưới chĩa lên",
+     "mean": "Thách thức, cạnh tranh"
+    },
+    {
+     "see": "Đứng ở chỗ cao",
+     "mean": "Có lợi thế và phải giữ lấy"
+    },
+    {
+     "see": "Hai chiếc giày khác nhau",
+     "mean": "Chưa kịp sẵn sàng mà vẫn kiên trì"
+    }
+   ],
+   "reversed": "Lộn ngược, chàng mất chỗ đứng: quá tải, muốn bỏ cuộc, hoặc phòng thủ quá mức.",
+   "hook": "Một chọi sáu mà không lùi: giữ vững chỗ đứng."
+  },
+  "en": {
+   "story": "Alone on high ground, a young man holds off six staffs thrust up from below. His shoes do not match, as if he rushed out. But he does not step back.",
+   "clues": [
+    {
+     "see": "Six staffs from below",
+     "mean": "Challenge and competition"
+    },
+    {
+     "see": "The high ground",
+     "mean": "An advantage to be defended"
+    },
+    {
+     "see": "Mismatched shoes",
+     "mean": "Not quite ready, yet persevering"
+    }
+   ],
+   "reversed": "Turned over, he loses his footing: overwhelmed, giving up, or too defensive.",
+   "hook": "One against six, no retreat: hold your ground."
+  }
+ },
+ "eight-of-wands": {
+  "vi": {
+   "story": "Tám cây gậy bay song song ngang bầu trời, đang lao dần xuống đất. Không có người nào trong tranh. Mọi thứ đã được phóng đi, và sắp tới nơi.",
+   "clues": [
+    {
+     "see": "Tám gậy bay cùng hướng",
+     "mean": "Tốc độ, chuyển động"
+    },
+    {
+     "see": "Bầu trời trống",
+     "mean": "Không còn vật cản; du lịch hàng không"
+    },
+    {
+     "see": "Đầu gậy sắp chạm đất",
+     "mean": "Tin tức, kết quả sắp tới: thay đổi nhanh"
+    }
+   ],
+   "reversed": "Lộn ngược, gậy như bay ngược lên, mãi không tới: chậm trễ, trì hoãn.",
+   "hook": "Tám gậy giữa trời: nhanh, và sắp tới."
+  },
+  "en": {
+   "story": "Eight staffs fly side by side across the sky, slanting towards the ground. There is no one in the picture. Everything has been launched and is about to land.",
+   "clues": [
+    {
+     "see": "Eight staffs in one direction",
+     "mean": "Speed and movement"
+    },
+    {
+     "see": "The open sky",
+     "mean": "No obstacles; air travel"
+    },
+    {
+     "see": "Staffs about to land",
+     "mean": "News or results arriving: swift change"
+    }
+   ],
+   "reversed": "Turned over, the staffs fly back and never land: delay and postponement.",
+   "hook": "Eight staffs in flight: fast, and nearly here."
+  }
+ },
+ "nine-of-wands": {
+  "vi": {
+   "story": "Người lính đầu quấn băng, tựa vào cây gậy, mắt liếc sang bên canh chừng. Sau lưng là tám cây gậy dựng như hàng rào. Mệt lắm rồi, nhưng vẫn đứng.",
+   "clues": [
+    {
+     "see": "Băng quấn trên đầu",
+     "mean": "Từng bị thương mà vẫn phục hồi"
+    },
+    {
+     "see": "Ôm chặt cây gậy",
+     "mean": "Kiên trì, can đảm giữ tới cùng"
+    },
+    {
+     "see": "Hàng rào tám gậy",
+     "mean": "Những gì đã dựng được, cần bảo vệ"
+    }
+   ],
+   "reversed": "Lộn ngược, hàng rào đổ, chỉ còn ánh mắt ngờ vực: bất an, phòng thủ, hoang tưởng.",
+   "hook": "Đầu quấn băng mà vẫn đứng: thêm một chút nữa thôi."
+  },
+  "en": {
+   "story": "A soldier with a bandaged head leans on his staff, glancing sideways on guard. Eight staffs stand behind him like a fence. He is worn out, and still standing.",
+   "clues": [
+    {
+     "see": "The bandaged head",
+     "mean": "Wounded before, yet resilient"
+    },
+    {
+     "see": "The tight hold on the staff",
+     "mean": "Persistence and courage"
+    },
+    {
+     "see": "The fence of eight",
+     "mean": "What has been built and must be guarded"
+    }
+   ],
+   "reversed": "Turned over, the fence falls and only suspicion remains: insecure, defensive, paranoid.",
+   "hook": "Bandaged but standing: just a little longer."
+  }
+ },
+ "ten-of-wands": {
+  "vi": {
+   "story": "Người đàn ông ôm cả bó mười cây gậy, lưng gập xuống, mặt vùi vào gậy nên chẳng thấy đường. Ngôi làng đã ở trước mặt. Sắp tới nơi, nhưng nặng quá.",
+   "clues": [
+    {
+     "see": "Mười gậy trong tay một người",
+     "mean": "Gánh nặng, trách nhiệm"
+    },
+    {
+     "see": "Lưng gập, mặt bị che",
+     "mean": "Căng thẳng, làm nhiều tới mức mất phương hướng"
+    },
+    {
+     "see": "Ngôi làng phía trước",
+     "mean": "Thành tích đã gần"
+    }
+   ],
+   "reversed": "Lộn ngược, bó gậy rơi tung: ôm quá nhiều việc, hoặc buông hết trách nhiệm.",
+   "hook": "Ôm hết nên chẳng thấy đường: đặt bớt xuống."
+  },
+  "en": {
+   "story": "A man carries ten staffs in a bundle, bent double, his face buried so he cannot see the way. The village is just ahead. Nearly there, but so heavy.",
+   "clues": [
+    {
+     "see": "Ten staffs, one bearer",
+     "mean": "Burden and responsibility"
+    },
+    {
+     "see": "Bent back, hidden face",
+     "mean": "Stress, too much work to see ahead"
+    },
+    {
+     "see": "The village ahead",
+     "mean": "Achievement within reach"
+    }
+   ],
+   "reversed": "Turned over, the bundle scatters: taking on too much, or dropping responsibility.",
+   "hook": "Carry it all and you lose the road: put some down."
+  }
+ },
+ "page-of-wands": {
+  "vi": {
+   "story": "Chàng trai đứng giữa sa mạc, ngắm chồi non trên đầu gậy như vừa tìm thấy điều kỳ diệu. Áo chàng in hình kỳ nhông lửa. Quanh chàng còn trống trơn, nhưng chàng đã thấy bao nhiêu là khả năng.",
+   "clues": [
+    {
+     "see": "Ngước nhìn chồi non",
+     "mean": "Phát hiện, háo hức"
+    },
+    {
+     "see": "Áo in kỳ nhông lửa",
+     "mean": "Ngọn lửa nhiệt tình"
+    },
+    {
+     "see": "Sa mạc rộng",
+     "mean": "Vùng đất mới để tự do khám phá"
+    }
+   ],
+   "reversed": "Lộn ngược, sa mạc chỉ còn là đất trống: hết ý tưởng, bi quan, không biết đi đâu.",
+   "hook": "Một chồi non giữa sa mạc: tò mò là đủ để bắt đầu."
+  },
+  "en": {
+   "story": "A youth stands in the desert, gazing at the shoots on his staff as if at a marvel. Fire salamanders pattern his tunic. The land is empty, yet he sees endless possibilities.",
+   "clues": [
+    {
+     "see": "Gazing up at the shoots",
+     "mean": "Discovery and enthusiasm"
+    },
+    {
+     "see": "The salamander tunic",
+     "mean": "The fire of enthusiasm"
+    },
+    {
+     "see": "The wide desert",
+     "mean": "New land to explore freely"
+    }
+   ],
+   "reversed": "Turned over, the desert is only emptiness: no ideas, pessimism, no direction.",
+   "hook": "One green shoot in a desert: curiosity is enough to begin."
+  }
+ },
+ "knight-of-wands": {
+  "vi": {
+   "story": "Con ngựa màu lửa chồm lên, hiệp sĩ vung gậy, tua mũ và tay áo bay như ngọn lửa. Chàng không chờ ai, cũng chẳng xem bản đồ.",
+   "clues": [
+    {
+     "see": "Ngựa chồm lên",
+     "mean": "Năng lượng, bốc đồng"
+    },
+    {
+     "see": "Tua mũ, tay áo như lửa",
+     "mean": "Đam mê, ham muốn"
+    },
+    {
+     "see": "Sa mạc và những ngọn núi",
+     "mean": "Hành động phiêu lưu"
+    }
+   ],
+   "reversed": "Lộn ngược, chàng ngã ngựa: hấp tấp, sức lực phân tán, thành ra chậm trễ.",
+   "hook": "Ngựa lửa chồm lên: đi trước, nghĩ sau."
+  },
+  "en": {
+   "story": "A flame-coloured horse rears, the knight brandishes his staff, his plume and sleeves streaming like fire. He waits for no one and checks no map.",
+   "clues": [
+    {
+     "see": "The rearing horse",
+     "mean": "Energy and impulse"
+    },
+    {
+     "see": "The fiery plume and sleeves",
+     "mean": "Passion and lust"
+    },
+    {
+     "see": "Desert and distant peaks",
+     "mean": "Adventurous action"
+    }
+   ],
+   "reversed": "Turned over, he is thrown: hasty, scattered, and so delayed.",
+   "hook": "A fire horse rearing: go first, think later."
+  }
+ },
+ "queen-of-wands": {
+  "vi": {
+   "story": "Nữ hoàng ngồi mở rộng giữa ngai sư tử, một tay cầm gậy, một tay cầm hoa hướng dương. Dưới chân là con mèo đen nhìn thẳng vào bạn. Nàng rực rỡ, và nàng biết điều đó.",
+   "clues": [
+    {
+     "see": "Hoa hướng dương",
+     "mean": "Ấm áp, phấn khởi, sống động"
+    },
+    {
+     "see": "Sư tử trên ngai",
+     "mean": "Sức mạnh, sự quả quyết"
+    },
+    {
+     "see": "Con mèo đen",
+     "mean": "Phần độc lập, bí ẩn ít ai thấy"
+    }
+   ],
+   "reversed": "Lộn ngược, hoa hướng dương quay khỏi nắng: e dè, cộc cằn, hay đòi hỏi.",
+   "hook": "Hướng dương và mèo đen: ấm áp mà có cá tính."
+  },
+  "en": {
+   "story": "The Queen sits open and at ease on a lion throne, a staff in one hand, a sunflower in the other. A black cat at her feet looks straight at you. She is radiant, and she knows it.",
+   "clues": [
+    {
+     "see": "The sunflower",
+     "mean": "Warmth, exuberance and vibrancy"
+    },
+    {
+     "see": "Lions on the throne",
+     "mean": "Strength and determination"
+    },
+    {
+     "see": "The black cat",
+     "mean": "An independent, mysterious side few see"
+    }
+   ],
+   "reversed": "Turned over, the sunflower turns from the light: withdrawn, curt and demanding.",
+   "hook": "Sunflower and black cat: warm, with a will of her own."
+  }
+ },
+ "king-of-wands": {
+  "vi": {
+   "story": "Nhà vua ngồi nghiêng về phía trước như sắp đứng dậy, mắt nhìn ra xa. Sư tử và kỳ nhông lửa phủ khắp ngai và áo choàng, một con kỳ nhông nhỏ bò ngay cạnh chân ông.",
+   "clues": [
+    {
+     "see": "Ánh mắt nhìn xa",
+     "mean": "Tầm nhìn"
+    },
+    {
+     "see": "Sư tử trên ngai",
+     "mean": "Lãnh đạo bẩm sinh, danh dự"
+    },
+    {
+     "see": "Kỳ nhông ngậm đuôi",
+     "mean": "Đi qua lửa, không dừng trước trở ngại: chất doanh nhân"
+    }
+   ],
+   "reversed": "Lộn ngược, ngọn lửa cháy lan: vội vàng, kỳ vọng quá cao, tàn nhẫn.",
+   "hook": "Ngồi trên ngai mà mắt đã ở phía trước: người dẫn đường."
+  },
+  "en": {
+   "story": "The King leans forward as if about to rise, his gaze far off. Lions and fire salamanders cover throne and cloak, and a small salamander crawls beside him.",
+   "clues": [
+    {
+     "see": "The far gaze",
+     "mean": "Vision"
+    },
+    {
+     "see": "Lions on the throne",
+     "mean": "A natural-born leader, honour"
+    },
+    {
+     "see": "Salamanders biting their tails",
+     "mean": "Through fire and past obstacles: the entrepreneur"
+    }
+   ],
+   "reversed": "Turned over, the fire spreads: hasty, ruthless, expecting too much.",
+   "hook": "On the throne, eyes already ahead: the one who leads."
+  }
+ },
+ "ace-of-swords": {
+  "vi": {
+   "story": "Bàn tay từ trong mây nắm chặt thanh kiếm dựng thẳng, mũi kiếm xuyên qua chiếc vương miện có treo cành lá. Bên dưới là núi non trơ trụi. Một nhát sáng, và mọi thứ rõ ràng.",
+   "clues": [
+    {
+     "see": "Thanh kiếm dựng thẳng",
+     "mean": "Tinh thần mạnh mẽ, suy nghĩ sắc bén"
+    },
+    {
+     "see": "Vương miện trên mũi kiếm",
+     "mean": "Chiến thắng"
+    },
+    {
+     "see": "Lưỡi kiếm xuyên lên trên",
+     "mean": "Đột phá"
+    },
+    {
+     "see": "Núi trơ trụi",
+     "mean": "Sự thật có thể lạnh lùng"
+    }
+   ],
+   "reversed": "Lộn ngược, mũi kiếm chúc xuống: đầu óc lẫn lộn, hỗn loạn, không rõ ràng.",
+   "hook": "Kiếm xuyên vương miện: một ý nghĩ sáng thắng tất cả."
+  },
+  "en": {
+   "story": "A hand from a cloud grips an upright sword whose point passes through a crown hung with branches. Bare mountains lie below. One bright stroke, and all is clear.",
+   "clues": [
+    {
+     "see": "The upright sword",
+     "mean": "Mental strength, sharp thought"
+    },
+    {
+     "see": "The crown on the point",
+     "mean": "Victory"
+    },
+    {
+     "see": "The blade breaking through",
+     "mean": "Breakthrough"
+    },
+    {
+     "see": "The bare mountains",
+     "mean": "Truth can be cold"
+    }
+   ],
+   "reversed": "Turned over, the point drops: confusion, chaos and lack of clarity.",
+   "hook": "A sword through a crown: one clear thought wins."
+  }
+ },
+ "two-of-swords": {
+  "vi": {
+   "story": "Cô gái bịt mắt ngồi quay lưng ra biển, hai tay bắt chéo trước ngực, giữ hai thanh kiếm nặng ngang nhau. Cô không nhìn, cũng chưa chọn. Trăng non treo trên cao, chờ đợi.",
+   "clues": [
+    {
+     "see": "Dải bịt mắt",
+     "mean": "Lưỡng lự, chưa dám nhìn sự thật"
+    },
+    {
+     "see": "Hai kiếm bắt chéo cân nhau",
+     "mean": "Bế tắc, tạm ngừng bắn"
+    },
+    {
+     "see": "Tay chắn trước ngực",
+     "mean": "Ức chế cảm xúc"
+    },
+    {
+     "see": "Biển đầy đá sau lưng",
+     "mean": "Trắc trở mà cô đang tránh nhìn"
+    }
+   ],
+   "reversed": "Lộn ngược, hai thanh kiếm mất thế cân: quá nhiều thông tin, càng nghĩ càng nhầm.",
+   "hook": "Bịt mắt giữ hai kiếm: chưa nhìn thì chưa chọn được."
+  },
+  "en": {
+   "story": "A blindfolded woman sits with her back to the sea, arms crossed on her chest, holding two swords of equal weight. She does not look and has not chosen. A new moon waits above.",
+   "clues": [
+    {
+     "see": "The blindfold",
+     "mean": "Indecision, not daring to look"
+    },
+    {
+     "see": "Two balanced, crossed swords",
+     "mean": "Stalemate and truce"
+    },
+    {
+     "see": "Arms across the heart",
+     "mean": "Blocked emotions"
+    },
+    {
+     "see": "The rocky sea behind",
+     "mean": "Troubles she avoids seeing"
+    }
+   ],
+   "reversed": "Turned over, the swords lose balance: too much information, more confusion.",
+   "hook": "Blindfolded with two swords: you cannot choose until you look."
+  }
+ },
+ "three-of-swords": {
+  "vi": {
+   "story": "Một trái tim đỏ bị ba thanh kiếm đâm xuyên, phía sau là mây xám và mưa. Không có người, không có câu chuyện dài dòng. Chỉ nhìn thôi cũng thấy đau.",
+   "clues": [
+    {
+     "see": "Trái tim bị đâm",
+     "mean": "Đau khổ, bị từ chối"
+    },
+    {
+     "see": "Ba thanh kiếm",
+     "mean": "Lời nói, sự thật làm tổn thương; chia ly"
+    },
+    {
+     "see": "Mưa và mây xám",
+     "mean": "Buồn bã, nhưng mưa rồi cũng tạnh"
+    }
+   ],
+   "reversed": "Lộn ngược, những thanh kiếm tuột ra: nỗi đau được giải thoát, tha thứ, lạc quan trở lại.",
+   "hook": "Ba kiếm một trái tim: đau, rồi mưa sẽ tạnh."
+  },
+  "en": {
+   "story": "A red heart pierced by three swords, with grey cloud and rain behind. No people, no long story. You feel it just by looking.",
+   "clues": [
+    {
+     "see": "The pierced heart",
+     "mean": "Heartbreak and rejection"
+    },
+    {
+     "see": "Three swords",
+     "mean": "Words and truths that wound; separation"
+    },
+    {
+     "see": "Rain and grey cloud",
+     "mean": "Sorrow, though rain does end"
+    }
+   ],
+   "reversed": "Turned over, the swords slide out: pain released, forgiveness, optimism.",
+   "hook": "Three swords, one heart: it hurts, and the rain will pass."
+  }
+ },
+ "four-of-swords": {
+  "vi": {
+   "story": "Trong nhà thờ yên tĩnh, tượng hiệp sĩ nằm chắp tay trên nắp mộ. Ba thanh kiếm treo trên tường, một thanh nằm bên dưới. Ô cửa kính màu vẫn sáng. Đây không phải cái chết, mà là nghỉ ngơi.",
+   "clues": [
+    {
+     "see": "Hiệp sĩ nằm yên",
+     "mean": "Nghỉ ngơi, thụ động"
+    },
+    {
+     "see": "Đôi tay chắp lại",
+     "mean": "Trầm ngâm"
+    },
+    {
+     "see": "Kiếm đã treo lên tường",
+     "mean": "Gác cuộc chiến lại để phục hồi"
+    },
+    {
+     "see": "Ô cửa kính màu",
+     "mean": "Ánh sáng chờ khi tỉnh dậy"
+    }
+   ],
+   "reversed": "Lộn ngược, hiệp sĩ không nằm yên được: hoạt động không ngừng rồi kiệt sức.",
+   "hook": "Treo kiếm lên, nằm xuống: nghỉ cũng là một phần của trận chiến."
+  },
+  "en": {
+   "story": "In a quiet church the figure of a knight lies on a tomb, hands in prayer. Three swords hang on the wall, one lies beneath. A stained window glows. This is not death but rest.",
+   "clues": [
+    {
+     "see": "The knight lying still",
+     "mean": "Rest and passivity"
+    },
+    {
+     "see": "The praying hands",
+     "mean": "Contemplation"
+    },
+    {
+     "see": "Swords hung on the wall",
+     "mean": "The fight set aside to recuperate"
+    },
+    {
+     "see": "The stained window",
+     "mean": "Light waiting on waking"
+    }
+   ],
+   "reversed": "Turned over, the knight cannot lie still: restless activity, then burnout.",
+   "hook": "Hang up the sword, lie down: rest is part of the fight."
+  }
+ },
+ "five-of-swords": {
+  "vi": {
+   "story": "Người thắng ôm mấy thanh kiếm, ngoái nhìn với nụ cười nửa miệng. Hai người kia bỏ đi, một người ôm mặt. Mây rách toạc trên trời. Thắng rồi, mà chẳng còn ai ở lại.",
+   "clues": [
+    {
+     "see": "Nụ cười của người ôm kiếm",
+     "mean": "Thắng bằng mọi giá"
+    },
+    {
+     "see": "Hai người quay lưng",
+     "mean": "Thất bại, mất mát tình cảm"
+    },
+    {
+     "see": "Mây rách",
+     "mean": "Xung đột, căng thẳng chưa tan"
+    }
+   ],
+   "reversed": "Lộn ngược, những thanh kiếm rơi xuống: oán giận qua đi, sẵn lòng thay đổi.",
+   "hook": "Được kiếm, mất người: thắng vậy có đáng không?"
+  },
+  "en": {
+   "story": "The winner gathers up swords and looks back with a smirk. Two others walk away, one with face in hands. Ragged clouds tear across the sky. He has won, and no one is left.",
+   "clues": [
+    {
+     "see": "The smirk of the sword-holder",
+     "mean": "Winning at all costs"
+    },
+    {
+     "see": "Two turned backs",
+     "mean": "Defeat and lost ties"
+    },
+    {
+     "see": "Ragged clouds",
+     "mean": "Conflict and tension not yet gone"
+    }
+   ],
+   "reversed": "Turned over, the swords drop: resentment passes and hearts open to change.",
+   "hook": "Swords won, people lost: was it worth it?"
+  }
+ },
+ "six-of-swords": {
+  "vi": {
+   "story": "Con thuyền chở một người trùm khăn và một đứa trẻ, người lái đò chống sào phía sau. Sáu thanh kiếm cắm trong thuyền, đi cùng họ. Nước bên này còn gợn sóng, phía trước đã phẳng lặng.",
+   "clues": [
+    {
+     "see": "Con thuyền rời bến",
+     "mean": "Sự ra đi"
+    },
+    {
+     "see": "Người trùm khăn cúi đầu",
+     "mean": "Tiếc nuối mà vẫn phải đi"
+    },
+    {
+     "see": "Mặt nước phía trước phẳng lặng",
+     "mean": "Thay đổi này dẫn tới bình yên"
+    },
+    {
+     "see": "Sáu kiếm trên thuyền",
+     "mean": "Chuyện cũ vẫn mang theo"
+    }
+   ],
+   "reversed": "Lộn ngược, thuyền không rời bến được: gánh nặng cũ giữ chân lại.",
+   "hook": "Sóng sau lưng, nước lặng phía trước: đi thôi."
+  },
+  "en": {
+   "story": "A boat carries a hooded figure and a child while the ferryman poles from behind. Six swords stand in the hull and travel with them. The water here ripples; ahead it is smooth.",
+   "clues": [
+    {
+     "see": "The boat leaving shore",
+     "mean": "Departure"
+    },
+    {
+     "see": "The bowed, hooded figure",
+     "mean": "Regret, yet going is needed"
+    },
+    {
+     "see": "Smooth water ahead",
+     "mean": "This change leads to peace"
+    },
+    {
+     "see": "Six swords aboard",
+     "mean": "Old matters carried along"
+    }
+   ],
+   "reversed": "Turned over, the boat cannot leave: old burdens hold it back.",
+   "hook": "Ripples behind, calm ahead: time to go."
+  }
+ },
+ "seven-of-swords": {
+  "vi": {
+   "story": "Người đàn ông rón rén rời trại lính, ôm năm thanh kiếm, ngoái lại cười khoái chí. Hai thanh vẫn cắm phía sau. Ở xa có một nhóm người nhỏ, có thể đã thấy hắn.",
+   "clues": [
+    {
+     "see": "Đi rón rén",
+     "mean": "Lén lút"
+    },
+    {
+     "see": "Năm kiếm ôm trong tay",
+     "mean": "Chiếm lấy rồi bỏ trốn"
+    },
+    {
+     "see": "Nụ cười ngoái lại",
+     "mean": "Lừa dối, phản bội"
+    },
+    {
+     "see": "Hai kiếm bỏ lại",
+     "mean": "Không lấy hết được, dễ lộ dấu vết"
+    }
+   ],
+   "reversed": "Lộn ngược, kiếm rơi ra, chuyện lộ: phải đối mặt với chính mình, và nhờ vậy mà đột phá.",
+   "hook": "Rón rén mà ngoái lại: ai đang giấu điều gì?"
+  },
+  "en": {
+   "story": "A man tiptoes from an army camp with five swords in his arms, grinning over his shoulder. Two are left standing. A small group in the distance may have seen him.",
+   "clues": [
+    {
+     "see": "Walking on tiptoe",
+     "mean": "Stealth"
+    },
+    {
+     "see": "Five swords carried off",
+     "mean": "Getting away with something"
+    },
+    {
+     "see": "The backward grin",
+     "mean": "Deception and betrayal"
+    },
+    {
+     "see": "Two swords left",
+     "mean": "Not everything can be taken; traces remain"
+    }
+   ],
+   "reversed": "Turned over, the swords fall and all is exposed: a mental challenge that can bring breakthrough.",
+   "hook": "On tiptoe, looking back: who is hiding what?"
+  }
+ },
+ "eight-of-swords": {
+  "vi": {
+   "story": "Cô gái bị bịt mắt, dây quấn quanh người, đứng giữa tám thanh kiếm trên bãi lầy. Nhưng dây quấn lỏng, chân không bị trói, và phía trước không có thanh kiếm nào chặn.",
+   "clues": [
+    {
+     "see": "Dải bịt mắt",
+     "mean": "Không thấy lối ra, dù nó ở đó"
+    },
+    {
+     "see": "Dây quấn lỏng",
+     "mean": "Hạn chế do tự mình đặt ra"
+    },
+    {
+     "see": "Hàng rào kiếm",
+     "mean": "Cảm giác bị giam, bị cô lập"
+    }
+   ],
+   "reversed": "Lộn ngược, dây tuột, khăn rơi: nhìn theo cách mới và được giải thoát.",
+   "hook": "Chân không bị trói: nhà tù ở trong đầu."
+  },
+  "en": {
+   "story": "A blindfolded, bound woman stands among eight swords on marshy ground. But the bindings are loose, her feet are free, and no sword blocks the way in front.",
+   "clues": [
+    {
+     "see": "The blindfold",
+     "mean": "Not seeing the way out, though it is there"
+    },
+    {
+     "see": "The loose bindings",
+     "mean": "Self-imposed restriction"
+    },
+    {
+     "see": "The fence of swords",
+     "mean": "Feeling imprisoned and isolated"
+    }
+   ],
+   "reversed": "Turned over, ropes slip and the blindfold falls: a new view, and release.",
+   "hook": "Her feet are free: the prison is in the mind."
+  }
+ },
+ "nine-of-swords": {
+  "vi": {
+   "story": "Nửa đêm, một người ngồi bật dậy trên giường, hai tay ôm mặt. Chín thanh kiếm xếp ngang trên nền đen. Chúng không chạm vào người ấy: tất cả đang ở trong đầu.",
+   "clues": [
+    {
+     "see": "Hai tay ôm mặt",
+     "mean": "Thất vọng, lo âu"
+    },
+    {
+     "see": "Chín kiếm trên nền đen",
+     "mean": "Những ý nghĩ dồn dập trong đêm, ác mộng"
+    },
+    {
+     "see": "Tấm chăn thêu hoa hồng",
+     "mean": "Vẫn có điều dịu dàng đang che chở"
+    }
+   ],
+   "reversed": "Lộn ngược, những thanh kiếm như đè xuống: nỗi buồn nặng hơn, tự dày vò mình. Lúc này nên tìm người để nói cùng.",
+   "hook": "Kiếm trên tường, không ở trên người: nỗi lo lớn hơn sự thật."
+  },
+  "en": {
+   "story": "In the dead of night someone sits up in bed, face in hands. Nine swords hang across the blackness. None of them touches the sleeper: it is all in the mind.",
+   "clues": [
+    {
+     "see": "Face in hands",
+     "mean": "Despair and anxiety"
+    },
+    {
+     "see": "Nine swords in the dark",
+     "mean": "Crowding night thoughts, nightmares"
+    },
+    {
+     "see": "The rose quilt",
+     "mean": "Something gentle still covers you"
+    }
+   ],
+   "reversed": "Turned over, the swords press down: a heavier sadness and self-torment. This is a time to talk to someone.",
+   "hook": "Swords on the wall, not in the body: worry outgrows the facts."
+  }
+ },
+ "ten-of-swords": {
+  "vi": {
+   "story": "Một người nằm úp mặt bên bờ nước, mười thanh kiếm cắm trên lưng. Trời đen kịt, nhưng ở chân trời đã có một dải vàng. Không thể tệ hơn được nữa, nên từ đây chỉ có thể sáng dần.",
+   "clues": [
+    {
+     "see": "Mười kiếm trên lưng",
+     "mean": "Bị đâm sau lưng, phản bội"
+    },
+    {
+     "see": "Người nằm bất động",
+     "mean": "Thất bại, kết thúc hẳn"
+    },
+    {
+     "see": "Dải vàng ở chân trời",
+     "mean": "Bình minh sau khủng hoảng"
+    }
+   ],
+   "reversed": "Lộn ngược, những thanh kiếm rơi khỏi lưng: phục hồi, tái sinh sau một kết thúc không tránh được.",
+   "hook": "Đêm đen nhất, chân trời đã vàng: hết rồi, và sẽ sáng."
+  },
+  "en": {
+   "story": "A man lies face down by the water with ten swords in his back. The sky is black, but a band of gold lies on the horizon. It cannot get worse, so from here it can only lighten.",
+   "clues": [
+    {
+     "see": "Ten swords in the back",
+     "mean": "Back-stabbing and betrayal"
+    },
+    {
+     "see": "The motionless figure",
+     "mean": "Defeat, a complete ending"
+    },
+    {
+     "see": "The golden horizon",
+     "mean": "Dawn after the crisis"
+    }
+   ],
+   "reversed": "Turned over, the swords fall from his back: recovery and rebirth after an inevitable end.",
+   "hook": "Blackest night, golden horizon: it is over, and light will come."
+  }
+ },
+ "page-of-swords": {
+  "vi": {
+   "story": "Chàng trai đứng trên gò đất cao, tay cầm kiếm, đầu ngoảnh sang hướng khác. Gió thổi tung tóc, mây cuồn cuộn, đàn chim bay trên cao. Có gì mới là chàng muốn biết ngay.",
+   "clues": [
+    {
+     "see": "Đầu ngoảnh nhìn quanh",
+     "mean": "Tò mò, để ý mọi chuyện"
+    },
+    {
+     "see": "Gió và mây",
+     "mean": "Đầu óc luôn hoạt động"
+    },
+    {
+     "see": "Kiếm giơ sẵn",
+     "mean": "Tràn đầy năng lượng, sẵn sàng tranh luận"
+    },
+    {
+     "see": "Đàn chim trên cao",
+     "mean": "Tin tức, lời nói bay đi rất nhanh"
+    }
+   ],
+   "reversed": "Lộn ngược, kiếm chỉ khua vào gió: nói nhiều làm ít, hứa mà chưa giữ.",
+   "hook": "Gió thổi tóc bay, mắt nhìn quanh: chuyện gì cũng muốn biết."
+  },
+  "en": {
+   "story": "A youth stands on a rough hilltop, sword in both hands, head turned the other way. Wind tosses his hair, clouds roll, birds fly high. Whatever is new, he wants to know it now.",
+   "clues": [
+    {
+     "see": "The turned head",
+     "mean": "Curiosity, noticing everything"
+    },
+    {
+     "see": "Wind and clouds",
+     "mean": "A restless mind"
+    },
+    {
+     "see": "The ready sword",
+     "mean": "Full of energy, ready to argue"
+    },
+    {
+     "see": "The birds above",
+     "mean": "News and talk that travel fast"
+    }
+   ],
+   "reversed": "Turned over, the sword only cuts wind: much talk, little done, promises unkept.",
+   "hook": "Hair in the wind, eyes everywhere: wants to know it all."
+  }
+ },
+ "knight-of-swords": {
+  "vi": {
+   "story": "Hiệp sĩ rạp mình trên lưng ngựa trắng phi hết tốc lực, thanh kiếm vung trước mặt. Cây cối cong đi vì gió, mây bị xé ra. Chàng đã quyết, và không gì cản được.",
+   "clues": [
+    {
+     "see": "Ngựa phi hết tốc lực",
+     "mean": "Vội vàng, lao vào hành động"
+    },
+    {
+     "see": "Kiếm vung phía trước",
+     "mean": "Lời nói thẳng và sắc: giao tiếp"
+    },
+    {
+     "see": "Phi ngược chiều gió",
+     "mean": "Ngoan cố"
+    }
+   ],
+   "reversed": "Lộn ngược, ngựa mất đà: suy nghĩ phân tán, coi thường hậu quả.",
+   "hook": "Ngựa phi, kiếm vung: nói là làm ngay."
+  },
+  "en": {
+   "story": "The knight leans into a white horse at full gallop, sword raised ahead. Trees bend in the wind and clouds are torn. His mind is made up, and nothing will stop him.",
+   "clues": [
+    {
+     "see": "The horse at full gallop",
+     "mean": "Haste and drive to action"
+    },
+    {
+     "see": "The sword thrust ahead",
+     "mean": "Direct, cutting words: communication"
+    },
+    {
+     "see": "Riding into the wind",
+     "mean": "Headstrong"
+    }
+   ],
+   "reversed": "Turned over, the charge breaks: scattered thoughts and disregard for consequences.",
+   "hook": "Gallop and raised sword: said and done at once."
+  }
+ },
+ "queen-of-swords": {
+  "vi": {
+   "story": "Nữ hoàng ngồi nghiêng, nhìn thẳng về phía trước, thanh kiếm dựng đứng trong tay phải. Tay trái nàng đưa ra: cứ nói đi, nhưng hãy nói thật. Mây nằm thấp, đầu nàng ở trên mây, giữa trời trong.",
+   "clues": [
+    {
+     "see": "Kiếm dựng thẳng",
+     "mean": "Suy nghĩ nhanh, rạch ròi"
+    },
+    {
+     "see": "Bàn tay đưa ra",
+     "mean": "Lắng nghe, nhưng không dễ bị lừa: sâu sắc"
+    },
+    {
+     "see": "Đầu cao hơn mây",
+     "mean": "Nhìn sự việc tỉnh táo"
+    },
+    {
+     "see": "Chỉ một con chim trên trời",
+     "mean": "Độc lập"
+    }
+   ],
+   "reversed": "Lộn ngược, mây che lấy đầu nàng: để cảm xúc lấn át, cáu kỉnh hoặc lạnh lùng.",
+   "hook": "Một tay kiếm, một tay mời: nghe hết, và nói thẳng."
+  },
+  "en": {
+   "story": "The Queen sits in profile, looking straight ahead, a sword upright in her right hand. Her left is held out: speak, but speak the truth. Clouds lie low, and her head is above them in clear sky.",
+   "clues": [
+    {
+     "see": "The upright sword",
+     "mean": "Quick, clear thinking"
+    },
+    {
+     "see": "The outstretched hand",
+     "mean": "She listens but is not fooled: perceptive"
+    },
+    {
+     "see": "Her head above the clouds",
+     "mean": "A level view of things"
+    },
+    {
+     "see": "The single bird",
+     "mean": "Independence"
+    }
+   ],
+   "reversed": "Turned over, clouds cover her head: ruled by emotion, irritable or cold.",
+   "hook": "One hand a sword, one an invitation: hear all, speak plainly."
+  }
+ },
+ "king-of-swords": {
+  "vi": {
+   "story": "Nhà vua ngồi chính diện, mắt nhìn thẳng vào bạn, thanh kiếm hơi nghiêng trong tay phải. Sau lưng ông, ngai cao chạm hình bướm. Ông sẽ nghe lý lẽ, rồi đưa ra phán quyết.",
+   "clues": [
+    {
+     "see": "Nhìn thẳng chính diện",
+     "mean": "Sự thật, không né tránh"
+    },
+    {
+     "see": "Thanh kiếm trong tay phải",
+     "mean": "Quyền lực dựa trên trí tuệ"
+    },
+    {
+     "see": "Bướm chạm trên ngai",
+     "mean": "Suy nghĩ đã trưởng thành qua biến đổi"
+    },
+    {
+     "see": "Áo xanh, trời xanh",
+     "mean": "Đầu óc sáng suốt"
+    }
+   ],
+   "reversed": "Lộn ngược, thanh kiếm chĩa vào người khác: lý lẽ thành công cụ thao túng, chuyên chế.",
+   "hook": "Mắt nhìn thẳng, kiếm trong tay: lý lẽ là luật."
+  },
+  "en": {
+   "story": "The King faces you squarely, his eyes on yours, the sword slightly tilted in his right hand. Butterflies are carved on the high throne behind. He will hear the argument, then rule.",
+   "clues": [
+    {
+     "see": "The full, frontal gaze",
+     "mean": "Truth without evasion"
+    },
+    {
+     "see": "The sword in his right hand",
+     "mean": "Authority built on intellect"
+    },
+    {
+     "see": "The carved butterflies",
+     "mean": "Thought matured through change"
+    },
+    {
+     "see": "Blue robe, blue sky",
+     "mean": "Clear thinking"
+    }
+   ],
+   "reversed": "Turned over, the sword turns on others: reason becomes manipulation and tyranny.",
+   "hook": "Level eyes, sword in hand: reason is law."
+  }
+ },
+ "ace-of-pentacles": {
+  "vi": {
+   "story": "Bàn tay từ mây nâng đồng tiền vàng lớn phía trên khu vườn đầy hoa. Lối đi nhỏ dẫn qua cổng hoa, ra phía núi xa. Một hạt giống được trao tận tay, việc trồng là của bạn.",
+   "clues": [
+    {
+     "see": "Đồng tiền trên lòng bàn tay",
+     "mean": "Cơ hội tài chính mới"
+    },
+    {
+     "see": "Khu vườn đầy hoa",
+     "mean": "Thịnh vượng"
+    },
+    {
+     "see": "Cổng hoa mở ra xa",
+     "mean": "Biến ý định thành hiện thực, chỉ cần bước qua"
+    }
+   ],
+   "reversed": "Lộn ngược, đồng tiền rơi khỏi tay: mất cơ hội, vì thiếu kế hoạch và tầm nhìn.",
+   "hook": "Tiền trong tay, cổng đang mở: cơ hội có thật."
+  },
+  "en": {
+   "story": "A hand from a cloud holds a large golden coin above a garden in flower. A path leads through an arch towards far mountains. A seed is placed in your hand; planting it is up to you.",
+   "clues": [
+    {
+     "see": "The coin in the palm",
+     "mean": "A new financial opportunity"
+    },
+    {
+     "see": "The flowering garden",
+     "mean": "Prosperity"
+    },
+    {
+     "see": "The open arch",
+     "mean": "Manifestation: step through to make it real"
+    }
+   ],
+   "reversed": "Turned over, the coin drops: a lost chance, for want of planning and foresight.",
+   "hook": "Coin in hand, gate open: the chance is real."
+  }
+ },
+ "two-of-pentacles": {
+  "vi": {
+   "story": "Chàng trai nhảy một chân, tung hai đồng tiền nối nhau bằng dải dây hình vô cực. Sau lưng, hai con thuyền nhấp nhô trên sóng lớn. Không đứng yên được thì ta nhảy cùng nó.",
+   "clues": [
+    {
+     "see": "Hai đồng tiền trên tay",
+     "mean": "Cân bằng nhiều việc cùng lúc"
+    },
+    {
+     "see": "Dải dây hình vô cực",
+     "mean": "Xoay xở liên tục, quản lý thời gian"
+    },
+    {
+     "see": "Thuyền nhấp nhô trên sóng",
+     "mean": "Thích ứng với thăng trầm"
+    }
+   ],
+   "reversed": "Lộn ngược, hai đồng tiền rơi: không sắp xếp được, tiền bạc rối tung.",
+   "hook": "Tung hai đồng mà vẫn nhảy: linh hoạt để giữ thăng bằng."
+  },
+  "en": {
+   "story": "A young man dances on one foot, juggling two coins joined by a looping band. Behind him two ships ride high waves. If you cannot stand still, dance with it.",
+   "clues": [
+    {
+     "see": "Two coins in play",
+     "mean": "Balancing several things at once"
+    },
+    {
+     "see": "The infinity-shaped band",
+     "mean": "Constant juggling, managing time"
+    },
+    {
+     "see": "Ships on the waves",
+     "mean": "Adapting to ups and downs"
+    }
+   ],
+   "reversed": "Turned over, both coins fall: disorganised, with money in disarray.",
+   "hook": "Two coins and still dancing: stay loose to stay balanced."
+  }
+ },
+ "three-of-pentacles": {
+  "vi": {
+   "story": "Trong nhà thờ, người thợ đứng trên ghế cầm búa. Hai người bên cạnh giở bản vẽ ra bàn bạc. Người có tay nghề, người có thiết kế: thiếu ai thì công trình cũng không xong.",
+   "clues": [
+    {
+     "see": "Ba người bàn với nhau",
+     "mean": "Làm việc theo nhóm, hợp tác"
+    },
+    {
+     "see": "Bản vẽ mở ra",
+     "mean": "Có kế hoạch, học hỏi lẫn nhau"
+    },
+    {
+     "see": "Ba đồng tiền tạc trên vòm",
+     "mean": "Thành quả đầu tiên"
+    }
+   ],
+   "reversed": "Lộn ngược, mái vòm không đứng được: mỗi người một ý, hoặc tay nghề chưa đủ.",
+   "hook": "Thợ, bản vẽ, mái vòm: cùng làm mới thành."
+  },
+  "en": {
+   "story": "In a church, a craftsman stands on a bench with his mallet. Two others open the plans to discuss them. One has the skill, others the design: without either, the work stops.",
+   "clues": [
+    {
+     "see": "Three people conferring",
+     "mean": "Teamwork and collaboration"
+    },
+    {
+     "see": "The open plans",
+     "mean": "A plan, and learning from one another"
+    },
+    {
+     "see": "Three coins carved in the arch",
+     "mean": "Initial fulfilment"
+    }
+   ],
+   "reversed": "Turned over, the arch cannot stand: no team spirit, or not enough skill.",
+   "hook": "Craftsman, plan, arch: it takes a team."
+  }
+ },
+ "four-of-pentacles": {
+  "vi": {
+   "story": "Người đàn ông ngồi co lại, một đồng tiền trên đầu, một đồng ôm trước ngực, hai đồng dẫm dưới chân. Chẳng ai lấy được, nhưng ông cũng chẳng nhúc nhích được. Thành phố ở sau lưng, xa cách.",
+   "clues": [
+    {
+     "see": "Ôm chặt đồng tiền trước ngực",
+     "mean": "Sở hữu, kiểm soát"
+    },
+    {
+     "see": "Chân dẫm lên hai đồng",
+     "mean": "Ổn định, an toàn, mà cũng đứng yên"
+    },
+    {
+     "see": "Thành phố sau lưng",
+     "mean": "Giữ của thì xa người"
+    }
+   ],
+   "reversed": "Lộn ngược: càng ôm chặt càng sợ mất, tham lam, chỉ còn thấy vật chất.",
+   "hook": "Tay ôm, chân giữ: có của mà không nhúc nhích được."
+  },
+  "en": {
+   "story": "A man sits hunched, one coin on his crown, one hugged to his chest, two under his feet. No one can take them, but he cannot move either. The city lies behind him, out of reach.",
+   "clues": [
+    {
+     "see": "The coin clutched to his chest",
+     "mean": "Possession and control"
+    },
+    {
+     "see": "Feet planted on two coins",
+     "mean": "Stability and security, but no motion"
+    },
+    {
+     "see": "The city behind",
+     "mean": "Guarding wealth, distant from others"
+    }
+   ],
+   "reversed": "Turned over: the tighter the hold, the greater the fear, greedy and seeing only things.",
+   "hook": "Arms full, feet pinned: secure, and stuck."
+  }
+ },
+ "five-of-pentacles": {
+  "vi": {
+   "story": "Đêm tuyết, hai người rách rưới lê bước: một người chống nạng, một người trùm khăn, chân trần. Ngay trên đầu, ô cửa kính nhà thờ sáng ấm. Họ đi qua mà không ngẩng lên.",
+   "clues": [
+    {
+     "see": "Tuyết và áo rách",
+     "mean": "Nghèo đói, mất mát tài chính"
+    },
+    {
+     "see": "Hai người lầm lũi đi",
+     "mean": "Cô lập, lo lắng"
+    },
+    {
+     "see": "Cửa kính sáng trên đầu",
+     "mean": "Sự giúp đỡ ở gần mà chưa thấy"
+    }
+   ],
+   "reversed": "Lộn ngược, họ tìm thấy cánh cửa: hồi phục dần, dù trong lòng có thể vẫn còn thấy nghèo.",
+   "hook": "Cửa sáng ngay trên đầu: ngẩng lên và gõ cửa."
+  },
+  "en": {
+   "story": "On a snowy night two ragged figures trudge by, one on crutches, one shawled and barefoot. Right above, a church window glows warm. They pass without looking up.",
+   "clues": [
+    {
+     "see": "Snow and rags",
+     "mean": "Poverty and financial loss"
+    },
+    {
+     "see": "The two trudging figures",
+     "mean": "Isolation and worry"
+    },
+    {
+     "see": "The bright window",
+     "mean": "Help is near but unseen"
+    }
+   ],
+   "reversed": "Turned over, they find the door: recovery, though a poverty of spirit may linger.",
+   "hook": "A lit window overhead: look up and knock."
+  }
+ },
+ "six-of-pentacles": {
+  "vi": {
+   "story": "Người thương nhân áo đỏ một tay giữ cân, một tay thả tiền cho hai người đang quỳ. Ông cho, nhưng ông có cân. Hôm nay ở bên này, ngày khác có thể ở bên kia.",
+   "clues": [
+    {
+     "see": "Bàn tay thả tiền",
+     "mean": "Phóng khoáng, bố thí"
+    },
+    {
+     "see": "Chiếc cân",
+     "mean": "Cho vừa đủ, công bằng"
+    },
+    {
+     "see": "Hai người quỳ",
+     "mean": "Người nhận, và khoảng cách giữa giàu với nghèo"
+    }
+   ],
+   "reversed": "Lộn ngược, chiếc cân lệch: cho để người ta mang nợ, ích kỷ, chỉ một chiều.",
+   "hook": "Một tay cân, một tay cho: chia sẻ có chừng mực."
+  },
+  "en": {
+   "story": "A merchant in red holds scales in one hand and drops coins to two kneeling figures with the other. He gives, but he measures. Today on this side, tomorrow perhaps the other.",
+   "clues": [
+    {
+     "see": "The hand dropping coins",
+     "mean": "Generosity and giving"
+    },
+    {
+     "see": "The scales",
+     "mean": "Giving in fair measure"
+    },
+    {
+     "see": "The kneeling pair",
+     "mean": "Those who receive, and the gap in fortune"
+    }
+   ],
+   "reversed": "Turned over, the scales tip: giving that creates debt, selfish or one-sided.",
+   "hook": "One hand weighs, one gives: sharing in measure."
+  }
+ },
+ "seven-of-pentacles": {
+  "vi": {
+   "story": "Người làm vườn tựa cằm lên cán cuốc, nhìn bụi cây trĩu những đồng tiền. Đã làm lâu rồi, trái đã có, nhưng chưa tới lúc hái hết. Anh dừng lại để xem công mình có đáng không.",
+   "clues": [
+    {
+     "see": "Bụi cây trĩu đồng tiền",
+     "mean": "Lợi nhuận, phần thưởng"
+    },
+    {
+     "see": "Tựa lên cán cuốc",
+     "mean": "Kiên trì, dừng để nhìn lại"
+    },
+    {
+     "see": "Ánh mắt suy tính",
+     "mean": "Tầm nhìn dài, đầu tư tiếp hay thôi"
+    }
+   ],
+   "reversed": "Lộn ngược, trái rụng sớm: nóng vội, thiếu tầm nhìn dài, kết quả có hạn.",
+   "hook": "Tựa cuốc nhìn cây: chờ cũng là một phần của việc trồng."
+  },
+  "en": {
+   "story": "A gardener rests his chin on his hoe and studies a bush heavy with coins. The work has been long, the fruit is there, but it is not all ready. He pauses to judge if it was worth it.",
+   "clues": [
+    {
+     "see": "The bush full of coins",
+     "mean": "Profit and reward"
+    },
+    {
+     "see": "Leaning on the hoe",
+     "mean": "Perseverance, pausing to assess"
+    },
+    {
+     "see": "The thoughtful gaze",
+     "mean": "Long vision: invest more or stop?"
+    }
+   ],
+   "reversed": "Turned over, the fruit drops early: impatience, no long view, limited success.",
+   "hook": "Leaning on the hoe: waiting is part of growing."
+  }
+ },
+ "eight-of-pentacles": {
+  "vi": {
+   "story": "Người thợ trẻ cúi xuống khắc từng ngôi sao lên đồng tiền. Sáu đồng đã treo lên cột, một đồng dưới búa, một đồng dưới đất. Thị trấn ở xa, còn anh chỉ thấy việc trước mặt.",
+   "clues": [
+    {
+     "see": "Búa và đục",
+     "mean": "Học nghề, rèn tay nghề"
+    },
+    {
+     "see": "Hàng đồng tiền giống nhau",
+     "mean": "Làm đi làm lại tới khi đạt chất lượng"
+    },
+    {
+     "see": "Thị trấn ở xa",
+     "mean": "Tập trung, dồn hết tâm trí"
+    }
+   ],
+   "reversed": "Lộn ngược, đồng tiền khắc mãi không xong: quá cầu toàn, hoặc chẳng còn tập trung.",
+   "hook": "Đồng thứ tám cũng khắc kỹ như đồng đầu: tay nghề."
+  },
+  "en": {
+   "story": "A young craftsman bends to carve each star. Six coins hang on the post, one is under his hammer, one lies on the ground. The town is far away; he sees only his work.",
+   "clues": [
+    {
+     "see": "Hammer and chisel",
+     "mean": "Apprenticeship and craft"
+    },
+    {
+     "see": "The row of matching coins",
+     "mean": "Repetition until quality comes"
+    },
+    {
+     "see": "The distant town",
+     "mean": "Focus and full engagement"
+    }
+   ],
+   "reversed": "Turned over, the coin is never finished: perfectionism, or lost focus and ambition.",
+   "hook": "The eighth coin carved like the first: that is craft."
+  }
+ },
+ "nine-of-pentacles": {
+  "vi": {
+   "story": "Người phụ nữ mặc áo dài thêu hoa đứng một mình trong vườn nho trĩu quả. Trên bàn tay đeo găng là con chim săn đội mũ. Khu vườn này là của nàng, do chính nàng gây dựng.",
+   "clues": [
+    {
+     "see": "Vườn nho trĩu quả",
+     "mean": "Thành công đã tới độ chín"
+    },
+    {
+     "see": "Áo dài thêu hoa",
+     "mean": "Sang trọng"
+    },
+    {
+     "see": "Con chim săn đã thuần",
+     "mean": "Kỷ luật, tự chủ"
+    },
+    {
+     "see": "Đứng một mình mà ung dung",
+     "mean": "Tự cung tự cấp"
+    }
+   ],
+   "reversed": "Lộn ngược, vườn nho đổ: đầu tư quá mức, tiền bạc thất bại.",
+   "hook": "Vườn của mình, chim trên tay: tự mình đủ đầy."
+  },
+  "en": {
+   "story": "A woman in a flowered gown stands alone in a vineyard heavy with grapes. A hooded falcon sits on her gloved hand. The garden is hers, and she made it so.",
+   "clues": [
+    {
+     "see": "The heavy vines",
+     "mean": "Success at its peak"
+    },
+    {
+     "see": "The flowered gown",
+     "mean": "Luxury"
+    },
+    {
+     "see": "The trained falcon",
+     "mean": "Discipline and self-mastery"
+    },
+    {
+     "see": "Alone and at ease",
+     "mean": "Self-sufficiency"
+    }
+   ],
+   "reversed": "Turned over, the vines collapse: overinvestment and financial failure.",
+   "hook": "Her own garden, a falcon on hand: enough in herself."
+  }
+ },
+ "ten-of-pentacles": {
+  "vi": {
+   "story": "Ông lão tóc bạc khoác áo thêu nho ngồi bên cổng vòm, tay vuốt hai chú chó. Bên kia cổng, đôi vợ chồng trò chuyện, đứa bé nép bên mẹ. Ba thế hệ, một mái nhà, mười đồng tiền phủ khắp.",
+   "clues": [
+    {
+     "see": "Ba thế hệ trong một khung",
+     "mean": "Gia đình, thừa kế"
+    },
+    {
+     "see": "Ông lão ngồi thảnh thơi",
+     "mean": "Nghỉ hưu, tận hưởng thành quả"
+    },
+    {
+     "see": "Cổng vòm và lâu đài",
+     "mean": "Sự giàu có bền lâu"
+    }
+   ],
+   "reversed": "Lộn ngược, ngôi nhà đổ: mất tiền, mất người, còn lại cô đơn.",
+   "hook": "Ông, cha, cháu dưới một cổng: của để lại."
+  },
+  "en": {
+   "story": "A white-haired elder in a vine-patterned robe sits by an archway petting two dogs. Beyond, a couple talk and a child peeks out. Three generations, one house, ten coins over all.",
+   "clues": [
+    {
+     "see": "Three generations together",
+     "mean": "Family and inheritance"
+    },
+    {
+     "see": "The elder at rest",
+     "mean": "Retirement, enjoying the results"
+    },
+    {
+     "see": "The arch and towers",
+     "mean": "Lasting wealth"
+    }
+   ],
+   "reversed": "Turned over, the house falls: loss of money and family, and loneliness.",
+   "hook": "Three ages under one arch: what is passed on."
+  }
+ },
+ "page-of-pentacles": {
+  "vi": {
+   "story": "Chàng trai đứng giữa đồng cỏ xanh, nâng đồng tiền ngang mắt như nhìn vật quý. Sau lưng là đất đã cày và hàng cây tươi tốt. Chàng quên hết xung quanh, chỉ còn điều muốn học.",
+   "clues": [
+    {
+     "see": "Nâng đồng tiền bằng cả hai tay",
+     "mean": "Trân trọng cơ hội tài chính"
+    },
+    {
+     "see": "Đất đã cày",
+     "mean": "Công việc mới, sẵn sàng gieo hạt"
+    },
+    {
+     "see": "Ánh mắt chăm chú",
+     "mean": "Biến ước mơ thành điều cụ thể"
+    }
+   ],
+   "reversed": "Lộn ngược, đồng tiền rơi: thiếu kế hoạch, chỉ lo cái trước mắt nên không tiến.",
+   "hook": "Nâng đồng tiền ngang mắt: học trò của điều thực tế."
+  },
+  "en": {
+   "story": "A youth stands in a green meadow, lifting a coin to eye level like a treasure. Ploughed land and leafy trees lie behind. He forgets everything but what he wants to learn.",
+   "clues": [
+    {
+     "see": "The coin raised in both hands",
+     "mean": "Cherishing a financial opportunity"
+    },
+    {
+     "see": "The ploughed field",
+     "mean": "New work, ready to sow"
+    },
+    {
+     "see": "The intent gaze",
+     "mean": "Manifestation: a dream made concrete"
+    }
+   ],
+   "reversed": "Turned over, the coin falls: no plan, only short-term goals, and little progress.",
+   "hook": "A coin at eye level: a student of real things."
+  }
+ },
+ "knight-of-pentacles": {
+  "vi": {
+   "story": "Trong bốn hiệp sĩ, chỉ có con ngựa của chàng đứng yên. Ngựa đen to khỏe như ngựa cày, trước mặt là cánh đồng đã xới. Chàng nhìn đồng tiền, tính toán xong mới đi.",
+   "clues": [
+    {
+     "see": "Con ngựa đứng yên",
+     "mean": "Bảo thủ, không vội"
+    },
+    {
+     "see": "Cánh đồng cày thẳng luống",
+     "mean": "Thói quen, có phương pháp"
+    },
+    {
+     "see": "Mắt nhìn đồng tiền",
+     "mean": "Tập trung vào kết quả: hiệu quả"
+    }
+   ],
+   "reversed": "Lộn ngược, con ngựa không chịu bước: lười biếng, chán nản, cảm thấy mắc kẹt.",
+   "hook": "Ngựa đứng yên, ruộng thẳng luống: chậm mà chắc."
+  },
+  "en": {
+   "story": "Of the four knights, only his horse stands still. It is black and heavy as a plough horse, with tilled fields beyond. He studies the coin and will move when he has thought it through.",
+   "clues": [
+    {
+     "see": "The motionless horse",
+     "mean": "Conservatism, no haste"
+    },
+    {
+     "see": "The straight furrows",
+     "mean": "Routine and method"
+    },
+    {
+     "see": "Eyes on the coin",
+     "mean": "Focus on results: efficiency"
+    }
+   ],
+   "reversed": "Turned over, the horse will not move: laziness, boredom and feeling stuck.",
+   "hook": "A still horse, straight furrows: slow and sure."
+  }
+ },
+ "queen-of-pentacles": {
+  "vi": {
+   "story": "Nữ hoàng ngồi dưới giàn hoa hồng, cúi nhìn đồng tiền trong lòng như bế một đứa trẻ. Quanh nàng là hoa trái, ở góc tranh có chú thỏ nhỏ. Nơi nàng ngồi là nơi ai cũng thấy yên.",
+   "clues": [
+    {
+     "see": "Ôm đồng tiền trong lòng",
+     "mean": "Chăm sóc như người mẹ"
+    },
+    {
+     "see": "Hoa trái quanh ngai",
+     "mean": "Nhà cửa ấm êm, an toàn"
+    },
+    {
+     "see": "Chú thỏ ở góc tranh",
+     "mean": "Sinh sôi"
+    },
+    {
+     "see": "Ngồi giữa đất trời, không ở cung điện",
+     "mean": "Giản dị, thực tế"
+    }
+   ],
+   "reversed": "Lộn ngược, đồng tiền tuột khỏi lòng: công việc và gia đình mất cân bằng.",
+   "hook": "Đồng tiền ôm như con: chăm lo là giàu có."
+  },
+  "en": {
+   "story": "The Queen sits beneath roses, gazing at the coin in her lap as if at a child. Flowers and fruit surround her, and a little rabbit hides in the corner. Where she sits, everyone feels safe.",
+   "clues": [
+    {
+     "see": "The coin cradled in her lap",
+     "mean": "Motherly care"
+    },
+    {
+     "see": "Flowers and fruit around the throne",
+     "mean": "A secure and homely place"
+    },
+    {
+     "see": "The rabbit in the corner",
+     "mean": "Fertility"
+    },
+    {
+     "see": "Seated outdoors, not in a palace",
+     "mean": "Simple and practical"
+    }
+   ],
+   "reversed": "Turned over, the coin slips from her lap: work and family fall out of balance.",
+   "hook": "A coin held like a child: care is wealth."
+  }
+ },
+ "king-of-pentacles": {
+  "vi": {
+   "story": "Nhà vua ngồi giữa vườn nho, áo choàng thêu đầy chùm nho như mọc liền với đất. Ngai chạm đầu bò, sau lưng là lâu đài của ông. Dưới lớp áo mềm, chân ông vẫn mang giáp.",
+   "clues": [
+    {
+     "see": "Áo thêu nho hòa vào vườn",
+     "mean": "Sự phong phú"
+    },
+    {
+     "see": "Đầu bò trên ngai",
+     "mean": "Vững vàng, kỷ luật"
+    },
+    {
+     "see": "Quyền trượng và đồng tiền",
+     "mean": "Quyền lực, kiểm soát của cải"
+    },
+    {
+     "see": "Lâu đài sau lưng",
+     "mean": "An toàn do tự tay xây"
+    }
+   ],
+   "reversed": "Lộn ngược, chiếc ngai nặng đè lên khu vườn: độc đoán, dùng của cải để áp đặt.",
+   "hook": "Nho phủ kín ngai: của cải từ đất và kỷ luật."
+  },
+  "en": {
+   "story": "The King sits among his vines, his robe so thick with grapes that he seems rooted there. Bulls’ heads mark the throne and his castle stands behind. Under the soft robe his leg is still armoured.",
+   "clues": [
+    {
+     "see": "The grape robe merging with the garden",
+     "mean": "Abundance"
+    },
+    {
+     "see": "Bulls’ heads on the throne",
+     "mean": "Steadiness and discipline"
+    },
+    {
+     "see": "Sceptre and coin",
+     "mean": "Power and control over wealth"
+    },
+    {
+     "see": "The castle behind",
+     "mean": "Security he has built"
+    }
+   ],
+   "reversed": "Turned over, the heavy throne crushes the garden: overbearing, ruling through wealth.",
+   "hook": "A throne covered in vines: wealth from earth and discipline."
+  }
+ }
+}

@@ -1,6 +1,6 @@
 // Service worker: lưu sẵn toàn bộ game (kể cả 78 ảnh lá) để chơi offline.
 // Đổi VERSION mỗi khi sửa file trong SHELL hoặc dữ liệu, để máy người chơi tải bản mới.
-const VERSION = 'v28';
+const VERSION = 'v35';
 const CACHE = `hoc-tarot-${VERSION}`;
 
 const SHELL = [
@@ -42,6 +42,7 @@ const SHELL = [
   'data/themes.json',
   'data/daily.json',
   'data/quotes.json',
+  'data/pictures.json',
 ];
 
 self.addEventListener('install', (event) => {

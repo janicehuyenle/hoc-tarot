@@ -25,18 +25,22 @@ export function makeQuestion(card, reversed = false, pool = []) {
     ]);
     return { type: 'meaning', card, reversed, options, answer };
   }
+  // Bài Trọn bộ (pool có nhiều bộ): đáp án sai lấy từ pool; bài một bộ: dùng distractors soạn sẵn.
+  const wrong = pool.some((c) => c.suit !== card.suit)
+    ? shuffle(pool).filter((c) => c.id !== card.id && !sameWords(c, false, card, false)).map((c) => c.meaning_short)
+    : card.distractors;
   const options = shuffle([
     { text: card.meaning_short, correct: true },
-    ...card.distractors.slice(0, 3).map((text) => ({ text, correct: false })),
+    ...wrong.slice(0, 3).map((text) => ({ text, correct: false })),
   ]);
   return { type: 'meaning', card, options, answer: card.meaning_short };
 }
 
-// pool: các lá cùng bộ với `card` (gồm cả chính nó).
+// pool: các lá được dùng làm đáp án sai (gồm cả chính nó): cùng bộ, hoặc xem rivals() trong main.js.
 // reversed: cho nghĩa chiều ngược, cả 4 lá đều hiện lộn ngược.
 export function makeReverseQuestion(card, pool, reversed = false) {
   const others = reversed ? reversedMates(card, pool)
-    : shuffle(pool.filter((c) => c.id !== card.id && c.meaning_short !== card.meaning_short));
+    : shuffle(pool.filter((c) => c.id !== card.id && !sameWords(c, false, card, false)));
   const options = shuffle([
     { text: cardName(card), card, correct: true },
     ...others.slice(0, 3).map((c) => ({ text: cardName(c), card: c, correct: false })),
@@ -117,16 +121,23 @@ export function makeComboQuestion(item, all) {
 // Cách trải (spread) lấy từ i18n.js: chỉ là vị trí, không thêm ý nghĩa ngoài sách.
 // Câu "Ghép chuyện": 3 lá ở 3 vị trí, chọn lời giải ghép đúng nghĩa của từng lá.
 // rev[i]: lá thứ i nằm ngược. Lá ngược có thêm đáp án nhiễu là nghĩa xuôi của chính nó.
-// Đáp án sai: đổi chỗ nghĩa của hai lá, hoặc thay nghĩa một lá bằng một đáp án nhiễu của nó.
+// Nghĩa thay vào lấy từ lá khác trong pool (ưu tiên cùng bộ hoặc cùng số), cùng chiều, không trùng từ khóa với nghĩa đúng của lá nào trong câu.
 export function makeStoryQuestion(cards, spread, rev, pool) {
   const right = cards.map((c, i) => meaningOf(c, rev[i]));
+  const clear = (words) => !cards.some((c, i) => shareWord(words, wordsOf(c, rev[i])));
+  const mates = pool.filter((c) => !cards.includes(c));
   const decoys = cards.map((c, i) => {
-    if (!rev[i]) return c.distractors.slice(0, 3);
-    const own = SAME_BOTH_WAYS.includes(c.id) ? [] : [joinWords(dirWords(c, false))];
-    return [...own, ...reversedMates(c, pool).filter(fitsNarrow).slice(0, 3 - own.length).map((x) => meaningOf(x, true))];
+    const others = shuffle(mates.filter((x) => (!rev[i] || fitsNarrow(x)) && clear(wordsOf(x, rev[i]))))
+      .sort((a, b) => akin(b, c) - akin(a, c))
+      .map((x) => meaningOf(x, rev[i]));
+    const own = rev[i] && !SAME_BOTH_WAYS.includes(c.id) ? dirWords(c, false) : [];
+    return own.length && clear(own) ? [joinWords(own), ...others] : others;
   });
   return { ...storyFrom(cards, spread, right, decoys), rev };
 }
+
+// Lá cùng bộ hoặc cùng số: đáp án sai khó hơn lá bất kỳ.
+const akin = (a, b) => Number(a.suit === b.suit || a.number === b.number);
 
 // Hai nghĩa chủ đề chung một nhóm (groups) là na ná nhau: không cho vào cùng một câu.
 export const nearTheme = (a, b) => a.groups.some((g) => b.groups.includes(g));
@@ -136,35 +147,39 @@ export const nearTheme = (a, b) => a.groups.some((g) => b.groups.includes(g));
 export function makeThemeStoryQuestion(cards, spread, theme, meanings, pool) {
   const mine = cards.map((c) => meanings[c.id]);
   // Nghĩa thay vào phải khác nhóm với cả 3 lá, để không có đáp án thứ hai cũng đúng.
-  const others = pool.map((c) => meanings[c.id])
-    .filter((m) => !mine.some((x) => nearTheme(x, m))).map((m) => m.text);
-  const q = storyFrom(cards, spread, mine.map((m) => m.text), cards.map(() => shuffle(others).slice(0, 3)));
+  const far = (list) => shuffle(list.filter((m) => !mine.some((x) => nearTheme(x, m)))).map((m) => m.text);
+  // Ưu tiên cùng bộ; bộ Cốc chỉ có 4 lá có nghĩa chủ đề nên phải mượn thêm của bộ khác.
+  const others = [...new Set([...far(pool.map((c) => meanings[c.id])), ...far(Object.values(meanings))])];
+  const q = storyFrom(cards, spread, mine.map((m) => m.text), cards.map(() => others));
   return { ...q, theme };
 }
 
-// right: nghĩa đúng của từng lá; decoys[i]: các nghĩa sai có thể thay cho lá thứ i.
+// right: nghĩa đúng của từng lá; decoys[i]: các nghĩa sai có thể thay cho lá thứ i, xếp theo thứ tự ưu tiên.
+// Mỗi lá luôn có ít nhất 2 nghĩa khác nhau trong 4 đáp án, và nghĩa đúng không bao giờ xuất hiện nhiều hơn
+// mọi nghĩa sai trong cột, để không đoán được bằng cách đếm hay chỉ nhớ một lá.
 function storyFrom(cards, spread, right, decoys) {
-  const key = (parts) => parts.join('|');
-  const swaps = [[0, 1], [0, 2], [1, 2]].map(([i, j]) => {
-    const p = right.slice();
-    [p[i], p[j]] = [p[j], p[i]];
-    return p;
-  });
-  const replaces = decoys.flatMap((list, i) => list.map((d) => {
-    const p = right.slice();
-    p[i] = d;
-    return p;
-  }));
-  // Ít nhất một đáp án đổi chỗ (học cách đặt lá đúng vị trí), còn lại ngẫu nhiên.
-  const seen = new Set([key(right)]);
-  const wrong = [];
-  for (const p of [...shuffle(swaps).slice(0, 1), ...shuffle([...swaps, ...replaces])]) {
-    if (wrong.length === 3) break;
-    if (seen.has(key(p))) continue;
-    seen.add(key(p));
-    wrong.push(p);
+  const used = new Set(right);
+  const alt = []; // một nghĩa thay vào cho mỗi lá, không trùng nhau
+  for (const i of shuffle([0, 1, 2])) {
+    alt[i] = decoys[i].find((d) => !used.has(d));
+    used.add(alt[i]);
   }
-  const text = (parts) => parts.map((m, i) => `${spread.positions[i]}: ${m}`).join('\n');
+  const [i, j, k] = shuffle([0, 1, 2]);
+  const make = (changes) => Object.assign(right.slice(), changes);
+  const wrong = Math.random() < 0.5
+    // Đổi chỗ nghĩa hai lá i, j; hai đáp án còn lại thay nghĩa lá j và k.
+    ? [
+      make({ [i]: right[j], [j]: right[i] }),
+      make({ [i]: right[j], [j]: alt[j], [k]: alt[k] }),
+      make({ [j]: alt[j], [k]: alt[k] }),
+    ]
+    // Mỗi đáp án sai chỉ đúng một lá.
+    : [
+      make({ [j]: alt[j], [k]: alt[k] }),
+      make({ [i]: alt[i], [k]: alt[k] }),
+      make({ [i]: alt[i], [j]: alt[j] }),
+    ];
+  const text = (parts) => parts.map((m, n) => `${spread.positions[n]}: ${m}`).join('\n');
   const options = shuffle([
     { text: text(right), parts: right, correct: true },
     ...wrong.map((p) => ({ text: text(p), parts: p, correct: false })),

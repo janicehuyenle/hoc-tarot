@@ -116,22 +116,6 @@ h1, h2 { text-wrap: balance; }
   .story-intro { display: none; }
 }
 
-/* Dòng "Kiểu bài": nhẹ hơn các lá bài, chỉ có một vạch mảnh ở trên. */
-.mode-btn {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 56px;
-  padding: 10px 4px 0;
-  text-align: left;
-  font-size: 15px;
-  color: var(--muted);
-  background: none;
-  border: 0;
-  border-top: 1px solid rgba(217, 171, 90, .4);
-}
-.mode-btn strong { font-weight: 600; color: var(--gold); }
-.mode-btn-text { flex: 1; }
 .mode-img { flex: none; width: 44px; height: 44px; aspect-ratio: auto; object-position: 50% 24%; border-radius: 10px; box-shadow: none; }
 
 /* Bảng chọn kiểu bài, trượt lên từ cạnh dưới. */
@@ -219,6 +203,7 @@ h1, h2 { text-wrap: balance; }
   color: var(--panel);
   background: var(--gold);
 }
+.all-btn { width: 100%; }
 .level-name { font-size: 13px; font-weight: 600; white-space: nowrap; }
 .level-meta { font-size: 12px; color: var(--muted); white-space: nowrap; }
 .home-note { margin: 0; text-align: center; text-wrap: balance; font-size: 13px; line-height: 1.45; color: var(--muted); }
@@ -507,6 +492,67 @@ h1, h2 { text-wrap: balance; }
 .daily-meaning { padding: 0 16px 16px; background: var(--panel); border: 1px solid var(--gold-dim); border-radius: 18px; }
 .daily-meaning .flash-side { border-top: 0; }
 
+/* ---------- Thư viện ---------- */
+/* Màn chính: quạt 5 lá là nút mở Thư viện. */
+.fan-btn { display: block; width: 100%; padding: 0; background: none; border: 0; border-radius: var(--radius); }
+.fan-btn .fan-card { transition: translate .25s ease-out, box-shadow .25s; }
+.fan-label {
+  position: absolute;
+  left: 50%;
+  bottom: 4px;
+  z-index: 7;
+  padding: 6px 18px;
+  font: 700 17px/1.3 var(--serif);
+  white-space: nowrap;
+  color: var(--panel);
+  background: var(--gold);
+  border-radius: 99px;
+  box-shadow: 0 4px 16px rgba(29, 6, 58, .7);
+  opacity: 0;
+  translate: -50% 0;
+  transition: opacity .25s;
+  pointer-events: none;
+}
+/* Quạt xòe rộng thêm, viền sáng lên, hiện chữ "Thư viện". */
+.fan-btn:is(:active, :focus-visible) .fan-card { translate: calc(var(--i) * 4px) -6px; box-shadow: 0 0 0 2px var(--gold), 0 0 20px rgba(255, 217, 143, .55); }
+.fan-btn:is(:active, :focus-visible) .fan-label { opacity: 1; }
+@media (hover: hover) {
+  .fan-btn:hover .fan-card { translate: calc(var(--i) * 4px) -6px; box-shadow: 0 0 0 2px var(--gold), 0 0 20px rgba(255, 217, 143, .55); }
+  .fan-btn:hover .fan-label { opacity: 1; }
+}
+.fan-btn.hint .fan-label { animation: fan-label 3.6s .9s ease-in-out; }
+@keyframes fan-label { 12%, 85% { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  .fan-btn.hint .fan-card { animation: fan-wave .6s calc(.7s + (var(--i) + 2) * .11s) ease-in-out; }
+}
+@keyframes fan-wave { 50% { translate: 0 -10px; } }
+.lib-jump { position: sticky; top: calc(14px + var(--safe-top)); z-index: 2; display: flex; gap: 2px; padding: 4px; background: var(--panel); border: 1px solid var(--gold-dim); border-radius: 99px; }
+.lib-jump button { flex: 1 0 auto; min-height: 40px; padding: 0 8px; font-size: 14px; font-weight: 600; color: var(--gold); background: none; border: 0; border-radius: 99px; }
+@media (max-width: 380px) { .lib-jump button { padding: 0 4px; font-size: 12.5px; } }
+@media (max-width: 340px) { .lib-jump { gap: 0; } .lib-jump button { padding: 0 2px; font-size: 11px; } }
+.lib-suit { scroll-margin-top: calc(76px + var(--safe-top)); }
+.lib-suit h2 { margin: 8px 0 12px; font: 700 20px/1.2 var(--serif); color: var(--gold); }
+.lib-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 12px; }
+.lib-tile { width: 100%; padding: 0; text-align: center; font-size: 13px; line-height: 1.35; background: none; border: 0; }
+.lib-tile .card-img { width: 100%; margin-bottom: 7px; }
+.lib-count { font-size: 15px; font-weight: 600; color: var(--gold); font-variant-numeric: tabular-nums; }
+.lib-page { touch-action: pan-y pinch-zoom; }
+.lib-face { margin-bottom: 16px; }
+.lib-face .flip-hint { min-height: 44px; }
+.lib-face .card-img { transition: transform .4s ease-out; }
+.lib-text { display: grid; gap: 14px; }
+.lib-text .daily-reading { margin: 0; }
+.daily-reading .lib-clues-title { margin-top: 20px; }
+.lib-clues { margin: 0; }
+.lib-clues div { padding: 10px 0; border-top: 1px solid var(--line); }
+.lib-clues dt { font-size: 15px; font-weight: 600; line-height: 1.45; }
+.lib-clues dd { margin: 2px 0 0; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.lib-hook { margin: 6px 0 0; padding: 12px 14px; font: 700 17px/1.45 var(--serif); color: #24160b; background: #ecd49a; border-radius: var(--radius); }
+.lib-hook span { display: block; font: 600 13px/1.4 'Be Vietnam Pro', sans-serif; }
+.lib-turned { margin: 0 0 12px; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.lib-nav { position: sticky; bottom: calc(14px + var(--safe-bottom)); z-index: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.lib-nav .secondary { margin: 0; border-color: var(--gold-dim); box-shadow: 0 4px 16px rgba(29, 6, 58, .7); }
+
 .card-face:has(~ .tight) .story-intro { display: none; }
 .options.tight { gap: 6px; }
 .options.tight .option { min-height: 0; padding: 7px 12px; font-size: 14px; line-height: 1.35; }
@@ -516,7 +562,7 @@ h1, h2 { text-wrap: balance; }
 
 @media (prefers-reduced-motion: reduce) {
   .flash-back, .daily-face, .tile.mismatch { animation: none; }
-  .feedback, .progress-bar, .deck-card { transition: none; }
+  .feedback, .progress-bar, .deck-card, .lib-face .card-img, .fan-btn .fan-card { transition: none; }
 }
 
 /* ---------- iPad và màn hình rộng ---------- */
@@ -545,7 +591,6 @@ h1, h2 { text-wrap: balance; }
   .level-card { max-width: 116px; }
   .level-name { font-size: 17px; }
   .level-meta, .home-note { font-size: 15px; }
-  .mode-btn { font-size: 18px; min-height: 68px; }
   .mode-img { width: 54px; height: 54px; }
   .daily-btn { padding: 12px 18px 12px 14px; }
   .daily-thumb { width: 40px; }
@@ -626,6 +671,21 @@ h1, h2 { text-wrap: balance; }
   .daily-ask span, .daily-quote figcaption { font-size: 15px; }
   .daily-quote blockquote { font-size: 20px; }
   .daily-meaning { padding: 0 22px 22px; }
+
+  .fan-label { padding: 8px 24px; font-size: 22px; }
+  .lib-jump { top: calc(20px + var(--safe-top)); }
+  .lib-jump button { font-size: 17px; }
+  .lib-suit { scroll-margin-top: calc(84px + var(--safe-top)); }
+  .lib-suit h2 { font-size: 26px; }
+  .lib-grid { grid-template-columns: repeat(5, 1fr); gap: 22px 18px; }
+  .lib-tile { font-size: 15px; }
+  .lib-count { font-size: 18px; }
+  .lib-page { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 28px; align-items: start; }
+  .lib-face { position: sticky; top: calc(30px + var(--safe-top)); }
+  .lib-face .card-img { width: 100%; max-width: 300px; height: auto; }
+  .lib-clues dt, .lib-clues dd, .lib-turned { font-size: 17px; }
+  .lib-hook { font-size: 20px; }
+  .lib-hook span { font-size: 15px; }
 }
 
 /* iPad nằm ngang: hai cột. */
@@ -639,10 +699,10 @@ h1, h2 { text-wrap: balance; }
   .home-top { grid-column: 1 / -1; }
   #app:has(.levels) .fan { grid-column: 1; grid-row: 2 / span 2; align-self: center; width: 100%; height: min(290px, 24vw, calc(50 * var(--vh))); }
   #app:has(.levels) > .cat-talk { grid-column: 1; grid-row: 4; }
-  #app:has(.levels) > .levels-box { grid-column: 2; grid-row: 2; align-self: center; }
-  #app:has(.levels) > .daily-btn { grid-column: 2; grid-row: 3; }
-  #app:has(.levels) > .mode-btn { grid-column: 2; grid-row: 4; }
+  #app:has(.levels) > .levels-box { grid-column: 2; grid-row: 2 / span 2; align-self: center; }
+  #app:has(.levels) > .daily-btn { grid-column: 2; grid-row: 4; }
   .levels { gap: 10px; }
+  .lib-grid { grid-template-columns: repeat(7, 1fr); }
 
   /* Câu hỏi: lá bên trái, đáp án bên phải. Ghép chuyện giữ trên dưới vì lời giải phải thẳng cột với lá. */
   #app:has(> .card-face:not(.story-face) + .options) { display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: 18px 44px; }

@@ -36,12 +36,15 @@ const LEVEL_ART = {
   major: 'the-high-priestess', cups: 'ace-of-cups', wands: 'ace-of-wands',
   swords: 'ace-of-swords', pentacles: 'ace-of-pentacles',
 };
+const ALL = 'all'; // "Trọn bộ": trộn lá của mọi bộ đã mở, không phải một cấp trong SUIT_ORDER
+const ALL_ART = 'wheel-of-fortune';
 const COMBO_SUITS = ['major'];
 const MIX_MATCH = 2; // số vòng nối lá trong bài trộn
 const MIX_COMBO = 2; // số câu tổ hợp trong bài trộn (chỉ cấp có tổ hợp)
 const MIX_DIR = 2; // số câu xuôi / ngược trong bài trộn (ít nhất một câu chiều ngược)
 const REV_PER_LESSON = 3; // số câu hỏi lá ngược trong bài Chọn nghĩa, Chọn lá (10 câu)
 const MIX_STORY = 1; // số câu ghép chuyện trong bài trộn
+const LIBRARY_HINT_RATE = 0.25; // tỉ lệ Nyx nhắc chạm quạt bài để mở Thư viện
 const THEME_RATE = 0.5; // tỉ lệ câu ghép chuyện hỏi theo chủ đề (tình yêu, công việc), nếu lá có nghĩa chủ đề
 
 function currentMode() {
@@ -77,6 +80,12 @@ function isUnlocked(suit) {
   const i = SUIT_ORDER.indexOf(suit);
   return i === 0 || state.progress.completed.includes(SUIT_ORDER[i - 1]);
 }
+
+// Các lá thuộc những bộ đã mở; Trọn bộ hỏi trong số này, mở đủ 5 bộ thì là 78 lá.
+const unlockedCards = () => state.cards.filter((c) => isUnlocked(c.suit));
+
+// Trọn bộ chơi được khi đã mở từ 2 bộ.
+const isAllUnlocked = () => isUnlocked(SUIT_ORDER[1]);
 
 // Ảnh lá; thiếu ảnh thì tự ẩn, thẻ vẫn còn tên lá bằng chữ.
 function cardImg(card, size) {
@@ -119,17 +128,16 @@ function catLine(lines) {
   return el('p', { class: 'cat-line', text: lastLine });
 }
 
-// Màn chính: nhắc giữ chuỗi ngày trước, rồi nhắc lá cần ôn; không có gì để nhắc thì chào. Lời chào theo giờ chỉ nói khi mới mở app.
+// Màn chính: nhắc giữ chuỗi ngày trước, rồi thỉnh thoảng nhắc có Thư viện, rồi nhắc lá cần ôn; không có gì để nhắc thì chào. Lời chào theo giờ chỉ nói khi mới mở app.
 let greeted = false;
 function homeCat() {
   const p = state.progress;
-  const mode = currentMode();
   const streak = currentStreak(p);
   const studied = p.lastDay === dayKey();
-  const due = mode === 'combo' ? 0
-    : suitStats(state.cards.filter((c) => isUnlocked(c.suit)), mode === 'dir' ? p.srsRev : p.srs).due;
+  const { due } = suitStats(unlockedCards(), p.srs);
   const lines = t('cat');
   const [pose, choices] = streak && !studied ? ['nhac', lines.streak(streak)]
+    : Math.random() < LIBRARY_HINT_RATE ? ['nhac', lines.library]
     : due ? ['nhac', lines.due]
       : ['chao', studied ? lines.studied : lines.ready];
   const line = catLine(choices);
@@ -149,7 +157,6 @@ function showFeedback(good, pose, lines, extra = '') {
 
 const ICON = {
   lock: 'M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3',
-  down: 'M6 9l6 6 6-6',
   star: 'M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z',
 };
 function icon(name) {
@@ -165,14 +172,42 @@ function heartsView(n) {
       el('span', { class: i < n ? 'heart' : 'heart lost', 'aria-hidden': 'true', text: '♥' })));
 }
 
-// n lá khác `lead` trong pool, ngẫu nhiên, ý nghĩa ngắn không trùng nhau và không trùng lead.
+// Xáo các lá khác `lead`, xếp xen kẽ các bộ, bộ của lead sau cùng. Pool chỉ có một bộ thì chỉ là xáo.
+function variedMates(lead, pool) {
+  const seen = { [lead.suit]: 1 };
+  return shuffle(pool.filter((c) => c.id !== lead.id))
+    .map((card) => ({ card, turn: seen[card.suit] = (seen[card.suit] ?? 0) + 1 }))
+    .sort((a, b) => a.turn - b.turn).map((x) => x.card);
+}
+
+// n lá khác `lead` trong pool, ngẫu nhiên, nghĩa xuôi không trùng từ khóa nào với nhau và với lead.
 function distinctMates(lead, pool, n) {
-  const used = new Set([lead.meaning_short]);
-  return shuffle(pool.filter((c) => c.id !== lead.id)).filter((c) => {
-    if (used.has(c.meaning_short)) return false;
-    used.add(c.meaning_short);
-    return true;
-  }).slice(0, n);
+  const group = [lead];
+  for (const c of variedMates(lead, pool)) {
+    if (group.length <= n && !group.some((g) => sameWords(g, false, c, false))) group.push(c);
+  }
+  return group.slice(1);
+}
+
+// Các lá làm đáp án sai cho `card`. Trong một bộ: cả bộ.
+// Trọn bộ: lá cùng số ở bộ khác, vài lá cùng bộ và vài lá bất kỳ, để không đoán được nhờ khác bộ.
+function rivals(card, pool) {
+  const others = shuffle(pool.filter((c) => c !== card));
+  const mates = others.filter((c) => c.suit === card.suit);
+  if (mates.length === others.length) return pool;
+  const twins = others.filter((c) => c.suit !== card.suit && c.number === card.number);
+  const rest = others.filter((c) => c.suit !== card.suit && c.number !== card.number);
+  return [card, ...twins, ...mates.slice(0, 4), ...rest.slice(0, 2)];
+}
+
+// Chọn lá cho một bài theo lịch ôn. Trọn bộ: bộ nào cũng có mặt (khi đủ chỗ), phần còn lại theo lịch ôn chung.
+function pickLesson(pool, srs, count) {
+  const suits = SUIT_ORDER.filter((s) => pool.some((c) => c.suit === s));
+  if (suits.length < 2 || count < suits.length) return pickCards(pool, srs, count, shuffle);
+  const each = Math.max(1, Math.floor(count / (2 * suits.length)));
+  const sure = suits.flatMap((s) => pickCards(pool.filter((c) => c.suit === s), srs, each, shuffle));
+  const rest = pickCards(pool.filter((c) => !sure.includes(c)), srs, count - sure.length, shuffle);
+  return shuffle([...sure, ...rest]);
 }
 
 // Chọn `count` lá nằm ngược trong một nhóm lá, ưu tiên lá cần ôn chiều ngược.
@@ -212,8 +247,8 @@ function themeStoryQ(lead, pool) {
   if (!meanings[lead.id]) return null;
   const themed = pool.filter((c) => meanings[c.id]);
   const cards = [lead];
-  for (const c of shuffle(themed)) {
-    if (cards.length < 3 && !cards.some((x) => x === c || nearTheme(meanings[x.id], meanings[c.id]))) cards.push(c);
+  for (const c of variedMates(lead, themed)) {
+    if (cards.length < 3 && !cards.some((x) => nearTheme(meanings[x.id], meanings[c.id]))) cards.push(c);
   }
   if (cards.length < 3) return null;
   return makeThemeStoryQuestion(shuffle(cards), shuffle(t('themeSpreads')[theme])[0], theme, meanings, themed);
@@ -224,17 +259,12 @@ function themeStoryQ(lead, pool) {
 function renderHome() {
   const list = el('ol', { class: 'levels' });
   SUIT_ORDER.forEach((suit, i) => {
-    const comboMode = currentMode() === 'combo';
-    const noCombo = comboMode && !COMBO_SUITS.includes(suit);
-    const unlocked = isUnlocked(suit) && !noCombo;
+    const unlocked = isUnlocked(suit);
     const done = state.progress.completed.includes(suit);
     const pool = state.cards.filter((c) => c.suit === suit);
-    // Kiểu Xuôi / Ngược: đếm theo lịch ôn chiều ngược.
-    const { learned, due } = suitStats(pool, currentMode() === 'dir' ? state.progress.srsRev : state.progress.srs);
+    const { learned, due } = suitStats(pool, state.progress.srs);
     let meta;
-    if (noCombo) meta = t('noCombo');
-    else if (!unlocked) meta = t('metaLocked', pool.length);
-    else if (comboMode) meta = t('metaCombo', state.combos.length);
+    if (!unlocked) meta = t('metaLocked', pool.length);
     else if (learned === 0) meta = t('metaNew', pool.length);
     else meta = t('metaLearned', learned, pool.length, due);
     // Cấp đã mở: lá ngửa (lá đầu của bộ). Cấp khóa: lá úp.
@@ -242,17 +272,17 @@ function renderHome() {
       class: `level ${done ? 'done' : ''} ${unlocked ? '' : 'locked'}`,
       type: 'button',
       'aria-label': `${t('suit')[suit]}: ${meta}`,
+      'aria-haspopup': 'dialog',
     }, [
       el('span', { class: 'level-card' }, [
-        unlocked ? cardImg(pool.find((c) => c.id === LEVEL_ART[suit]), 'level-img') : icon(noCombo ? 'star' : 'lock'),
+        unlocked ? cardImg(pool.find((c) => c.id === LEVEL_ART[suit]), 'level-img') : icon('lock'),
         done && unlocked ? el('span', { class: 'level-done', text: '✓' }) : '',
       ]),
       el('span', { class: 'level-name', text: t('suit')[suit] }),
-      el('span', { class: 'level-meta', text: !unlocked ? t(noCombo ? 'shortNone' : 'shortLocked')
-        : comboMode ? t('shortCombo', state.combos.length)
-          : due ? t('shortDue', due) : t('shortLearned', learned, pool.length) }),
+      el('span', { class: 'level-meta', text: !unlocked ? t('shortLocked')
+        : due ? t('shortDue', due) : t('shortLearned', learned, pool.length) }),
     ]);
-    if (unlocked) btn.addEventListener('click', () => startLesson(suit));
+    if (unlocked) btn.addEventListener('click', () => openModes(suit));
     else btn.disabled = true;
     list.append(el('li', {}, btn));
   });
@@ -263,17 +293,29 @@ function renderHome() {
       el('h1', { class: 'title', text: 'Tarocat' }),
       el('span', { class: 'xp' }, [`${shortXp(state.progress.xp)} XP`, langSwitch()]),
     ]),
-    fanView(homeCards()),
+    libraryFan(),
     homeCat(),
     dailyButton(),
     el('section', { class: 'levels-box' }, [
       el('h2', { class: 'levels-title', text: t('chooseSuit') }),
       list,
-      // Đã mở hết các bộ thì khỏi nhắc cách mở.
-      SUIT_ORDER.every(isUnlocked) ? '' : el('p', { class: 'home-note', text: t('unlockNote') }),
+      // Mới có một bộ: nhắc cách mở. Từ hai bộ: người chơi đã biết cách mở, nhường chỗ cho Trọn bộ.
+      isAllUnlocked() ? allButton() : el('p', { class: 'home-note', text: t('unlockNote') }),
     ]),
-    modeButton(),
   );
+}
+
+// Nút Trọn bộ dưới 5 bộ bài, chỉ hiện khi đã mở từ 2 bộ.
+function allButton() {
+  const pool = unlockedCards();
+  const { learned, due } = suitStats(pool, state.progress.srs);
+  return el('button', { class: 'daily-btn all-btn', type: 'button', 'aria-haspopup': 'dialog', onclick: () => openModes(ALL) }, [
+    cardImg(state.cards.find((c) => c.id === ALL_ART), 'daily-thumb'),
+    el('span', {}, [
+      el('span', { class: 'daily-btn-title', text: t('allCards') }),
+      el('span', { class: 'daily-btn-sub', text: t('allMeta', pool.length, state.cards.length, learned, due) }),
+    ]),
+  ]);
 }
 
 // Từ 1 triệu XP thì viết gọn: 1,2M (bản Anh 1.2M). Làm tròn xuống để không ghi nhiều hơn số thật có.
@@ -301,36 +343,26 @@ function applyLang() {
 
 const modeImg = (m) => cardImg(state.cards.find((c) => c.id === MODE_ART[m]), 'mode-img');
 
-// Màn chính chỉ có một dòng ghi kiểu bài đang chọn; chạm thì mở bảng 8 kiểu.
-function modeButton() {
-  const current = currentMode();
-  return el('button', { class: 'mode-btn', type: 'button', 'aria-haspopup': 'dialog', onclick: openModes }, [
-    modeImg(current),
-    el('span', { class: 'mode-btn-text' }, [`${t('modeGroup')}: `, el('strong', { text: t('modeLabel')[current] })]),
-    icon('down'),
-  ]);
-}
-
-// Bảng chọn kiểu bài trượt lên từ cạnh dưới. Chọn xong thì tự đóng; lựa chọn được lưu lại cho lần sau.
-function openModes() {
-  const current = currentMode();
-  const sheet = el('dialog', { class: 'sheet', 'aria-label': t('modeGroup') }, [
+// Chạm một bộ bài thì bảng dạng bài tập của bộ đó trượt lên; chọn dạng nào là vào bài luôn.
+// Tổ hợp chỉ có ở Ẩn chính nên bộ khác không hiện dạng này. Dạng chọn lần trước được tô sáng.
+function openModes(suit) {
+  const modes = MODES.filter((m) => m !== 'combo' || COMBO_SUITS.includes(suit));
+  const last = modes.includes(currentMode()) ? currentMode() : modes[0];
+  const title = `${suit === ALL ? t('allCards') : t('suit')[suit]} · ${t('modeGroup')}`;
+  const sheet = el('dialog', { class: 'sheet', 'aria-label': title }, [
     el('header', { class: 'sheet-top' }, [
-      el('h2', { text: t('modeGroup') }),
+      el('h2', { text: title }),
       el('button', { class: 'close', type: 'button', 'aria-label': t('close'), text: '✕', onclick: () => sheet.close() }),
     ]),
-    el('div', { class: 'modes', role: 'radiogroup', 'aria-label': t('modeGroup') },
-      MODES.map((m) => el('button', {
-        class: m === current ? 'mode active' : 'mode',
+    el('div', { class: 'modes' },
+      modes.map((m) => el('button', {
+        class: m === last ? 'mode active' : 'mode',
         type: 'button',
-        role: 'radio',
-        'aria-checked': String(m === current),
         onclick: () => {
           state.progress.mode = m;
           saveProgress(state.progress);
           sheet.close();
-          renderHome();
-          app.querySelector('.mode-btn').focus({ preventScroll: true });
+          startLesson(suit);
         },
       }, [modeImg(m), el('span', {}, [
         el('span', { class: 'mode-name', text: t('modeLabel')[m] }),
@@ -486,10 +518,116 @@ function dailyReading(label, { quote, ...sides }, dir) {
   ]);
 }
 
+// ---------- Thư viện ----------
+// Xem tự do cả 78 lá, kể cả bộ đang khóa. Không tính XP, streak hay lịch ôn.
+// Phần đọc tranh ở data/pictures.json, nghĩa xuôi và ngược lấy từ cards.json.
+
+// Quạt 5 lá ở màn chính là nút mở Thư viện. Mới mở app thì quạt gợn nhẹ và hiện chữ "Thư viện" vài giây (điện thoại không có hover);
+// dùng chuột thì rê vào là quạt xòe ra và hiện chữ.
+function libraryFan() {
+  const fan = el('button', { class: greeted ? 'fan fan-btn' : 'fan fan-btn hint', type: 'button', 'aria-label': t('libraryOpen', state.cards.length), onclick: () => renderLibrary() });
+  fan.append(...fanView(homeCards()).children, el('span', { class: 'fan-label', text: t('library') }));
+  return fan;
+}
+
+// from: lá vừa xem, để quay lại đúng chỗ của lá đó.
+function renderLibrary(from = null) {
+  const sections = SUIT_ORDER.map((suit) => el('section', { class: 'lib-suit' }, [
+    el('h2', { text: t('suit')[suit] }),
+    el('ul', { class: 'lib-grid' }, state.cards.filter((c) => c.suit === suit).map((card) => {
+      const img = cardImg(card, 'lib-img');
+      img.alt = ''; // tên lá đã có ngay bên dưới
+      return el('li', {}, el('button', { class: 'lib-tile', type: 'button', 'data-id': card.id, onclick: () => renderLibraryCard(card) },
+        [img, el('span', { text: card.name_en })]));
+    })),
+  ]));
+  app.replaceChildren(
+    el('header', { class: 'top' }, [
+      el('button', { class: 'close', type: 'button', 'aria-label': t('backHome'), text: '✕', onclick: () => { scrollTo(0, 0); renderHome(); } }),
+      el('h1', { class: 'daily-title', text: t('libraryTitle') }),
+    ]),
+    el('p', { class: 'prompt', text: t('libraryHint') }),
+    el('nav', { class: 'lib-jump', 'aria-label': t('libraryJump') }, SUIT_ORDER.map((suit, i) =>
+      el('button', { type: 'button', text: t('suit')[suit], onclick: () => sections[i].scrollIntoView() }))),
+    ...sections,
+  );
+  scrollTo(0, 0);
+  const tile = from && app.querySelector(`[data-id="${from.id}"]`);
+  if (tile) {
+    tile.scrollIntoView({ block: 'center' });
+    tile.focus({ preventScroll: true });
+  }
+}
+
+function renderLibraryCard(card) {
+  const total = state.cards.length;
+  const index = state.cards.indexOf(card);
+  const pic = state.pictures[card.id];
+  const go = (step) => renderLibraryCard(state.cards[(index + step + total) % total]);
+
+  const img = cardImg(card, 'big');
+  const turn = el('button', { class: 'flip-hint', type: 'button', text: t('turnCard'), onclick: () => {
+    turn.textContent = t(img.classList.toggle('reversed') ? 'turnBack' : 'turnCard');
+  } });
+  const reversed = flashSide(t('reversed'), card, 'reversed');
+  reversed.querySelector('h2').after(el('p', { class: 'lib-turned', text: pic.reversed }));
+
+  const page = el('article', { class: 'lib-page' }, [
+    el('div', { class: 'card-face lib-face' }, [
+      img,
+      el('span', { class: 'suit', text: t('suit')[card.suit] }),
+      el('h1', { class: 'card-name', text: cardName(card) }),
+      turn,
+    ]),
+    el('div', { class: 'lib-text' }, [
+      el('section', { class: 'daily-reading' }, [
+        el('h2', { text: t('picStory') }),
+        el('p', { class: 'daily-text', text: pic.story }),
+        el('h2', { class: 'lib-clues-title', text: t('picClues') }),
+        el('dl', { class: 'lib-clues' }, pic.clues.map((c) => el('div', {}, [el('dt', { text: c.see }), el('dd', { text: c.mean })]))),
+        el('p', { class: 'lib-hook' }, [el('span', { text: t('picHook') }), pic.hook]),
+      ]),
+      el('div', { class: 'daily-meaning' }, flashSide(t('upright'), card, 'upright')),
+      el('div', { class: 'daily-meaning' }, reversed),
+    ]),
+  ]);
+  swipe(page, go);
+
+  app.replaceChildren(
+    el('header', { class: 'top' }, [
+      el('button', { class: 'close', type: 'button', 'aria-label': t('back'), text: '✕', onclick: () => renderLibrary(card) }),
+      el('span', { class: 'lib-count', text: t('libraryCount', index + 1, total) }),
+    ]),
+    page,
+    el('nav', { class: 'lib-nav' }, [
+      el('button', { class: 'secondary', type: 'button', text: `‹ ${t('prevCard')}`, onclick: () => go(-1) }),
+      el('button', { class: 'secondary', type: 'button', text: `${t('nextCard')} ›`, onclick: () => go(1) }),
+    ]),
+  );
+  scrollTo(0, 0);
+}
+
+// Vuốt ngang: sang trái là lá sau (+1), sang phải là lá trước (-1).
+// Bỏ qua vuốt từ mép màn hình (thao tác quay lại của iPhone), vuốt chéo và chạm nhiều ngón.
+function swipe(node, go) {
+  let start = null;
+  node.addEventListener('touchstart', (e) => {
+    const { clientX: x, clientY: y } = e.touches[0];
+    start = e.touches.length === 1 && x > 24 && x < innerWidth - 24 ? { x, y } : null;
+  }, { passive: true });
+  node.addEventListener('touchend', (e) => {
+    if (!start) return;
+    const dx = e.changedTouches[0].clientX - start.x;
+    const dy = e.changedTouches[0].clientY - start.y;
+    start = null;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) go(dx < 0 ? 1 : -1);
+  });
+}
+
 // ---------- Bài học ----------
 
 function startLesson(suit) {
-  const pool = state.cards.filter((c) => c.suit === suit);
+  const pool = suit === ALL ? unlockedCards() : state.cards.filter((c) => c.suit === suit);
   const mode = currentMode();
   let lesson;
   if (mode === 'mix') {
@@ -499,8 +637,12 @@ function startLesson(suit) {
       .map((item) => makeComboQuestion(item, state.combos));
   } else if (mode === 'dir') {
     const reversed = reversedQs(pool, QUESTIONS_PER_LESSON / 2);
-    lesson = shuffle([...reversed, ...pickCards(without(pool, reversed), state.progress.srs,
-      QUESTIONS_PER_LESSON - reversed.length, shuffle).map((c) => makeDirectionQuestion(c, false, pool))]);
+    lesson = shuffle([...reversed, ...pickLesson(without(pool, reversed), state.progress.srs,
+      QUESTIONS_PER_LESSON - reversed.length).map((c) => makeDirectionQuestion(c, false, rivals(c, pool)))]);
+  } else if (mode === 'match' && suit === ALL) {
+    // Mỗi vòng một lá theo lịch ôn, ghép với 3 lá khác bộ (khi đủ bộ), nghĩa không trùng nhau.
+    lesson = pickLesson(pool, state.progress.srs, MATCH_ROUNDS)
+      .map((lead) => matchQ(shuffle([lead, ...distinctMates(lead, pool, MATCH_SIZE - 1)])));
   } else if (mode === 'match') {
     // Lấy cả bộ theo thứ tự lịch ôn rồi đi vòng; 4 lá liên tiếp luôn khác nhau.
     const order = pickCards(pool, state.progress.srs, pool.length, shuffle);
@@ -508,17 +650,17 @@ function startLesson(suit) {
       Array.from({ length: MATCH_SIZE }, (_, i) => order[(r * MATCH_SIZE + i) % order.length])));
   } else if (mode === 'meaning' || mode === 'card') {
     const make = mode === 'meaning'
-      ? (card, rev) => makeQuestion(card, rev, pool)
-      : (card, rev) => makeReverseQuestion(card, pool, rev);
-    const reversed = pickCards(pool, state.progress.srsRev, REV_PER_LESSON, shuffle).map((c) => make(c, true));
-    lesson = shuffle([...reversed, ...pickCards(without(pool, reversed), state.progress.srs,
-      QUESTIONS_PER_LESSON - reversed.length, shuffle).map((c) => make(c, false))]);
+      ? (card, rev) => makeQuestion(card, rev, rivals(card, pool))
+      : (card, rev) => makeReverseQuestion(card, rivals(card, pool), rev);
+    const reversed = pickLesson(pool, state.progress.srsRev, REV_PER_LESSON).map((c) => make(c, true));
+    lesson = shuffle([...reversed, ...pickLesson(without(pool, reversed), state.progress.srs,
+      QUESTIONS_PER_LESSON - reversed.length).map((c) => make(c, false))]);
   } else {
     const make = {
       story: (card) => storyQ(card, pool),
       flash: (card) => ({ type: 'flash', card }),
     }[mode];
-    lesson = pickCards(pool, state.progress.srs, QUESTIONS_PER_LESSON, shuffle).map(make);
+    lesson = pickLesson(pool, state.progress.srs, QUESTIONS_PER_LESSON).map(make);
   }
   Object.assign(state, {
     suit,
@@ -533,8 +675,8 @@ function startLesson(suit) {
 }
 
 // Câu chiều ngược, lá lấy theo lịch ôn riêng của chiều ngược.
-const reversedQs = (pool, count) => pickCards(pool, state.progress.srsRev, count, shuffle)
-  .map((c) => makeDirectionQuestion(c, true, pool));
+const reversedQs = (pool, count) => pickLesson(pool, state.progress.srsRev, count)
+  .map((c) => makeDirectionQuestion(c, true, rivals(c, pool)));
 const without = (pool, questions) => pool.filter((c) => !questions.some((q) => q.card === c));
 
 // Bài trộn: câu đầu luôn là "Chọn nghĩa" (dễ vào bài), sau đó xen kẽ ngẫu nhiên
@@ -544,16 +686,18 @@ function makeMixLesson(suit, pool) {
   const combos = COMBO_SUITS.includes(suit) ? shuffle(state.combos).slice(0, MIX_COMBO) : [];
   const reversed = reversedQs(pool, 1 + Math.floor(Math.random() * MIX_DIR));
   const nCards = QUESTIONS_PER_LESSON - combos.length - reversed.length;
-  const cards = pickCards(without(pool, reversed), state.progress.srs, nCards, shuffle);
-  const single = (card) => (Math.random() < 0.5 ? makeQuestion(card) : makeReverseQuestion(card, pool));
+  const cards = pickLesson(without(pool, reversed), state.progress.srs, nCards);
+  const single = (card) => (Math.random() < 0.5 ? makeQuestion(card, false, rivals(card, pool))
+    : makeReverseQuestion(card, rivals(card, pool)));
   const leads = cards.slice();
   const matches = leads.splice(0, MIX_MATCH)
     .map((lead) => matchQ([lead, ...distinctMates(lead, pool, MATCH_SIZE - 1)]));
   const stories = leads.splice(0, MIX_STORY).map((lead) => storyQ(lead, pool));
   const dirs = [...reversed, ...leads.splice(0, MIX_DIR - reversed.length)
-    .map((c) => makeDirectionQuestion(c, false, pool))];
+    .map((c) => makeDirectionQuestion(c, false, rivals(c, pool)))];
   const singles = leads.map(single);
-  const first = makeQuestion(singles.shift().card);
+  const lead = singles.shift().card;
+  const first = makeQuestion(lead, false, rivals(lead, pool));
   const rest = [...singles, ...dirs, ...matches, ...stories,
     ...combos.map((item) => makeComboQuestion(item, state.combos))];
   const big = (q) => q.type === 'match' || q.type === 'combo' || q.type === 'story';
@@ -955,7 +1099,8 @@ function lessonCards() {
 function finishLesson() {
   const p = state.progress;
   const isFlash = state.mode === 'flash';
-  const unlocks = !isFlash && state.mode !== 'combo';
+  // Trọn bộ không phải một cấp nên cũng không mở cấp.
+  const unlocks = !isFlash && state.mode !== 'combo' && state.suit !== ALL;
   state.xpGained += XP_LESSON_BONUS;
   p.xp += state.xpGained;
   // Lật thẻ là tự đánh giá nên không mở cấp mới.
