@@ -542,32 +542,43 @@ h1, h2 { text-wrap: balance; }
 .fan-label {
   position: absolute;
   left: 50%;
-  bottom: 4px;
+  bottom: -12px;
   z-index: 7;
-  padding: 6px 18px;
-  font: 700 17px/1.3 var(--serif);
+  padding: 4px 14px;
+  font: 700 14px/1.3 var(--serif);
   white-space: nowrap;
-  color: var(--panel);
-  background: var(--gold);
+  color: var(--gold);
+  background: var(--panel);
+  border: 1px solid var(--gold-dim);
   border-radius: 99px;
-  box-shadow: 0 4px 16px rgba(29, 6, 58, .7);
-  opacity: 0;
+  box-shadow: 0 4px 12px rgba(29, 6, 58, .6);
   translate: -50% 0;
-  transition: opacity .25s;
+  transition: color .25s, background .25s;
   pointer-events: none;
 }
-/* Quạt xòe rộng thêm, viền sáng lên, hiện chữ "Thư viện". */
-.fan-btn:is(:active, :focus-visible) .fan-card { translate: calc(var(--i) * 4px) -6px; box-shadow: 0 0 0 2px var(--gold), 0 0 20px rgba(255, 217, 143, .55); }
-.fan-btn:is(:active, :focus-visible) .fan-label { opacity: 1; }
+/* Vệt sáng: một lớp trùng khít với từng lá, dải sáng chéo chạy ngang bên trong. */
+.fan-btn .fan-shine { aspect-ratio: 300 / 518; overflow: hidden; border-radius: 8px; box-shadow: none; pointer-events: none; }
+.fan-shine::before { content: ''; position: absolute; inset: -10% 0; background: linear-gradient(105deg, transparent 25%, rgba(255, 236, 190, .3) 42%, rgba(255, 250, 235, .75) 50%, rgba(255, 236, 190, .3) 58%, transparent 75%); transform: translateX(-110%); }
+/* Chạm hoặc rê chuột: quạt xòe rộng thêm, viền sáng lên, nhãn đổi sang nền vàng. */
+.fan-btn:is(:active, :focus-visible) .fan-card { translate: calc(var(--i) * 4px) -6px; }
+.fan-btn:is(:active, :focus-visible) img.fan-card { box-shadow: 0 0 0 2px var(--gold), 0 0 20px rgba(255, 217, 143, .55); }
+.fan-btn:is(:active, :focus-visible) .fan-label { color: var(--panel); background: var(--gold); }
 @media (hover: hover) {
-  .fan-btn:hover .fan-card { translate: calc(var(--i) * 4px) -6px; box-shadow: 0 0 0 2px var(--gold), 0 0 20px rgba(255, 217, 143, .55); }
-  .fan-btn:hover .fan-label { opacity: 1; }
+  .fan-btn:hover .fan-card { translate: calc(var(--i) * 4px) -6px; }
+  .fan-btn:hover img.fan-card { box-shadow: 0 0 0 2px var(--gold), 0 0 20px rgba(255, 217, 143, .55); }
+  .fan-btn:hover .fan-label { color: var(--panel); background: var(--gold); }
 }
-.fan-btn.hint .fan-label { animation: fan-label 3.6s .9s ease-in-out; }
-@keyframes fan-label { 12%, 85% { opacity: 1; } }
 @media (prefers-reduced-motion: no-preference) {
-  .fan-btn.hint .fan-card { animation: fan-wave .6s calc(.7s + (var(--i) + 2) * .11s) ease-in-out; }
+  .fan-btn .fan-card { --wait: calc((var(--i) + 2) * .16s); animation: fan-float 4.2s var(--wait) ease-in-out infinite; }
+  .fan-shine::before { animation: fan-shine 6s calc(1s + var(--wait)) linear infinite; }
+  .fan-btn.hint .fan-card { animation: fan-float 4.2s var(--wait) ease-in-out infinite, fan-wave .6s calc(.7s + (var(--i) + 2) * .11s) ease-in-out; }
+  .fan-btn:is(:active, :focus-visible) .fan-card { animation: none; }
+  /* Lời nhắn của Nyx đang mở: quạt đứng yên. */
+  .fan-btn:has(~ .nyx-pop) .fan-card, .fan-btn:has(~ .nyx-pop) .fan-shine::before { animation-play-state: paused; }
 }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .fan-btn:hover .fan-card { animation: none; } }
+@keyframes fan-float { 50% { translate: 0 -5px; } }
+@keyframes fan-shine { 0% { transform: translateX(-110%); } 16%, 100% { transform: translateX(110%); } }
 @keyframes fan-wave { 50% { translate: 0 -10px; } }
 .lib-jump { position: sticky; top: calc(14px + var(--safe-top)); z-index: 2; display: flex; gap: 2px; padding: 4px; background: var(--panel); border: 1px solid var(--gold-dim); border-radius: 99px; }
 .lib-jump button { flex: 1 0 auto; min-height: 40px; padding: 0 8px; font-size: 14px; font-weight: 600; color: var(--gold); background: none; border: 0; border-radius: 99px; }
@@ -722,7 +733,7 @@ h1, h2 { text-wrap: balance; }
   .daily-quote blockquote { font-size: 20px; }
   .daily-meaning { padding: 0 22px 22px; }
 
-  .fan-label { padding: 8px 24px; font-size: 22px; }
+  .fan-label { padding: 6px 20px; font-size: 18px; }
   .lib-jump { top: calc(20px + var(--safe-top)); }
   .lib-jump button { font-size: 17px; }
   .lib-suit { scroll-margin-top: calc(84px + var(--safe-top)); }

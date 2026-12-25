@@ -595,11 +595,14 @@ function dailyReading(label, { quote, ...sides }, dir) {
 // Xem tự do cả 78 lá, kể cả bộ đang khóa. Không tính XP, streak hay lịch ôn.
 // Phần đọc tranh ở data/pictures.json, nghĩa xuôi và ngược lấy từ cards.json.
 
-// Quạt 5 lá ở màn chính là nút mở Thư viện. Mới mở app, sau khi lời nhắn của Nyx đóng (nyxPopup), thì quạt gợn nhẹ và hiện chữ "Thư viện" vài giây (điện thoại không có hover);
-// dùng chuột thì rê vào là quạt xòe ra và hiện chữ.
+// Quạt 5 lá ở màn chính là nút mở Thư viện. Mới mở app, sau khi lời nhắn của Nyx đóng (nyxPopup), thì quạt gợn một lượt.
+// Để người chơi biết quạt bấm được: các lá đung đưa nhẹ, thỉnh thoảng một vệt sáng lướt qua (fan-shine), và nhãn "Thư viện" luôn hiện dưới quạt.
 function libraryFan() {
   const fan = el('button', { class: 'fan fan-btn', type: 'button', 'aria-label': t('libraryOpen', state.cards.length), onclick: () => renderLibrary() });
-  fan.append(...fanView(homeCards()).children, el('span', { class: 'fan-label', text: t('library') }));
+  for (const img of [...fanView(homeCards()).children]) {
+    fan.append(img, el('span', { class: 'fan-card fan-shine', style: img.getAttribute('style') }));
+  }
+  fan.append(el('span', { class: 'fan-label', text: `${t('library')} ›` }));
   return fan;
 }
 
