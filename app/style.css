@@ -404,16 +404,6 @@ h1, h2 { text-wrap: balance; }
 /* ---------- Lá bài hôm nay ---------- */
 .card-img.reversed { transform: rotate(180deg); }
 .rev-tag { display: block; font-size: 12px; font-weight: 600; line-height: 1.3; color: var(--gold); }
-.card-back {
-  display: grid;
-  place-items: center;
-  padding: 0;
-  aspect-ratio: 300 / 518;
-  border: 0;
-  border-radius: 8px;
-  background: var(--deep);
-  box-shadow: inset 0 0 0 4px var(--deep), inset 0 0 0 5px var(--gold-dim), 0 0 0 1.5px var(--gold-dim), 0 6px 12px rgba(29, 6, 58, .6);
-}
 .daily-btn {
   display: flex;
   align-items: center;
@@ -445,25 +435,47 @@ h1, h2 { text-wrap: balance; }
 }
 /* Lá bài lớn, nghiêng nhẹ, phần dưới khuất sau mép khung. */
 .today-card { position: absolute; left: 18px; top: 13px; width: var(--card); rotate: -6deg; }
-.today-card .icon { width: 32px; height: 32px; margin-top: -30px; }
-.today-card.card-back { background: #5f2f9c; box-shadow: inset 0 0 0 4px #5f2f9c, inset 0 0 0 5px var(--gold-dim), 0 0 0 1.5px var(--gold-dim), 0 8px 18px rgba(29, 6, 58, .7); }
+.today-back { height: auto; border-radius: 6px; box-shadow: 0 8px 18px rgba(29, 6, 58, .7); }
 .today-text { position: relative; }
-.today .daily-btn-sub { text-wrap: balance; }
+.today .daily-btn-sub { margin-top: 3px; white-space: nowrap; }
 .today-name { display: block; margin-top: 3px; font-size: 14px; font-weight: 600; line-height: 1.4; }
 .today-name span { font-size: 13px; font-weight: 400; white-space: nowrap; color: var(--muted); }
 .today .night { position: absolute; right: 20px; top: 13px; width: 28px; height: 28px; color: var(--gold-dim); }
 .today .night svg { stroke-width: 1.3; }
 @media (max-width: 392px) { .today-name { font-size: 13px; } .today-name span { font-size: 12px; } }
 @media (max-width: 370px) { .today { --card: 58px; } .today-name { font-size: 12.5px; } }
+@media (max-width: 370px) { .today .daily-btn-sub { font-size: 12.5px; } }
+@media (max-width: 340px) { .today .daily-btn-sub { font-size: 11px; } }
 @media (max-height: 720px) { .today { min-height: 78px; padding-block: 8px; } }
-/* Nyx bám trên mép khung: 38 trong 336 phần chiều cao hình (hai chân trước) thò xuống dưới mép. Lời nhắn nổi trên quạt bài, không chiếm chỗ. */
-.today-box { --nyx: 98px; position: relative; z-index: 6; }
+/* Nyx bám trên mép khung: 38 trong 336 phần chiều cao hình (hai chân trước) thò xuống dưới mép. */
+/* Lề trên và góc phải chừa đủ chỗ cho Nyx, để Nyx không che 5 lá bài phía trên. */
+.today-box { --nyx: 66px; position: relative; z-index: 6; margin-top: 36px; }
 .today-box .today { width: 100%; }
-.nyx { position: absolute; right: 30px; bottom: 100%; width: var(--nyx); height: calc(var(--nyx) * 336 / 316); margin-bottom: calc(var(--nyx) * -38 / 316); padding: 0; background: none; border: 0; border-radius: 40px; }
+.nyx { position: absolute; right: 0; bottom: 100%; width: var(--nyx); height: calc(var(--nyx) * 336 / 316); margin-bottom: calc(var(--nyx) * -38 / 316); padding: 0; background: none; border: 0; border-radius: 40px; }
 .nyx img { display: block; width: 100%; height: 100%; filter: drop-shadow(0 3px 6px rgba(29, 6, 58, .6)); }
-.nyx-say { position: absolute; right: calc(30px + var(--nyx) + 6px); bottom: calc(100% + 14px); width: max-content; max-width: calc(100% - 30px - var(--nyx) - 6px); box-shadow: 0 6px 20px rgba(29, 6, 58, .75); opacity: 0; visibility: hidden; transition: opacity .35s, visibility .35s; }
-.nyx-say.show { opacity: 1; visibility: visible; }
-.nyx-say::before { left: auto; right: -9px; border: 6px solid transparent; border-left: 10px solid #ecd49a; border-right: 0; }
+@media (max-height: 720px) { .today-box { --nyx: 60px; margin-top: 28px; } }
+/* Lời nhắn của Nyx: phủ mờ cả màn hình, Nyx to bám trên mép khung lời nhắn. */
+.nyx-pop { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; overflow: hidden; color: var(--text); background: none; border: 0; outline: 0; }
+.nyx-pop::backdrop { background: none; }
+.nyx-pop[open] { display: grid; place-items: center; }
+.nyx-pop::before { content: ''; position: absolute; inset: 0; background: rgba(24, 5, 50, .74); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.nyx-stage { --big: 172px; position: relative; width: min(100% - 56px, 340px); padding-top: calc(var(--big) * 298 / 316); }
+.nyx-big { position: absolute; left: calc(50% - var(--big) / 2); top: 0; width: var(--big); height: auto; transform-origin: 0 0; filter: drop-shadow(0 6px 14px rgba(20, 4, 42, .6)); }
+.nyx-card { position: relative; padding: 50px 30px 20px; text-align: center; background: radial-gradient(130% 90% at 50% 0, #7a45ba, #4a1f80 55%, var(--panel)); border: 1.5px solid var(--gold); border-radius: 30px; box-shadow: 0 0 0 5px rgba(43, 13, 85, .9), 0 0 0 6px rgba(217, 171, 90, .6), 0 18px 50px rgba(20, 4, 42, .7), 0 0 60px rgba(255, 217, 143, .16); }
+/* Đường viền mảnh bên trong và ngôi sao bốn cánh cài giữa mép dưới. */
+.nyx-card::before { content: ''; position: absolute; inset: 7px; border: 1px solid rgba(255, 217, 143, .35); border-radius: 22px; pointer-events: none; }
+.nyx-card::after { content: ''; position: absolute; left: calc(50% - 13px); bottom: -14px; width: 26px; height: 26px; background: var(--gold); clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%); }
+.nyx-hello { margin: 0 0 8px; font: 700 21px/1.3 var(--serif); color: var(--gold); text-wrap: balance; }
+.nyx-card .cat-line { font-size: 17px; line-height: 1.5; text-wrap: balance; }
+.nyx-close { min-height: 44px; margin-top: 6px; padding: 0 16px; font-size: 13px; color: var(--muted); background: none; border: 0; border-radius: 99px; }
+.nyx-pop.closing::before, .nyx-pop.closing .nyx-card { opacity: 0; transition: opacity .35s; }
+@media (prefers-reduced-motion: no-preference) {
+  .nyx-pop[open]::before { animation: nyx-dim .3s ease-out; }
+  .nyx-pop[open] .nyx-card { animation: nyx-card .4s ease-out; }
+}
+@keyframes nyx-dim { from { opacity: 0; } }
+@keyframes nyx-card { from { opacity: 0; transform: translateY(24px) scale(.94); } }
+@media (max-height: 600px) { .nyx-stage { --big: 140px; } }
 /* Trọn bộ: khung bo tròn, nền trong, không viền đậm, để nhẹ hơn khung Lá bài hôm nay. Chữ thẳng cột với khung đó. */
 .all-btn { --art: 66px; --mini: 25px; width: 100%; min-height: 68px; gap: 15px; padding: 8px 20px 8px 15px; background: linear-gradient(100deg, rgba(43, 13, 85, .9), rgba(84, 38, 140, .75)); border: 1px solid rgba(217, 171, 90, .55); border-radius: 34px; }
 .all-fan { position: relative; flex: none; width: var(--art); height: calc(var(--mini) * 1.9); }
@@ -626,7 +638,10 @@ h1, h2 { text-wrap: balance; }
   .daily-btn { padding: 12px 18px 12px 14px; }
   .daily-thumb { width: 40px; }
   .today { --card: 88px; min-height: 116px; padding: 16px 24px 16px calc(var(--card) + 46px); }
-  .today-box { --nyx: 118px; }
+  .today-box { --nyx: 90px; margin-top: 20px; }
+  .nyx-stage { --big: 220px; width: 420px; }
+  .nyx-hello { font-size: 26px; }
+  .nyx-card .cat-line { font-size: 20px; }
   .all-btn { --art: 88px; --mini: 33px; min-height: 88px; gap: 24px; padding: 10px 28px 10px 22px; border-radius: 44px; }
   .today-card { left: 24px; top: 16px; }
   .today-name { font-size: 18px; }
@@ -734,7 +749,7 @@ h1, h2 { text-wrap: balance; }
   .home-top { grid-column: 1 / -1; }
   #app:has(.levels) .fan { grid-column: 1; grid-row: 3; width: 100%; height: min(290px, 24vw, calc(50 * var(--vh))); }
   #app:has(.levels) > .levels-box { grid-column: 2; grid-row: 2 / -1; align-self: center; }
-  #app:has(.levels) > .today-box { grid-column: 1; grid-row: 4; }
+  #app:has(.levels) > .today-box { grid-column: 1; grid-row: 4; margin-top: 40px; }
   .levels { gap: 10px; }
   .lib-grid { grid-template-columns: repeat(7, 1fr); }
 

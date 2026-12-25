@@ -44,7 +44,8 @@ const MIX_COMBO = 2; // số câu tổ hợp trong bài trộn (chỉ cấp có 
 const MIX_DIR = 2; // số câu xuôi / ngược trong bài trộn (ít nhất một câu chiều ngược)
 const REV_PER_LESSON = 3; // số câu hỏi lá ngược trong bài Chọn nghĩa, Chọn lá (10 câu)
 const MIX_STORY = 1; // số câu ghép chuyện trong bài trộn
-const NYX_TALK_MS = 6500; // lời nhắn của Nyx ở màn chính hiện bao lâu rồi tự ẩn
+const NYX_TALK_MS = 6500; // lời nhắn của Nyx ở màn chính hiện bao lâu rồi tự đóng
+const NYX_FLY_MS = 450; // Nyx bay giữa lời nhắn và mép khung Lá bài hôm nay
 const LIBRARY_HINT_RATE = 0.25; // tỉ lệ Nyx nhắc chạm quạt bài để mở Thư viện
 const THEME_RATE = 0.5; // tỉ lệ câu ghép chuyện hỏi theo chủ đề (tình yêu, công việc), nếu lá có nghĩa chủ đề
 
@@ -130,8 +131,9 @@ function catLine(lines) {
   return el('p', { class: 'cat-line', text: lastLine });
 }
 
-// Màn chính: Nyx bám trên mép khung Lá bài hôm nay. Lời nhắn nổi trên quạt bài rồi tự ẩn, không chiếm chỗ riêng;
-// chạm lời nhắn thì ẩn ngay, chạm Nyx thì nghe câu khác. Nyx tự nói khi mới mở app, khi sang ngày mới và sau bài học đầu tiên trong ngày.
+// Màn chính: Nyx bám trên mép khung Lá bài hôm nay. Lúc nói, màn chính mờ đi, Nyx hiện to giữa màn hình trên khung lời nhắn;
+// chạm chỗ nào cũng đóng, không chạm thì tự đóng, rồi Nyx bay về mép khung. Chạm Nyx thì nghe câu khác.
+// Nyx tự nói khi mới mở app, khi sang ngày mới và sau bài học đầu tiên trong ngày.
 let greeted = false;
 let lastTalk = '';
 function homeCat() {
@@ -140,25 +142,8 @@ function homeCat() {
   const studied = p.lastDay === dayKey();
   const { due } = suitStats(unlockedCards(), p.srs);
   const lines = t('cat');
-  const img = el('img', { src: 'images/meo/bam.svg', alt: '', width: 316, height: 336 });
-  const say = el('div', { class: 'cat-say nyx-say', role: 'status' });
-  let timer;
-  const hide = () => {
-    clearTimeout(timer);
-    say.classList.remove('show');
-    img.src = 'images/meo/bam.svg';
-    // Lời nhắn đầu tiên ẩn rồi thì quạt bài mới gợi ý Thư viện, để hai thứ không đè nhau.
-    if (!greeted) document.querySelector('.fan-btn')?.classList.add('hint');
-    greeted = true;
-  };
-  const speak = (line) => {
-    clearTimeout(timer);
-    say.replaceChildren(line);
-    say.classList.add('show');
-    img.src = 'images/meo/bam-noi.svg';
-    timer = setTimeout(hide, NYX_TALK_MS);
-  };
-  say.addEventListener('click', hide);
+  const perch = el('button', { class: 'nyx', type: 'button', 'aria-label': t('nyxTalk'), onclick: () => nyxPopup(perch, '', catLine(all), true) },
+    el('img', { src: 'images/meo/bam.svg', alt: '', width: 316, height: 336 }));
 
   const now = `${dayKey()} ${studied}`;
   if (now !== lastTalk) {
@@ -168,14 +153,61 @@ function homeCat() {
       : Math.random() < LIBRARY_HINT_RATE ? lines.library
         : due ? lines.due
           : studied ? lines.studied : lines.ready);
-    if (!greeted) line.prepend(`${shuffle(lines.hello(new Date().getHours()))[0]} `);
-    speak(line);
+    const hello = greeted ? '' : shuffle(lines.hello(new Date().getHours()))[0];
+    // Chờ màn chính gắn xong vào trang mới mở được bảng.
+    queueMicrotask(() => { if (perch.isConnected) nyxPopup(perch, hello, line); });
   }
   const all = [...lines.library, ...(due ? lines.due : []), ...(studied ? lines.studied : lines.ready), ...(streak && !studied ? lines.streak(streak) : [])];
-  return [
-    el('button', { class: 'nyx', type: 'button', 'aria-label': t('nyxTalk'), onclick: () => speak(catLine(all)) }, img),
-    say,
-  ];
+  return perch;
+}
+
+// perch: Nyx trên mép khung, là chỗ Nyx bay về. fly: bay lên từ đó (khi người chơi chạm Nyx).
+function nyxPopup(perch, hello, line, fly = false) {
+  const cat = el('img', { class: 'nyx-big', src: 'images/meo/bam-noi.svg', alt: '', width: 316, height: 336 });
+  const pop = el('dialog', { class: 'nyx-pop', 'aria-label': `Nyx: ${hello} ${line.textContent}`, tabindex: '-1' }, [
+    el('div', { class: 'nyx-stage' }, [
+      el('div', { class: 'nyx-card' }, [
+        hello ? el('p', { class: 'nyx-hello', text: hello }) : '',
+        line,
+        el('button', { class: 'nyx-close', type: 'button', text: t('nyxClose') }),
+      ]),
+      cat,
+    ]),
+  ]);
+  // Biến đổi đưa Nyx to về đúng chỗ và cỡ của Nyx nhỏ.
+  const toPerch = () => {
+    const from = cat.getBoundingClientRect();
+    const to = perch.getBoundingClientRect();
+    return `translate(${to.left - from.left}px, ${to.top - from.top}px) scale(${to.width / from.width})`;
+  };
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let closing = false;
+  const close = () => {
+    if (closing) return;
+    closing = true;
+    clearTimeout(timer);
+    pop.classList.add('closing');
+    if (!still) cat.animate({ transform: ['none', toPerch()] }, { duration: NYX_FLY_MS, easing: 'cubic-bezier(.5, 0, .2, 1)', fill: 'forwards' });
+    setTimeout(() => {
+      perch.style.visibility = '';
+      pop.close();
+      pop.remove();
+      // Lời nhắn đầu tiên đóng rồi thì quạt bài mới gợi ý Thư viện.
+      if (!greeted) document.querySelector('.fan-btn')?.classList.add('hint');
+      greeted = true;
+    }, still ? 0 : NYX_FLY_MS);
+  };
+  const timer = setTimeout(close, NYX_TALK_MS);
+  pop.addEventListener('click', close);
+  pop.addEventListener('cancel', (event) => { event.preventDefault(); close(); });
+  app.append(pop);
+  pop.showModal();
+  pop.focus(); // nút đóng không bị viền sáng khi vừa mở
+  perch.style.visibility = 'hidden';
+  if (still) return;
+  cat.animate(fly ? { transform: [toPerch(), 'none'] }
+    : { transform: ['translateY(40px) scale(.7)', 'translateY(-6px) scale(1.04)', 'none'], opacity: [0, 1, 1] },
+  { duration: NYX_FLY_MS, easing: 'ease-out' });
 }
 
 // Bảng phản hồi dưới màn hình. Chừa đúng chiều cao của bảng để kéo lên vẫn thấy hết câu hỏi.
@@ -327,7 +359,7 @@ function renderHome() {
       el('span', { class: 'xp' }, [`${shortXp(state.progress.xp)} XP`, langSwitch()]),
     ]),
     libraryFan(),
-    el('div', { class: 'today-box' }, [dailyButton(), ...homeCat()]),
+    el('div', { class: 'today-box' }, [dailyButton(), homeCat()]),
     el('section', { class: 'levels-box' }, [
       el('h2', { class: 'levels-title', text: t('chooseSuit') }),
       list,
@@ -444,7 +476,7 @@ function dailyImg({ card, reversed }, size) {
 function dailyButton() {
   const draw = todaysDraw();
   return el('button', { class: 'daily-btn today', type: 'button', onclick: () => renderDaily() }, [
-    draw ? dailyImg(draw, 'today-card') : el('span', { class: 'card-back today-card' }, icon('star')),
+    draw ? dailyImg(draw, 'today-card') : el('img', { class: 'today-card today-back', src: 'images/bg/lung-bai.svg', alt: '', width: 300, height: 520 }),
     el('span', { class: 'today-text' }, [
       el('span', { class: 'daily-btn-title', text: t('daily') }),
       draw ? el('span', { class: 'today-name' }, [draw.card.name_en, el('span', { text: ` · ${dirLabel(draw.reversed)}` })])
@@ -563,7 +595,7 @@ function dailyReading(label, { quote, ...sides }, dir) {
 // Xem tự do cả 78 lá, kể cả bộ đang khóa. Không tính XP, streak hay lịch ôn.
 // Phần đọc tranh ở data/pictures.json, nghĩa xuôi và ngược lấy từ cards.json.
 
-// Quạt 5 lá ở màn chính là nút mở Thư viện. Mới mở app, sau khi lời nhắn của Nyx ẩn (homeCat), thì quạt gợn nhẹ và hiện chữ "Thư viện" vài giây (điện thoại không có hover);
+// Quạt 5 lá ở màn chính là nút mở Thư viện. Mới mở app, sau khi lời nhắn của Nyx đóng (nyxPopup), thì quạt gợn nhẹ và hiện chữ "Thư viện" vài giây (điện thoại không có hover);
 // dùng chuột thì rê vào là quạt xòe ra và hiện chữ.
 function libraryFan() {
   const fan = el('button', { class: 'fan fan-btn', type: 'button', 'aria-label': t('libraryOpen', state.cards.length), onclick: () => renderLibrary() });

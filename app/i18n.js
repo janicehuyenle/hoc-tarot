@@ -47,6 +47,7 @@ const STR = {
     modeGroup: 'Dạng bài tập',
     close: 'Đóng',
     nyxTalk: 'Nghe Nyx nói',
+    nyxClose: 'Chạm để đóng',
     // Lời của mèo Nyx (nữ thần Đêm): chỉ chào, khen, động viên, nhắc học; không nói thêm nghĩa lá bài.
     cat: {
       // Mỗi lần mở app chọn một câu chào, nối với một câu ở ready, due, streak hoặc studied.
@@ -69,7 +70,7 @@ const STR = {
     reversed: 'Chiều ngược',
     revTag: 'Ngược',
     daily: 'Lá bài hôm nay',
-    dailySub: 'Bốc một lá, xem năng lượng của ngày',
+    dailySub: 'Bốc lá xem năng lượng của ngày',
     backHome: 'Về màn chính',
     deckLabel: (k) => `Bộ bài ${k} lá úp, chạm để rút một lá`,
     deckHint: 'Chạm vào một lá bất kỳ',
@@ -198,6 +199,7 @@ const STR = {
     modeGroup: 'Exercise type',
     close: 'Close',
     nyxTalk: 'Hear from Nyx',
+    nyxClose: 'Tap to close',
     cat: {
       hello: (h) => h < 12 ? ['Meow! Good morning!', 'You’re up! Nyx is so happy!', 'Morning! Time for a big stretch!']
         : h < 18 ? ['Meow! Good afternoon!', 'There you are! Nyx missed you!']
