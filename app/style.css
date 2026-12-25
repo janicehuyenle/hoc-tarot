@@ -14,7 +14,9 @@
   --radius: 14px;
   /* --vh: 1% chiều cao thật sự nhìn thấy, đã trừ tai thỏ, vạch Home và thanh địa chỉ Safari. */
   --safe-top: env(safe-area-inset-top, 0px);
-  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  /* --gap: phần đáy màn hình iOS không tính vào trang (fitScreen trong main.js). Vạch Home nằm trong phần đó nên khỏi chừa thêm. */
+  --gap: 0px;
+  --safe-bottom: max(0px, env(safe-area-inset-bottom, 0px) - var(--gap));
   --vh: calc((100svh - var(--safe-top) - var(--safe-bottom)) / 100);
   --serif: 'Playfair Display', Georgia, serif;
 }
@@ -33,7 +35,7 @@ body {
 body::before {
   content: '';
   position: fixed;
-  inset: 0;
+  inset: 0 0 calc(-1 * var(--safe-top)); /* dài thêm cho kín đáy màn hình iPhone, xem --gap */
   z-index: -2;
   background: var(--bg) url(../images/bg/nen.jpg) center top / cover no-repeat;
 }
@@ -131,8 +133,9 @@ h1, h2 { text-wrap: balance; }
   border: 1px solid var(--gold-dim);
   border-bottom: 0;
   border-radius: 22px 22px 0 0;
+  box-shadow: 0 var(--gap) 0 var(--panel);
 }
-.sheet::backdrop { background: rgba(29, 6, 58, .7); }
+.sheet::backdrop { bottom: calc(-1 * env(safe-area-inset-top, 0px)); height: auto; background: rgba(29, 6, 58, .7); }
 @media (prefers-reduced-motion: no-preference) {
   .sheet[open] { animation: sheet-up .25s ease-out; }
 }
@@ -274,8 +277,8 @@ h1, h2 { text-wrap: balance; }
   transition: transform .25s;
 }
 .feedback.show { visibility: visible; transform: none; }
-.feedback.good { background: #0f4735; border-top: 2px solid var(--good); }
-.feedback.bad { background: #641839; border-top: 2px solid var(--bad); }
+.feedback.good { background: #0f4735; box-shadow: 0 var(--gap) 0 #0f4735; border-top: 2px solid var(--good); }
+.feedback.bad { background: #641839; box-shadow: 0 var(--gap) 0 #641839; border-top: 2px solid var(--bad); }
 .feedback > * { max-width: 432px; margin-left: auto; margin-right: auto; }
 .feedback .cat-talk { margin-bottom: 12px; }
 .feedback .cat { width: 68px; height: 85px; }
@@ -455,10 +458,10 @@ h1, h2 { text-wrap: balance; }
 .nyx img { display: block; width: 100%; height: 100%; filter: drop-shadow(0 3px 6px rgba(29, 6, 58, .6)); }
 @media (max-height: 720px) { .today-box { --nyx: 60px; margin-top: 28px; } }
 /* Lời nhắn của Nyx: phủ mờ cả màn hình, Nyx to bám trên mép khung lời nhắn. */
-.nyx-pop { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; overflow: hidden; color: var(--text); background: none; border: 0; outline: 0; }
+.nyx-pop { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; overflow: visible; color: var(--text); background: none; border: 0; outline: 0; }
 .nyx-pop::backdrop { background: none; }
 .nyx-pop[open] { display: grid; place-items: center; }
-.nyx-pop::before { content: ''; position: absolute; inset: 0; background: rgba(24, 5, 50, .74); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.nyx-pop::before { content: ''; position: absolute; inset: 0 0 calc(-1 * var(--safe-top)); background: rgba(24, 5, 50, .74); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
 .nyx-stage { --big: 172px; position: relative; width: min(100% - 56px, 340px); padding-top: calc(var(--big) * 298 / 316); }
 .nyx-big { position: absolute; left: calc(50% - var(--big) / 2); top: 0; width: var(--big); height: auto; transform-origin: 0 0; filter: drop-shadow(0 6px 14px rgba(20, 4, 42, .6)); }
 .nyx-card { position: relative; padding: 50px 30px 20px; text-align: center; background: radial-gradient(130% 90% at 50% 0, #7a45ba, #4a1f80 55%, var(--panel)); border: 1.5px solid var(--gold); border-radius: 30px; box-shadow: 0 0 0 5px rgba(43, 13, 85, .9), 0 0 0 6px rgba(217, 171, 90, .6), 0 18px 50px rgba(20, 4, 42, .7), 0 0 60px rgba(255, 217, 143, .16); }
@@ -661,7 +664,7 @@ h1, h2 { text-wrap: balance; }
   .daily-btn-title { font-size: 22px; }
   .daily-btn-sub { font-size: 16px; }
 
-  .sheet { max-width: 700px; margin: auto; padding: 8px 20px 20px; border-bottom: 1px solid var(--gold-dim); border-radius: 22px; }
+  .sheet { max-width: 700px; margin: auto; padding: 8px 20px 20px; border-bottom: 1px solid var(--gold-dim); border-radius: 22px; box-shadow: none; }
   .modes { grid-template-columns: 1fr 1fr; gap: 8px; }
   .mode { padding: 10px 12px; }
   .mode-name { font-size: 17px; }

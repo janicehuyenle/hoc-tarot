@@ -1237,6 +1237,15 @@ function renderOutOfHearts() {
 // Manifest cho xoay ngang để dùng trên iPad; điện thoại thì giữ màn dọc (chỉ có tác dụng ở nơi trình duyệt cho khóa).
 if (Math.min(screen.width, screen.height) < 600) screen.orientation?.lock?.('portrait')?.catch(() => {});
 
+// Lỗi của iOS khi mở từ icon ngoài màn hình chính: trang bị báo thấp hơn màn hình thật một khoảng bằng thanh trạng thái, nên đáy màn hình hụt nền.
+// --gap là khoảng hụt đó (0 ở mọi nơi khác); style.css kéo nền và các bảng dưới đáy xuống cho kín.
+function fitScreen() {
+  const missing = navigator.standalone && innerHeight > innerWidth ? Math.max(screen.width, screen.height) - innerHeight : 0;
+  document.documentElement.style.setProperty('--gap', `${missing > 0 && missing <= 80 ? missing : 0}px`);
+}
+fitScreen();
+addEventListener('resize', fitScreen);
+
 let rawData = null; // dữ liệu gốc cả hai ngôn ngữ, xem localize()
 setLang(state.progress.lang);
 loadData()
